@@ -1,14 +1,17 @@
 {
   "version": 1,
   "updatedAt": "2026-12-08",
-  "source": "CardJetso curated feed, from Kenneth's 香港信用卡優惠總覽 feed (fetched 2026-12-07). Always re-verify an offer at its source before relying on it.",
+  "source": "CardJetso curated feed, approved by Kenneth 2026-12-08. Always re-verify an offer at its source before relying on it.",
   "offers": [
     {
       "id": "mastercard-landmark-dining",
       "title": "Mastercard置地廣場餐飲禮遇",
       "merchant": "置地廣場指定餐廳",
       "category": "Dining",
-      "eligibleCardIds": ["hangseng-mmpower", "sc-cathay-mastercard"],
+      "eligibleCardIds": [
+        "hangseng-mmpower",
+        "sc-cathay-mastercard"
+      ],
       "discountLabel": "滿HK$500送HK$100餐飲券",
       "valueScore": 20,
       "expiry": "2026-12-31",
@@ -25,7 +28,9 @@
       "title": "渣打國泰Mastercard置地廣場賺里優惠",
       "merchant": "置地廣場",
       "category": "Travel",
-      "eligibleCardIds": ["sc-cathay-mastercard"],
+      "eligibleCardIds": [
+        "sc-cathay-mastercard"
+      ],
       "discountLabel": "HK$4 = 3里",
       "valueScore": 15,
       "expiry": "2026-12-31",
@@ -42,7 +47,12 @@
       "title": "滙豐信用卡adidas網購優惠",
       "merchant": "adidas香港網站",
       "category": "Online",
-      "eligibleCardIds": ["hsbc-red", "hsbc-everymile", "hsbc-visa-signature", "hsbc-pulse"],
+      "eligibleCardIds": [
+        "hsbc-red",
+        "hsbc-everymile",
+        "hsbc-visa-signature",
+        "hsbc-pulse"
+      ],
       "discountLabel": "8%折扣",
       "valueScore": 8,
       "expiry": "2026-12-31",
@@ -57,7 +67,9 @@
       "title": "滙豐 Red 信用卡指定商戶回贈",
       "merchant": "壽司郎、譚仔、Suica等指定商戶",
       "category": "Dining",
-      "eligibleCardIds": ["hsbc-red"],
+      "eligibleCardIds": [
+        "hsbc-red"
+      ],
       "discountLabel": "指定商戶8%獎賞錢回贈",
       "valueScore": 8,
       "expiry": "2027-02-28",
@@ -72,7 +84,9 @@
       "title": "滙豐 Red 信用卡網購回贈",
       "merchant": "網上購物",
       "category": "Online",
-      "eligibleCardIds": ["hsbc-red"],
+      "eligibleCardIds": [
+        "hsbc-red"
+      ],
       "discountLabel": "網購4%獎賞錢回贈",
       "valueScore": 4,
       "expiry": "2027-02-28",
@@ -87,7 +101,12 @@
       "title": "滙豐最紅冬日賞本地餐飲優惠",
       "merchant": "實體店合資格本地餐飲",
       "category": "Dining",
-      "eligibleCardIds": ["hsbc-red", "hsbc-everymile", "hsbc-visa-signature", "hsbc-pulse"],
+      "eligibleCardIds": [
+        "hsbc-red",
+        "hsbc-everymile",
+        "hsbc-visa-signature",
+        "hsbc-pulse"
+      ],
       "discountLabel": "本地餐飲額外3%回贈",
       "valueScore": 3,
       "expiry": "2027-02-28",
@@ -102,7 +121,12 @@
       "title": "滙豐最紅冬日賞海外簽賬優惠",
       "merchant": "實體店合資格海外簽賬",
       "category": "Travel",
-      "eligibleCardIds": ["hsbc-red", "hsbc-everymile", "hsbc-visa-signature", "hsbc-pulse"],
+      "eligibleCardIds": [
+        "hsbc-red",
+        "hsbc-everymile",
+        "hsbc-visa-signature",
+        "hsbc-pulse"
+      ],
       "discountLabel": "海外簽賬額外3%回贈",
       "valueScore": 3,
       "expiry": "2027-02-28",
@@ -111,6 +135,322 @@
       "lastVerified": "2026-12-08",
       "district": "Online",
       "distanceKm": 0
+    },
+    {
+      "category": "Travel",
+      "discountLabel": "高達HK$670即減",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "hsbc-red",
+        "hsbc-everymile",
+        "hsbc-visa-signature",
+        "hsbc-pulse"
+      ],
+      "expiry": "2026-12-23",
+      "id": "hsbc-tripcom-instant-discount-670",
+      "lastVerified": "2026-12-08",
+      "merchant": "Trip.com",
+      "sourceUrl": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-travel-special/travel-offers/offers/?vid=01970d3c2a8d0017a643eff7547e00059004304600bd0_hk&sid=1748273736338",
+      "terms": "須經指定網站或手機應用程式預訂指定產品並輸入推廣碼：機票單一淨簽賬滿HK$3,000減HK$350、酒店滿HK$2,500減HK$300、景點／行程滿HK$400減HK$20。每週名額有限，先到先得，須以港幣付款。",
+      "title": "Trip.com指定旅遊產品即減高達HK$670",
+      "valueScore": 11.7
+    },
+    {
+      "category": "Online",
+      "discountLabel": "高達8%回贈",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "hangseng-mmpower"
+      ],
+      "expiry": "2026-12-31",
+      "id": "hangseng-mmpower-online-8",
+      "lastVerified": "2026-12-08",
+      "merchant": "指定網上商戶",
+      "sourceUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/hang-seng-mmpower-world-mastercard?provider_slugs[]=-1&category_slug=hot-picks-credit-cards&sort_by=recommended&campaign_id=38d96749-2e85-4842-9a35-57155ffa931b",
+      "terms": "須先登記恒生MMPOWER +FUN Dollars獎賞計劃，並每月累積合資格零售簽賬滿HK$3,000（全日制大學／大專學生豁免此門檻）。網上服飾、網上娛樂及指定商戶高達8%回贈，其他網購高達5%，每月額外回贈上限$500 +FUN Dollars。",
+      "title": "網上服飾、網上娛樂及指定商戶簽賬享高達8% +FUN Dollars",
+      "valueScore": 8
+    },
+    {
+      "category": "Dining",
+      "discountLabel": "高達5%回贈",
+      "distanceKm": 0,
+      "district": "All districts",
+      "eligibleCardIds": [
+        "hangseng-travel-plus"
+      ],
+      "expiry": "2026-12-31",
+      "id": "hangseng-travel-plus-local-dining-5",
+      "lastVerified": "2026-12-08",
+      "merchant": "本地餐廳食肆",
+      "sourceUrl": "https://www.hangseng.com/zh-hk/personal/cards/products/travel-plus-card/?dclid=CLaCiuCM74kDFX9fDwIdwmkMfA",
+      "terms": "須成功登記+FUN Dollars獎賞計劃，並每月累積合資格消費滿港幣6,000，本地餐飲簽賬可享高達5% +FUN Dollars。每月回贈合共最多$500 +FUN Dollars。",
+      "title": "本地餐飲簽賬高達5% +FUN Dollars",
+      "valueScore": 5
+    },
+    {
+      "category": "Entertainment",
+      "discountLabel": "2D戲票買1送1",
+      "distanceKm": 0,
+      "district": "All districts",
+      "eligibleCardIds": [
+        "hsbc-visa-signature"
+      ],
+      "expiry": "2026-12-31",
+      "id": "hsbc-visa-signature-emperor-cinemas-bogo",
+      "lastVerified": "2026-12-08",
+      "merchant": "英皇戲院",
+      "sourceUrl": "https://www.mrmiles.hk/hsbc-cinema/",
+      "terms": "星期一至四憑滙豐Visa Signature卡以流動電話、Visa感應式付款、自助售票機、網頁或手機應用程式付款，正價2D戲票及細爆谷買1送1、正價3D戲票9折；星期五至日正價2D戲票8折。每日只可享用各優惠一次，每次交易最多買4張送4張同一場次戲票。",
+      "title": "英皇戲院正價2D戲票買1送1",
+      "valueScore": 50
+    },
+    {
+      "category": "Shopping",
+      "discountLabel": "高達$450 +FUN Dollars",
+      "distanceKm": 0,
+      "district": "All districts",
+      "eligibleCardIds": [
+        "hangseng-mmpower",
+        "hangseng-travel-plus"
+      ],
+      "expiry": "2026-12-31",
+      "id": "hangseng-fortress-shopping-450",
+      "lastVerified": "2026-12-08",
+      "merchant": "豐澤",
+      "sourceUrl": "https://www.mrmiles.hk/hangseng-fortress/",
+      "terms": "須於恒生Mobile App內+FUN Centre登記後，於豐澤香港門市或網店單一簽賬淨值滿HK$4,000至HK$7,999享$100 +FUN Dollars、滿HK$8,000享$200，滿HK$12,000並以合資格Visa信用卡付款另享$150。整個優惠期每位客戶最多享額外$450 +FUN Dollars，各獎賞級別只可享一次。",
+      "title": "豐澤購物激賞高達$450 +FUN Dollars",
+      "valueScore": 2.5
+    },
+    {
+      "category": "Dining",
+      "discountLabel": "高達7.4%回贈",
+      "distanceKm": 0,
+      "district": "All districts",
+      "eligibleCardIds": [
+        "hsbc-pulse"
+      ],
+      "expiry": "2026-12-31",
+      "id": "hsbc-pulse-mainland-dining-7-4",
+      "lastVerified": "2026-12-08",
+      "merchant": "中國內地餐飲商戶",
+      "sourceUrl": "https://www.flyasia.co/2026/hsbc-pulse/",
+      "terms": "須於滙豐Reward+登記大陸餐飲優惠，每月累積合資格簽賬滿HK$1,200，合資格餐飲簽賬享額外3%「獎賞錢」（每月最高$80）；連同基本0.4%、最紅自主獎賞2%及大陸流動支付額外2%，以人民幣流動支付餐飲總回贈高達7.4%。最紅自主獎賞須另行登記並分配至合適類別。",
+      "title": "去大陸簽賬高達7.4%「獎賞錢」回贈",
+      "valueScore": 7.4
+    },
+    {
+      "category": "Dining",
+      "discountLabel": "5%現金回贈",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "sc-smart"
+      ],
+      "expiry": "2027-01-03",
+      "id": "sc-smart-foodpanda-5pct",
+      "lastVerified": "2026-12-08",
+      "merchant": "foodpanda",
+      "sourceUrl": "https://www.sc.com/hk/credit-cards/smart/?intcid=cardcategory_Feb21-hk-smartcard_en",
+      "terms": "毋須登記；每月合資格簽賬須達HK$4,000或以上，未達標該月不獲回贈，5%回贈已包括基本回贈，特約商戶額外回贈的合資格簽賬上限為每結單週期HK$5,000。",
+      "title": "Smart Card 餐餐同你慳！ foodpanda落單尊享高達5%現金回贈",
+      "valueScore": 5
+    },
+    {
+      "category": "Shopping",
+      "discountLabel": "高達6%現金回贈",
+      "distanceKm": 0,
+      "district": "All districts",
+      "eligibleCardIds": [
+        "sc-simply-cash",
+        "sc-cathay-mastercard",
+        "sc-smart"
+      ],
+      "expiry": "2027-01-31",
+      "id": "sc-samsung-up-to-6pct",
+      "lastVerified": "2026-12-08",
+      "merchant": "三星 Samsung",
+      "sourceUrl": "https://www.sc.com/hk/zh/promotions/credit-cards/samsung/",
+      "terms": "於Samsung網上商店、Shop App或指定專門店單一淨額簽賬滿HK$3,000／HK$6,000／HK$10,000可享高達4%／5%／6%回贈，每位持卡人整個推廣期上限HK$2,000、限首2,000單；專門店須登記，網店及App毋須登記。",
+      "title": "優惠1：高達6%現金回贈",
+      "valueScore": 6
+    },
+    {
+      "category": "Groceries",
+      "discountLabel": "85折",
+      "distanceKm": 0,
+      "district": "All districts",
+      "eligibleCardIds": [
+        "sc-simply-cash",
+        "sc-cathay-mastercard",
+        "sc-smart"
+      ],
+      "expiry": "2026-12-31",
+      "id": "sc-kee-wah-gift-15pct",
+      "lastVerified": "2026-12-08",
+      "merchant": "奇華餅家",
+      "sourceUrl": "https://www.sc.com/hk/zh/promotions/credit-cards/keewah/",
+      "terms": "憑渣打信用卡選購奇華禮品滿HK$250或以上（以正價計算）可享85折，推廣期至2026年12月31日（除特別註明外）。",
+      "title": "奇華禮品全年優惠",
+      "valueScore": 15
+    },
+    {
+      "category": "Travel",
+      "discountLabel": "減HK$200",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "citi-cash-back",
+        "citi-premiermiles"
+      ],
+      "expiry": "2026-12-31",
+      "id": "citi-tripcom-flight-hk200",
+      "lastVerified": "2026-12-08",
+      "merchant": "Trip.com",
+      "sourceUrl": "https://www.citibank.com.hk/ch/credit-cards/premiermiles-card/index.html",
+      "terms": "憑Citi信用卡預訂金額達HK$2,000或以上的機票，即可享HK$200折扣，推廣期即日至2026年12月31日。",
+      "title": "機票預訂折扣",
+      "valueScore": 10
+    },
+    {
+      "category": "Shopping",
+      "discountLabel": "高達7%現金回贈",
+      "distanceKm": 0,
+      "district": "All districts",
+      "eligibleCardIds": [
+        "mox-cashback"
+      ],
+      "expiry": "2026-12-31",
+      "id": "mox-csl-hkt-phone-up-to-7pct",
+      "lastVerified": "2026-12-08",
+      "merchant": "csl / 1O1O / HKT / The Club",
+      "sourceUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/mox-credit",
+      "terms": "須於2026年12月31日或之前透過Mox app登記優惠；憑Mox信用卡合資格單筆消費HK$6,500–HK$11,999.99可賺3%額外回贈，HK$12,000或以上可賺5%額外回贈，連同基本回贈高達7%。",
+      "title": "iPhone 消費優惠：於 csl / 1O1O / HKT / The Club 享高達 7% 現金回贈及長達12個月0息分期",
+      "valueScore": 7
+    },
+    {
+      "category": "Online",
+      "discountLabel": "0%外幣手續費",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "mox-asia-miles"
+      ],
+      "expiry": "2026-12-31",
+      "id": "mox-asia-miles-zero-fx-fee",
+      "lastVerified": "2026-12-08",
+      "merchant": "海外商戶",
+      "sourceUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/mox-uber-ms",
+      "terms": "於Mox app將消費獎賞計劃切換至「亞洲萬里通里數」後，2026年1月1日至12月31日推廣期內外幣兌換手續費及跨境港幣交易手續費均獲豁免，避免原本1.95%費用。",
+      "title": "轉換里數模式以享 0% 外幣手續費",
+      "valueScore": 1.95
+    },
+    {
+      "category": "Dining",
+      "discountLabel": "高達10X積分",
+      "distanceKm": 0,
+      "district": "All districts",
+      "eligibleCardIds": [
+        "boc-cheers"
+      ],
+      "expiry": "2026-12-31",
+      "id": "boc-cheers-dining-pet-travel-10x-2026",
+      "lastVerified": "2026-12-08",
+      "merchant": "本地餐飲商戶",
+      "sourceUrl": "https://www.bochk.com/dam/boccreditcard/cheers_TnC_TC.pdf",
+      "terms": "每個曆月累積零售簽賬滿HK$5,000，本地餐飲、寵物生活及外幣零售簽賬可享積分獎賞，Visa Infinite為10X、Visa Signature為8X，並設每月積分上限。餐飲簽賬須以港幣交易及支付，且不包括酒店宴會、私人宴會及包場派對等。",
+      "title": "餐飲、寵物生活及旅遊簽賬 10X/8X 積分優惠",
+      "valueScore": 4
+    },
+    {
+      "category": "Shopping",
+      "discountLabel": "高達88折",
+      "distanceKm": 0,
+      "district": "All districts",
+      "eligibleCardIds": [
+        "dbs-eminent"
+      ],
+      "expiry": "2026-12-31",
+      "id": "dbs-eminent-sportshouse-88-2026",
+      "lastVerified": "2026-12-08",
+      "merchant": "運動家、C.P.U.、Runderful及旗下指定品牌專門店",
+      "sourceUrl": "https://www.dbs.com.hk/personal-zh/promotion/eminent-sportshouse",
+      "terms": "只適用於DBS Eminent主要持卡人，須於簽賬前登記DBS Card+並開啟「一扣即享」通知；單一淨簽賬滿HK$800享92折（最高扣HK$80），滿HK$1,300享88折（最高扣HK$180）。每項優惠各可享一次，名額有限，並須於2027年1月14日或之前在DBS Card+點擊扣減。",
+      "title": "DBS Eminent Card - 運動家、C.P.U.、Runderful及旗下指定品牌專門店「一扣即享」高達88折",
+      "valueScore": 12
+    },
+    {
+      "category": "Travel",
+      "discountLabel": "低至HK$2=1里",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "amex-platinum"
+      ],
+      "expiry": "2027-12-31",
+      "id": "amex-platinum-9x-points-2027",
+      "lastVerified": "2026-12-08",
+      "merchant": "指定旅遊商戶及指定日常消費商戶",
+      "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/shopping/platinum-membership-rewards-accelerator/",
+      "terms": "須先成功登記美國運通白金卡，2026年6月30日或之前已登記者須於2026年7月1日起重新登記。外幣簽賬、指定旅遊商戶及指定日常消費商戶每曆年季度各首HK$15,000合資格簽賬可享額外積分，合共高達9美國運通積分。",
+      "title": "高達9X積分加賞計劃｜低至HK$2=1里",
+      "valueScore": 15
+    },
+    {
+      "category": "Travel",
+      "discountLabel": "高達86折",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "earnmore",
+        "wewa"
+      ],
+      "expiry": "2026-12-31",
+      "id": "primecredit-agoda-hotels-86-2026",
+      "lastVerified": "2026-12-08",
+      "merchant": "Agoda",
+      "sourceUrl": "https://m.primecredit.com/credit-card/latest-offer/agoda-promotion/",
+      "terms": "須經Agoda指定網頁以預繳模式預訂標示為已套用優惠的指定酒店房間，並以EarnMORE或WeWa信用卡支付，每次最高折扣HK$300。酒店入住日期須為2026年8月1日至2027年3月31日，優惠只適用於房費且名額有限。",
+      "title": "Agoda 預訂全球酒店高達86折優惠",
+      "valueScore": 14
+    },
+    {
+      "category": "Entertainment",
+      "discountLabel": "4%回贈",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "wewa"
+      ],
+      "expiry": "2027-09-30",
+      "id": "wewa-selected-category-4pct-2027",
+      "lastVerified": "2026-12-08",
+      "merchant": "指定玩樂類別商戶",
+      "sourceUrl": "https://www.flyasia.co/2026/wewa/",
+      "terms": "海外簽賬為預設4%回贈類別，另可經OmyCard App自選手機支付、旅遊簽賬或線上娛樂其中一類。每個曆月須累積合資格零售簽賬滿HK$1,500，額外回贈每月上限為HK$200。",
+      "title": "指定類別簽賬有 4% 回贈",
+      "valueScore": 4
+    },
+    {
+      "category": "Shopping",
+      "discountLabel": "2%回贈",
+      "distanceKm": 0,
+      "district": "All districts",
+      "eligibleCardIds": [
+        "earnmore"
+      ],
+      "expiry": "2027-06-30",
+      "id": "earnmore-any-retail-2pct-2027",
+      "lastVerified": "2026-12-08",
+      "merchant": "任何零售商戶",
+      "sourceUrl": "https://www.moneyhero.com.hk/zh/credit-card/provider/prime-credit?+%3F+=",
+      "terms": "任何零售簽賬可享2%現金回贈，包括基本1%及加碼1%，即HK$100簽賬回贈HK$2。1%加碼回贈推廣期至2027年6月30日，加碼回贈上限為HK$1,500。",
+      "title": "EarnMORE銀聯信用卡 | 任何零售簽賬均可享高達2%",
+      "valueScore": 2
     }
   ]
 }
