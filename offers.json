@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "source": "CardJetso curated feed, approved by Kenneth 2026-12-08. Always re-verify an offer at its source before relying on it.",
   "offers": [
     {
@@ -451,6 +451,193 @@
       "terms": "任何零售簽賬可享2%現金回贈，包括基本1%及加碼1%，即HK$100簽賬回贈HK$2。1%加碼回贈推廣期至2027年6月30日，加碼回贈上限為HK$1,500。",
       "title": "EarnMORE銀聯信用卡 | 任何零售簽賬均可享高達2%",
       "valueScore": 2
+    },
+    {
+      "id": "hsbc-platinum-member-day-8pct",
+      "title": "滙豐白金卡會員日92折",
+      "merchant": "百佳 / 屈臣氏",
+      "category": "Groceries",
+      "eligibleCardIds": [
+        "hsbc-platinum"
+      ],
+      "discountLabel": "會員日92折",
+      "valueScore": 8,
+      "expiry": "2026-12-31",
+      "terms": "須先將信用卡連結易賞錢App。百佳每月2、12、22日單一淨額滿HK$100（網店滿HK$800）享92折，每卡賬戶每推廣日上限HK$64；屈臣氏每月8、18、28日滿HK$400享92折，上限HK$40。",
+      "sourceUrl": "https://www.hsbc.com.hk/content/dam/hsbc/hk/sc/docs/credit-cards/visa-platinum-card-exclusive-offers.pdf",
+      "lastVerified": "2026-12-09",
+      "district": "All districts",
+      "distanceKm": 0
+    },
+    {
+      "id": "citi-prestige-tripcom-500",
+      "title": "Citi Prestige Trip.com優惠",
+      "merchant": "Trip.com",
+      "category": "Travel",
+      "eligibleCardIds": [
+        "citi-prestige"
+      ],
+      "discountLabel": "滿HK$2,500減HK$500",
+      "valueScore": 20,
+      "expiry": "2027-02-28",
+      "terms": "酒店及機票各滿HK$2,500減HK$500，每月合共高達HK$1,000。優惠碼於每月1日凌晨00:00-00:30發放，名額有限，先到先得。",
+      "sourceUrl": "https://www1.citibank.com.hk/english/credit-cards/prestige-card",
+      "lastVerified": "2026-12-09",
+      "district": "Online",
+      "distanceKm": 0
+    },
+    {
+      "id": "hangseng-enjoy-wellcome-8pct",
+      "title": "恒生enJoy惠康92折",
+      "merchant": "惠康 / Market Place",
+      "category": "Groceries",
+      "eligibleCardIds": [
+        "hangseng-enjoy"
+      ],
+      "discountLabel": "指定日子92折",
+      "valueScore": 8,
+      "expiry": "2026-12-31",
+      "terms": "每月指定日子，實體店或Click & Collect單一淨額滿HK$100、網店滿HK$600享92折；須出示enJoy卡並以該卡付款。八達通增值、禮券等除外。",
+      "sourceUrl": "https://www.hangseng.com/content/dam/wpb/hase/rwd/personal/cards/pdfs/2025/sep/enjoyYRO_TnC_EN.pdf",
+      "lastVerified": "2026-12-09",
+      "district": "All districts",
+      "distanceKm": 0
+    },
+    {
+      "id": "boc-chill-merchants-10pct",
+      "title": "中銀Chill指定商戶回贈",
+      "merchant": "Chill指定商戶",
+      "category": "Shopping",
+      "eligibleCardIds": [
+        "boc-chill"
+      ],
+      "discountLabel": "高達10%現金回贈",
+      "valueScore": 10,
+      "expiry": "2026-12-31",
+      "terms": "Chill World Mastercard於指定商戶享10%（白金卡8%）現金回贈；須先於同月累積合資格實體商戶簽賬滿HK$1,500（白金卡HK$1,000）。與海外/網上回贈合計每月額外回贈上限HK$150。",
+      "sourceUrl": "https://www.bochk.com/dam/boccreditcard/chillcard/chill_tnc_EN.pdf",
+      "lastVerified": "2026-12-09",
+      "district": "All districts",
+      "distanceKm": 0
+    },
+    {
+      "id": "boc-sogo-5pct",
+      "title": "中銀SOGO卡購物回贈",
+      "merchant": "崇光百貨 SOGO",
+      "category": "Shopping",
+      "eligibleCardIds": [
+        "boc-sogo"
+      ],
+      "discountLabel": "5%現金回贈",
+      "valueScore": 5,
+      "expiry": "2026-12-31",
+      "terms": "於SOGO指定商戶/精選貨品以實體卡或Apple/Google/Samsung Pay全數付款，享5%現金回贈（銅鑼灣及啟德店；指定商戶名單以SOGO公佈為準）。",
+      "sourceUrl": "https://www.bochk.com/dam/boccreditcard/sogo_doc/sogocard_tnc_en.pdf",
+      "lastVerified": "2026-12-09",
+      "district": "Causeway Bay",
+      "distanceKm": 0
+    },
+    {
+      "id": "dbs-black-overseas-miles",
+      "title": "DBS Black海外簽賬賺里",
+      "merchant": "海外簽賬",
+      "category": "Travel",
+      "eligibleCardIds": [
+        "dbs-black"
+      ],
+      "discountLabel": "低至HK$2=1里",
+      "valueScore": 12,
+      "expiry": "2026-12-31",
+      "terms": "須經DBS Card+登記一次。同月合資格零售簽賬滿HK$20,000，海外外幣簽賬低至HK$2=1里；額外獎賞每月上限DBS$240。電子錢包簽賬只計首HK$5,000。",
+      "sourceUrl": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/BlackMC_CVP_2026_TnC_EN.pdf",
+      "lastVerified": "2026-12-09",
+      "district": "Online",
+      "distanceKm": 0
+    },
+    {
+      "id": "amex-explorer-fx-points",
+      "title": "Amex Explorer外幣簽賬積分",
+      "merchant": "外幣簽賬",
+      "category": "Travel",
+      "eligibleCardIds": [
+        "amex-explorer"
+      ],
+      "discountLabel": "高達10.75分/HK$1",
+      "valueScore": 12,
+      "expiry": "2026-12-31",
+      "terms": "須於簽賬前登記一次。每季首HK$10,000合資格外幣簽賬享高達10.75分/HK$1（約HK$1.68=1里）；須以外幣結算，港幣轉換/DCC除外，貨幣轉換費適用。",
+      "sourceUrl": "https://www.americanexpress.com/content/dam/amex/hk/en/staticassets/pdf/cards/explorer-credit-card/MRTnC_ENG.pdf?extlink=HO-Email-null-explorer-mrtnc_eng",
+      "lastVerified": "2026-12-09",
+      "district": "Online",
+      "distanceKm": 0
+    },
+    {
+      "id": "welab-overseas-2pct",
+      "title": "WeLab內地及海外回贈",
+      "merchant": "內地及海外簽賬",
+      "category": "Travel",
+      "eligibleCardIds": [
+        "welab"
+      ],
+      "discountLabel": "高達2%現金回贈",
+      "valueScore": 2,
+      "expiry": "2027-02-28",
+      "terms": "WeLab Global Wallet扣賬卡：內地及海外簽賬1%全年回贈加1%額外回贈（至2027年2月28日），每宗交易回贈上限HK$200；須於WeLab App登記全年回贈。",
+      "sourceUrl": "https://www.welab.bank/en/feature/fly-n-dine/",
+      "lastVerified": "2026-12-09",
+      "district": "Online",
+      "distanceKm": 0
+    },
+    {
+      "id": "sim-world-online-overseas-8pct",
+      "title": "sim World網上/海外回贈",
+      "merchant": "網上及海外簽賬",
+      "category": "Online",
+      "eligibleCardIds": [
+        "sim-world"
+      ],
+      "discountLabel": "高達8%現金回贈",
+      "valueScore": 8,
+      "expiry": "2026-12-31",
+      "terms": "單一網上零售滿HK$500或海外非港幣零售享8%回贈（含基本0.4%）；須同月累積非網上零售簽賬滿HK$1,000。每月上限HK$200，推廣期合共上限HK$600。",
+      "sourceUrl": "https://cdn.thesim.com/89_sim_World_Mastercard_Terms_and_Conditions_of_Cash_Back_TC_20260929_b984e85e01.pdf?updated_at=2026-09-30T07:20:47.355Z",
+      "lastVerified": "2026-12-09",
+      "district": "Online",
+      "distanceKm": 0
+    },
+    {
+      "id": "dahsing-winter-5pct-dining",
+      "title": "大新冬日激賞",
+      "merchant": "本地餐飲 / 網上 / 旅遊",
+      "category": "Dining",
+      "eligibleCardIds": [
+        "dahsing-one"
+      ],
+      "discountLabel": "餐飲5% · 網上旅遊3%",
+      "valueScore": 5,
+      "expiry": "2027-02-28",
+      "terms": "須經大新App或網站登記，首8,000名。本地餐飲5%，網上/旅遊/海外3%；每階段單一簽賬滿HK$300及累積合資格簽賬滿HK$6,000，每階段上限HK$300，合共上限HK$900。",
+      "sourceUrl": "https://www.dahsing.com/pdf/credit_card/cc_wmm_tnc_tc.pdf",
+      "lastVerified": "2026-12-09",
+      "district": "All districts",
+      "distanceKm": 0
+    },
+    {
+      "id": "bea-goal-extra-6pct",
+      "title": "BEA GOAL額外回贈",
+      "merchant": "旅遊 / 交通 / 娛樂 / 網購",
+      "category": "Online",
+      "eligibleCardIds": [
+        "bea-goal"
+      ],
+      "discountLabel": "高達6%額外回贈",
+      "valueScore": 6,
+      "expiry": "2026-12-31",
+      "terms": "旅遊及本地交通6%額外回贈、娛樂5%、網購及流動支付4%（另加基本回贈）；須同月基本獎賞合資格簽賬滿HK$2,000，額外回贈每月上限HK$200。",
+      "sourceUrl": "https://www.hkbea.com/pdf/en/credit-card/master-reward-tnc_en.pdf",
+      "lastVerified": "2026-12-09",
+      "district": "All districts",
+      "distanceKm": 0
     }
   ]
 }
