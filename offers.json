@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "source": "CardJetso curated feed, approved by Kenneth 2026-12-08. Always re-verify an offer at its source before relying on it.",
   "offers": [
     {
@@ -1629,6 +1629,510 @@
       "terms": "適用於sim World Mastercard主卡持卡人，須於sim網站指定頁面登記，並於魚一壽司香港分店或Wooo實體分店簽賬，可獲簽賬金額50%現金回贈。每位持卡人每日最多享優惠一次，2026年12月階段每間參與商戶回贈上限HK$200，不適用於電子錢包及第三方外賣平台交易。",
       "title": "sim精選餐廳高達50%簽賬回贈",
       "valueScore": 50
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$300「獎賞錢」",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "hsbc-red"
+      ],
+      "expiry": "2027-02-28",
+      "id": "welcome-hsbc-red",
+      "lastVerified": "2026-12-11",
+      "merchant": "滙豐銀行",
+      "sourceUrl": "https://www.flyasia.co/2026/hsbc-red/",
+      "terms": "全新滙豐信用卡客戶經網上申請，發卡後首60個曆日內累積合資格簽賬滿HK$5,800，可獲$300「獎賞錢」。過去12個月內曾取消滙豐個人信用卡基本卡者不合資格。",
+      "title": "滙豐Red信用卡迎新：$300「獎賞錢」",
+      "valueScore": 300,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$1,250「獎賞錢」",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "hsbc-everymile"
+      ],
+      "expiry": "2027-02-28",
+      "id": "welcome-hsbc-everymile",
+      "lastVerified": "2026-12-11",
+      "merchant": "滙豐銀行",
+      "sourceUrl": "https://www.thepointsgeek.com/blog/hsbc-everymile",
+      "terms": "全新客戶經滙豐網站、網上理財或HSBC HK App申請，發卡後首60日內簽賬滿HK$8,000獲$800「獎賞錢」，滿HK$25,000獲$1,250（可換25,000里）。過去12個月內曾取消滙豐個人信用卡基本卡者不合資格。",
+      "title": "滙豐EveryMile迎新：高達$1,250「獎賞錢」（25,000里）",
+      "valueScore": 1250,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$800「獎賞錢」",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "hsbc-visa-signature"
+      ],
+      "expiry": "2027-02-28",
+      "id": "welcome-hsbc-visa-signature",
+      "lastVerified": "2026-12-11",
+      "merchant": "滙豐銀行",
+      "sourceUrl": "https://www.thepointsgeek.com/credit-cards",
+      "terms": "全新客戶經網上申請，發卡後首60日內累積合資格簽賬滿HK$8,000，可獲$800「獎賞錢」（現有客戶$200）。過去12個月內曾取消滙豐個人信用卡基本卡者不合資格。",
+      "title": "滙豐Visa Signature迎新：$800「獎賞錢」",
+      "valueScore": 800,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$1,080「獎賞錢」",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "hsbc-pulse"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-hsbc-pulse",
+      "lastVerified": "2026-12-11",
+      "merchant": "滙豐銀行",
+      "sourceUrl": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/credit-cards/hsbcpulse.pdf",
+      "terms": "全新客戶發卡後首60日內簽賬滿HK$/RMB 8,000獲$800「獎賞錢」；2026年12月31日或之前網上申請時輸入優惠碼「HSBCPULSE」，並以二維碼付款每滿HK$/RMB 50獲額外$10，上限$280。過去12個月內曾取消滙豐個人信用卡基本卡者不合資格。",
+      "title": "滙豐Pulse銀聯雙幣鑽石卡迎新：高達$1,080「獎賞錢」",
+      "valueScore": 1080,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$1,700獎賞",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "hsbc-platinum"
+      ],
+      "expiry": "2027-01-07",
+      "id": "welcome-hsbc-platinum",
+      "lastVerified": "2026-12-11",
+      "merchant": "滙豐銀行",
+      "sourceUrl": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/credit-cards/hsbceasy.pdf",
+      "terms": "全新客戶經網上申請並輸入優惠碼「HSBCEASY」，發卡後首60日內簽賬滿HK$5,800及首30日內綁定「易賞錢」App，可獲$600「獎賞錢」或35,000「易賞錢」積分（相等於$700），另獲HK$1,000百佳電子禮券。額外禮品推廣至2027年1月7日，基本迎新至2027年2月28日。",
+      "title": "滙豐easy信用卡（前白金Visa卡）迎新：高達HK$1,700獎賞",
+      "valueScore": 1700,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$2,000禮券",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "citi-cash-back"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-citi-cash-back",
+      "lastVerified": "2026-12-11",
+      "merchant": "花旗銀行",
+      "sourceUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/citi-cash-back-card?affiliate_id=31",
+      "terms": "全新Citi信用卡客戶須經MoneySmart申請並於2027年1月31日或之前獲批，批卡後30日內累積認可簽賬滿HK$4,000，可選HK$2,000百佳電子禮券等八選一獎賞。須於2027年1月10日或之前提交MoneySmart獎賞換領表格。",
+      "title": "Citi Cash Back迎新：經MoneySmart申請享HK$2,000禮券",
+      "valueScore": 2000,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$2,000禮券",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "citi-premiermiles"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-citi-premiermiles",
+      "lastVerified": "2026-12-11",
+      "merchant": "花旗銀行",
+      "sourceUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/ctp-hk-cc-hotpick-ms",
+      "terms": "全新Citi信用卡客戶須經MoneySmart申請並於2027年1月31日或之前獲批，批卡後30日內累積認可簽賬滿HK$4,000，可選HK$2,000百佳電子禮券等八選一獎賞。須於2027年1月10日或之前提交MoneySmart獎賞換領表格。",
+      "title": "Citi PremierMiles迎新：經MoneySmart申請享HK$2,000禮券",
+      "valueScore": 2000,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$1,600＋30,000里",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "citi-prestige"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-citi-prestige",
+      "lastVerified": "2026-12-11",
+      "merchant": "花旗銀行",
+      "sourceUrl": "https://www.citibank.com.hk/chinese/tnc/Card-1600.pdf",
+      "terms": "全新客戶經指定連結申請並於2027年1月31日或之前獲批，發卡後首2個月內累積認可簽賬滿HK$5,000及每月最少1次認可簽賬，獲HK$1,600現金回贈；全額繳付首年年費HK$3,800另獲360,000積分（相等於30,000里數）。",
+      "title": "Citi Prestige迎新：HK$1,600現金回贈＋30,000里數",
+      "valueScore": 4600,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$1,200現金回贈",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "sc-simply-cash"
+      ],
+      "expiry": "2027-01-17",
+      "id": "welcome-sc-simply-cash",
+      "lastVerified": "2026-12-11",
+      "merchant": "渣打銀行",
+      "sourceUrl": "https://av.sc.com/hk/content/docs/hk-cc-tncs-downloadnow.pdf",
+      "terms": "全新渣打信用卡客戶須持有Premium理財、優先理財或優先私人理財並維持總結存HK$100,000或以上至回贈存入，經渣打網頁申請，發卡後首2個月內累積合資格簽賬滿HK$3,000，可獲HK$1,200現金回贈。過去6個月內曾取消渣打或MANHATTAN信用卡主卡者不合資格。",
+      "title": "渣打Simply Cash迎新：HK$1,200現金回贈",
+      "valueScore": 1200,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "高達40,000里",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "sc-cathay-mastercard"
+      ],
+      "expiry": "2027-01-17",
+      "id": "welcome-sc-cathay-mastercard",
+      "lastVerified": "2026-12-11",
+      "merchant": "渣打銀行",
+      "sourceUrl": "https://av.sc.com/hk/content/docs/hk-cc-tncs-downloadnow.pdf",
+      "terms": "全新渣打信用卡客戶經渣打網頁申請，發卡後首2個月內累積合資格簽賬滿HK$5,000獲10,000里、滿HK$40,000獲20,000里、滿HK$110,000獲40,000里。過去6個月內曾取消渣打或MANHATTAN信用卡主卡者不合資格。",
+      "title": "渣打國泰Mastercard迎新：高達40,000「亞洲萬里通」里數",
+      "valueScore": 4000,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$1,700 現金",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "mox-cashback"
+      ],
+      "expiry": "2026-12-14",
+      "id": "welcome-mox-cashback-moneysmart",
+      "lastVerified": "2026-12-11",
+      "merchant": "Mox",
+      "sourceUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/ctp-hk-cc-hotpick-ms",
+      "terms": "Mox全新客戶須經MoneySmart以邀請碼MOXFLASHMS3開戶及獲批信用卡，批卡免簽賬送HK$500現金，批卡後30日內簽賬滿HK$2,000再送HK$1,200現金。須於2027年3月31日或之前提交MoneySmart獎賞換領表格。",
+      "title": "Mox信用卡（CashBack）迎新高達HK$1,700現金",
+      "valueScore": 1700,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$1,700 現金",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "mox-asia-miles"
+      ],
+      "expiry": "2026-12-14",
+      "id": "welcome-mox-asia-miles-moneysmart",
+      "lastVerified": "2026-12-11",
+      "merchant": "Mox",
+      "sourceUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/mox-credit-card?affiliate_id=31",
+      "terms": "Mox全新客戶須經MoneySmart以邀請碼MOXFLASHMS3開戶及獲批信用卡，批卡免簽賬送HK$500現金，批卡後30日內簽賬滿HK$2,000再送HK$1,200現金。須於2027年3月31日或之前提交MoneySmart獎賞換領表格。",
+      "title": "Mox信用卡（亞洲萬里通）迎新高達HK$1,700現金",
+      "valueScore": 1700,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$700 +FUN Dollars",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "hangseng-mmpower"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-hangseng-mmpower",
+      "lastVerified": "2026-12-11",
+      "merchant": "恒生銀行",
+      "sourceUrl": "https://www.moneyhero.com.hk/en/cards/products/hang-seng-mmpower-world-mastercard",
+      "terms": "全新信用卡客戶成功申請後，於發卡後60日內累積合資格簽賬滿HK$5,000，可享$700 +FUN Dollars（現有客戶$300）。",
+      "title": "恒生MMPOWER迎新$700 +FUN Dollars",
+      "valueScore": 700,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$1,200 +FUN Dollars",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "hangseng-travel-plus"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-hangseng-travel-plus",
+      "lastVerified": "2026-12-11",
+      "merchant": "恒生銀行",
+      "sourceUrl": "https://hangseng.com/content/dam/hase/rwd/personal/cards/pdfs/travelplus_welcome_tnc_tc.pdf",
+      "terms": "全新信用卡客戶二選一：發卡後60日內累積合資格餐飲簽賬滿HK$8,000享$1,200 +FUN Dollars，或一般合資格簽賬滿HK$5,000享$700 +FUN Dollars。申請須於2027年1月31日或之前獲批及發卡。",
+      "title": "恒生Travel+餐飲迎新高達$1,200 +FUN Dollars",
+      "valueScore": 1200,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "140,000 yuu積分（約HK$700）",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "hangseng-enjoy"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-hangseng-enjoy",
+      "lastVerified": "2026-12-11",
+      "merchant": "恒生銀行",
+      "sourceUrl": "https://www.hangseng.com/content/dam/hase/rwd/personal/cards/pdfs/enjoy_feature.pdf",
+      "terms": "全新信用卡客戶須於推廣期內申請並獲批，發卡後60日內綁定enJoy卡至yuu獎賞計劃及累積合資格零售簽賬滿HK$5,000，可享140,000 yuu積分（現有客戶60,000積分）。",
+      "title": "恒生enJoy迎新140,000 yuu積分",
+      "valueScore": 700,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "150,000積分（約HK$600）",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "boc-cheers"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-boc-cheers-signature",
+      "lastVerified": "2026-12-11",
+      "merchant": "中銀香港",
+      "sourceUrl": "https://www.bochk.com/dam/boccreditcard/cheers_TnC_TC.pdf",
+      "terms": "全新客戶成功申請中銀Cheers Visa Signature後，於發卡當月及其後首兩個曆月內啟動信用卡並累積簽賬滿HK$10,000，可享150,000積分獎賞。Visa Infinite版本為簽HK$12,000享225,000積分（約HK$900）。",
+      "title": "中銀Cheers Visa Signature迎新150,000積分",
+      "valueScore": 600,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$500 現金回贈",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "boc-chill"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-boc-chill-world",
+      "lastVerified": "2026-12-11",
+      "merchant": "中銀香港",
+      "sourceUrl": "https://www.bochk.com/dam/deposits/payroll/T-C/Generic_TC.pdf",
+      "terms": "全新客戶成功申請中銀Chill World Mastercard後，於發卡當月及其後首兩個曆月內啟動信用卡並累積簽賬滿HK$5,000，可享HK$500現金回贈。Chill Platinum版本為簽HK$3,000享HK$300，經指定連結或學生分行申請另有額外HK$300。",
+      "title": "中銀Chill World迎新HK$500現金回贈",
+      "valueScore": 500,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$500 崇光電子購物禮券",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "boc-sogo"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-boc-sogo",
+      "lastVerified": "2026-12-11",
+      "merchant": "中銀香港",
+      "sourceUrl": "https://www.bochk.com/dam/boccreditcard/sogo_doc/sogocard_tnc_tc.pdf",
+      "terms": "全新客戶成功申請後，於發卡當月及其後首兩個曆月內啟動信用卡並累積簽賬滿HK$5,000，可選HK$500崇光電子購物禮券（須登記SOGO Rewards並提供會員號碼），或手機簽賬10%現金回贈（上限HK$300）。",
+      "title": "中銀崇光Visa迎新HK$500崇光電子購物禮券",
+      "valueScore": 500,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$600 現金回贈",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "dbs-eminent"
+      ],
+      "expiry": "2027-01-06",
+      "id": "welcome-dbs-eminent",
+      "lastVerified": "2026-12-11",
+      "merchant": "DBS星展銀行",
+      "sourceUrl": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-en26Q4.pdf?source=external",
+      "terms": "全新客戶於新卡發出後3個月內累積零售簽賬滿HK$5,000享HK$500現金回贈，期內成功申請一次Flexi Shopping分期再享HK$100。須下載及登記DBS Card+並確認實體卡。",
+      "title": "DBS Eminent迎新高達HK$600現金回贈",
+      "valueScore": 600,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$600 現金回贈",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "dbs-black"
+      ],
+      "expiry": "2027-01-06",
+      "id": "welcome-dbs-black",
+      "lastVerified": "2026-12-11",
+      "merchant": "DBS星展銀行",
+      "sourceUrl": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-en26Q4.pdf?source=external",
+      "terms": "全新客戶二選一：新卡發出後3個月內累積零售簽賬滿HK$5,000享HK$500現金回贈，或簽賬滿HK$8,000／HK$20,000／HK$60,000享8,000／12,000／30,000里；期內成功申請一次Flexi Shopping分期再享HK$100或2,000里。須下載及登記DBS Card+並確認實體卡。",
+      "title": "DBS Black迎新高達HK$600現金回贈或32,000里",
+      "valueScore": 600,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$2,100 現金獎賞",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "earnmore"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-earnmore-moneysmart",
+      "lastVerified": "2026-12-11",
+      "merchant": "安信信貸",
+      "sourceUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/earnmore-unionpay-card?provider_slugs%5B%5D=-1&category_slug=annual-fee-waiver&sort_by=recommended",
+      "terms": "全新安信客戶須經MoneySmart申請：免簽賬送3,000 SmartPoints（值HK$300）及HK$300現金回贈，另發卡後首90天簽賬滿HK$30,000可享HK$1,800現金回贈（已包括額外高達2%回贈）。",
+      "title": "EarnMORE銀聯鑽石卡迎新高達HK$2,100現金獎賞",
+      "valueScore": 2100,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$1,300 現金獎賞",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "wewa"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-wewa-moneysmart",
+      "lastVerified": "2026-12-11",
+      "merchant": "安信信貸",
+      "sourceUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/primecredit/welcome-offer",
+      "terms": "全新安信客戶須於2026年12月31日或之前經MoneySmart申請，批卡後免簽賬送3,000 SmartPoints（值HK$300）；另選「賺盡HK$1,000現金回贈」，發卡後首90天簽賬滿HK$12,000可享HK$1,000現金回贈。",
+      "title": "WeWa信用卡迎新高達HK$1,300現金獎賞",
+      "valueScore": 1300,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "高達HK$5,250 等值獎賞",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "amex-platinum"
+      ],
+      "expiry": "2026-12-20",
+      "id": "welcome-amex-platinum-moneysmart",
+      "lastVerified": "2026-12-11",
+      "merchant": "美國運通",
+      "sourceUrl": "https://www.moneysmart.hk/en/credit-cards/platinum-card?provider_slugs%5B%5D=american-express&category_slug=entertainment&sort_by=recommended",
+      "terms": "全新美國運通卡會員須於2026年12月1日至20日經MoneySmart申請，批卡後首6個月簽賬滿HK$60,000可享HK$3,000簽賬回贈，首3個月八達通單一增值滿HK$600再送HK$50；第15至17個月作任何合資格簽賬另送660,000積分（等值HK$2,200簽賬回贈或36,666里）。",
+      "title": "美國運通白金卡迎新高達HK$5,250簽賬回贈等值獎賞",
+      "valueScore": 5250,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "高達26,000 里 + HK$50",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "amex-explorer"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-amex-explorer-miles",
+      "lastVerified": "2026-12-11",
+      "merchant": "美國運通",
+      "sourceUrl": "https://www.americanexpress.com/content/dam/amex/hk/ch/campaigns/explorer-credit-card/Explorer_BAUWelcomeOffer_TnC_CH.pdf?ref=jetsohk101.com",
+      "terms": "全新美國運通卡會員須經網上指定連結於2026年12月31日或之前申請，批卡後首3個月本地簽賬滿HK$8,000及累積簽賬滿HK$30,000並登記本地簽賬賞計劃，可享高達26,000里；首3個月八達通單一增值滿HK$600再送HK$50簽賬回贈。",
+      "title": "美國運通Explorer信用卡迎新高達26,000里",
+      "valueScore": 1610,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "高達HK$1,900 現金獎賞",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "welab"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-welab-msmart-msteat",
+      "lastVerified": "2026-12-11",
+      "merchant": "匯立銀行 WeLab Bank",
+      "sourceUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/welcome-offer",
+      "terms": "新客戶須於2026年12月31日或之前憑MoneySmart推薦碼「MSTEAT」開立WeLab Bank核心賬戶，啟用Global Wallet扣賬卡後30日內餐飲消費滿HK$500可享HK$300現金，累積合資格餐飲消費滿HK$15,000再享合共高達HK$1,600現金回贈。",
+      "title": "WeLab Bank開戶迎新高達HK$1,900現金獎賞",
+      "valueScore": 1900,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$1,750 現金獎賞",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "sim-world"
+      ],
+      "expiry": "2026-12-20",
+      "id": "welcome-sim-world-moneysmart",
+      "lastVerified": "2026-12-11",
+      "merchant": "sim（亞洲聯合財務）",
+      "sourceUrl": "https://www.moneysmart.hk/en/credit-cards/hot-picks-credit-cards",
+      "terms": "全新客戶須於2026年12月20日或之前經MoneySmart申請，批卡後30日內簽賬滿HK$100可享HK$1,000現金，申請後3小時內完成電子身份驗證再送HK$50；另發卡後90日內簽賬滿HK$8,000可享HK$700現金回贈或Apple Store禮品卡。",
+      "title": "sim World Mastercard迎新高達HK$1,750現金獎賞",
+      "valueScore": 1750,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$500 現金回贈",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "dahsing-one"
+      ],
+      "expiry": "2026-12-31",
+      "id": "welcome-dahsing-one-cashback",
+      "lastVerified": "2026-12-11",
+      "merchant": "大新銀行",
+      "sourceUrl": "https://www.dahsing.com/html/tc/credit_card/card_products/generic/sc_one_credit_card_pl.html",
+      "terms": "全新大新信用卡客戶須於2026年12月31日或之前成功申請，發卡後首2個月內累積合資格簽賬滿HK$5,000及作最少5次合資格簽賬交易，可享HK$500現金回贈。",
+      "title": "大新ONE+信用卡迎新HK$500現金回贈",
+      "valueScore": 500,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
+      "discountLabel": "HK$500 現金回贈",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "bea-goal"
+      ],
+      "expiry": "2027-01-13",
+      "id": "welcome-bea-goal-cashback",
+      "lastVerified": "2026-12-11",
+      "merchant": "東亞銀行",
+      "sourceUrl": "https://www.hkbea.com/pdf/en/credit-card/BEAGOAL/GOALWO_EN.pdf",
+      "terms": "新客戶須於2027年1月13日或之前成功申請BEA GOAL信用卡，發卡後首3個月內成功確認新卡並累積合資格簽賬滿HK$5,000，可享HK$500現金回贈。",
+      "title": "BEA GOAL信用卡迎新HK$500現金回贈",
+      "valueScore": 500,
+      "welcome": true
     }
   ]
 }
