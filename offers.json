@@ -1832,7 +1832,8 @@
       "valueScore": 300,
       "welcome": true,
       "enTitle": "HSBC Red welcome offer: $300 RewardCash",
-      "enTerms": "New HSBC credit card customers who apply online and accumulate HK$5,800 in eligible spending within the first 60 calendar days after card issuance get $300 RewardCash. Customers who cancelled an HSBC personal credit card basic card in the past 12 months are not eligible."
+      "enTerms": "New HSBC credit card customers who apply online and accumulate HK$5,800 in eligible spending within the first 60 calendar days after card issuance get $300 RewardCash. Customers who cancelled an HSBC personal credit card basic card in the past 12 months are not eligible.",
+      "welcomeCategory": "Online"
     },
     {
       "category": "Welcome",
@@ -1852,7 +1853,8 @@
       "valueScore": 1250,
       "welcome": true,
       "enTitle": "HSBC EveryMile welcome offer: up to $1,250 RewardCash (25,000 miles)",
-      "enTerms": "New customers who apply via the HSBC website, online banking or the HSBC HK App get $800 RewardCash on HK$8,000 spending within the first 60 days after issuance, or $1,250 (redeemable for 25,000 miles) on HK$25,000 spending. Customers who cancelled an HSBC personal credit card basic card in the past 12 months are not eligible."
+      "enTerms": "New customers who apply via the HSBC website, online banking or the HSBC HK App get $800 RewardCash on HK$8,000 spending within the first 60 days after issuance, or $1,250 (redeemable for 25,000 miles) on HK$25,000 spending. Customers who cancelled an HSBC personal credit card basic card in the past 12 months are not eligible.",
+      "welcomeCategory": "Travel"
     },
     {
       "category": "Welcome",
@@ -1872,7 +1874,8 @@
       "valueScore": 800,
       "welcome": true,
       "enTitle": "HSBC Visa Signature welcome offer: $800 RewardCash",
-      "enTerms": "New customers who apply online and accumulate HK$8,000 in eligible spending within the first 60 days after issuance get $800 RewardCash (existing customers get $200). Customers who cancelled an HSBC personal credit card basic card in the past 12 months are not eligible."
+      "enTerms": "New customers who apply online and accumulate HK$8,000 in eligible spending within the first 60 days after issuance get $800 RewardCash (existing customers get $200). Customers who cancelled an HSBC personal credit card basic card in the past 12 months are not eligible.",
+      "welcomeCategory": "Shopping"
     },
     {
       "category": "Welcome",
@@ -1892,7 +1895,8 @@
       "valueScore": 1080,
       "welcome": true,
       "enTitle": "HSBC Pulse UnionPay Dual Currency Diamond welcome offer: up to $1,080 RewardCash",
-      "enTerms": "New customers get $800 RewardCash on HK$/RMB 8,000 spending within the first 60 days after issuance; apply online by 31 December 2026 with promo code \"HSBCPULSE\" and earn an extra $10 per HK$/RMB 50 spent via QR code payment, capped at $280. Customers who cancelled an HSBC personal credit card basic card in the past 12 months are not eligible."
+      "enTerms": "New customers get $800 RewardCash on HK$/RMB 8,000 spending within the first 60 days after issuance; apply online by 31 December 2026 with promo code \"HSBCPULSE\" and earn an extra $10 per HK$/RMB 50 spent via QR code payment, capped at $280. Customers who cancelled an HSBC personal credit card basic card in the past 12 months are not eligible.",
+      "welcomeCategory": "Online"
     },
     {
       "category": "Welcome",
@@ -1912,7 +1916,8 @@
       "valueScore": 1700,
       "welcome": true,
       "enTitle": "HSBC easy card (formerly Platinum Visa) welcome offer: up to HK$1,700 in rewards",
-      "enTerms": "New customers who apply online with promo code \"HSBCEASY\", spend HK$5,800 within the first 60 days after issuance and link the MoneyBack App within the first 30 days get $600 RewardCash or 35,000 MoneyBack points (worth $700), plus a HK$1,000 PARKnSHOP e-voucher. The extra gift promotion runs to 7 January 2027; the basic welcome offer runs to 28 February 2027."
+      "enTerms": "New customers who apply online with promo code \"HSBCEASY\", spend HK$5,800 within the first 60 days after issuance and link the MoneyBack App within the first 30 days get $600 RewardCash or 35,000 MoneyBack points (worth $700), plus a HK$1,000 PARKnSHOP e-voucher. The extra gift promotion runs to 7 January 2027; the basic welcome offer runs to 28 February 2027.",
+      "welcomeCategory": "Shopping"
     },
     {
       "category": "Welcome",
@@ -1932,7 +1937,8 @@
       "valueScore": 2000,
       "welcome": true,
       "enTitle": "Citi Cash Back welcome offer: HK$2,000 voucher via MoneySmart",
-      "enTerms": "New Citi credit card customers must apply via MoneySmart and be approved by 31 January 2027, then accumulate HK$4,000 in recognised spending within 30 days of card approval to choose a HK$2,000 PARKnSHOP e-voucher or one of eight reward options. The MoneySmart reward redemption form must be submitted by 10 January 2027."
+      "enTerms": "New Citi credit card customers must apply via MoneySmart and be approved by 31 January 2027, then accumulate HK$4,000 in recognised spending within 30 days of card approval to choose a HK$2,000 PARKnSHOP e-voucher or one of eight reward options. The MoneySmart reward redemption form must be submitted by 10 January 2027.",
+      "welcomeCategory": "Travel"
     },
     {
       "category": "Welcome",
@@ -1952,7 +1958,8 @@
       "valueScore": 2000,
       "welcome": true,
       "enTitle": "Citi PremierMiles welcome offer: HK$2,000 voucher via MoneySmart",
-      "enTerms": "New Citi credit card customers must apply via MoneySmart and be approved by 31 January 2027, then accumulate HK$4,000 in recognised spending within 30 days of card approval to choose a HK$2,000 PARKnSHOP e-voucher or one of eight reward options. The MoneySmart reward redemption form must be submitted by 10 January 2027."
+      "enTerms": "New Citi credit card customers must apply via MoneySmart and be approved by 31 January 2027, then accumulate HK$4,000 in recognised spending within 30 days of card approval to choose a HK$2,000 PARKnSHOP e-voucher or one of eight reward options. The MoneySmart reward redemption form must be submitted by 10 January 2027.",
+      "welcomeCategory": "Travel"
     },
     {
       "category": "Welcome",
@@ -1972,7 +1979,8 @@
       "valueScore": 4600,
       "welcome": true,
       "enTitle": "Citi Prestige welcome offer: HK$1,600 cashback + 30,000 miles",
-      "enTerms": "New customers who apply via the designated link and are approved by 31 January 2027 get HK$1,600 cashback on HK$5,000 cumulative recognised spending within the first 2 months after issuance, with at least 1 recognised transaction per month; paying the first-year annual fee of HK$3,800 in full earns a further 360,000 points (equivalent to 30,000 miles)."
+      "enTerms": "New customers who apply via the designated link and are approved by 31 January 2027 get HK$1,600 cashback on HK$5,000 cumulative recognised spending within the first 2 months after issuance, with at least 1 recognised transaction per month; paying the first-year annual fee of HK$3,800 in full earns a further 360,000 points (equivalent to 30,000 miles).",
+      "welcomeCategory": "Travel"
     },
     {
       "category": "Welcome",
@@ -1992,7 +2000,8 @@
       "valueScore": 1200,
       "welcome": true,
       "enTitle": "Standard Chartered Simply Cash welcome offer: HK$1,200 cashback",
-      "enTerms": "New Standard Chartered credit card customers must hold Premium Banking, Priority Banking or Priority Private and maintain a total balance of HK$100,000 or more until the cashback is credited, apply via the Standard Chartered website, and accumulate HK$3,000 in eligible spending within the first 2 months after issuance to get HK$1,200 cashback. Customers who cancelled a Standard Chartered or MANHATTAN credit card principal card in the past 6 months are not eligible."
+      "enTerms": "New Standard Chartered credit card customers must hold Premium Banking, Priority Banking or Priority Private and maintain a total balance of HK$100,000 or more until the cashback is credited, apply via the Standard Chartered website, and accumulate HK$3,000 in eligible spending within the first 2 months after issuance to get HK$1,200 cashback. Customers who cancelled a Standard Chartered or MANHATTAN credit card principal card in the past 6 months are not eligible.",
+      "welcomeCategory": "Shopping"
     },
     {
       "category": "Welcome",
@@ -2012,7 +2021,8 @@
       "valueScore": 4000,
       "welcome": true,
       "enTitle": "Standard Chartered Cathay Mastercard welcome offer: up to 40,000 Asia Miles",
-      "enTerms": "New Standard Chartered credit card customers who apply via the Standard Chartered website get 10,000 miles on HK$5,000, 20,000 miles on HK$40,000, or 40,000 miles on HK$110,000 cumulative eligible spending within the first 2 months after issuance. Customers who cancelled a Standard Chartered or MANHATTAN credit card principal card in the past 6 months are not eligible."
+      "enTerms": "New Standard Chartered credit card customers who apply via the Standard Chartered website get 10,000 miles on HK$5,000, 20,000 miles on HK$40,000, or 40,000 miles on HK$110,000 cumulative eligible spending within the first 2 months after issuance. Customers who cancelled a Standard Chartered or MANHATTAN credit card principal card in the past 6 months are not eligible.",
+      "welcomeCategory": "Dining"
     },
     {
       "category": "Welcome",
@@ -2032,7 +2042,8 @@
       "valueScore": 800,
       "welcome": true,
       "enTitle": "Standard Chartered Smart welcome offer: HK$800 cashback",
-      "enTerms": "New Standard Chartered credit card customers must apply via the Standard Chartered website and be issued a Smart card by 31 December 2026, then accumulate HK$3,500 in eligible spending within the first 1 month after issuance to get HK$800 cashback, shown on the \"360° Rewards\" platform within 4 months of issuance and redeemable by the cardholder (minimum HK$50 per redemption). Octopus automatic add value, e-wallet person-to-person transfers, online bill payments and insurance premiums do not count toward the welcome spending. Customers who cancelled a Standard Chartered or MANHATTAN credit card principal card in the past 6 months are not eligible."
+      "enTerms": "New Standard Chartered credit card customers must apply via the Standard Chartered website and be issued a Smart card by 31 December 2026, then accumulate HK$3,500 in eligible spending within the first 1 month after issuance to get HK$800 cashback, shown on the \"360° Rewards\" platform within 4 months of issuance and redeemable by the cardholder (minimum HK$50 per redemption). Octopus automatic add value, e-wallet person-to-person transfers, online bill payments and insurance premiums do not count toward the welcome spending. Customers who cancelled a Standard Chartered or MANHATTAN credit card principal card in the past 6 months are not eligible.",
+      "welcomeCategory": "Groceries"
     },
     {
       "category": "Welcome",
@@ -2052,7 +2063,8 @@
       "valueScore": 1700,
       "welcome": true,
       "enTitle": "Mox Card (CashBack) welcome offer: up to HK$1,700 cash",
-      "enTerms": "New Mox customers must open an account via MoneySmart with invitation code MOXFLASHMS3 and get their card approved: HK$500 cash on approval with no spending required, plus a further HK$1,200 cash on HK$2,000 spending within 30 days of approval. The MoneySmart reward redemption form must be submitted by 31 March 2027."
+      "enTerms": "New Mox customers must open an account via MoneySmart with invitation code MOXFLASHMS3 and get their card approved: HK$500 cash on approval with no spending required, plus a further HK$1,200 cash on HK$2,000 spending within 30 days of approval. The MoneySmart reward redemption form must be submitted by 31 March 2027.",
+      "welcomeCategory": "Shopping"
     },
     {
       "category": "Welcome",
@@ -2072,7 +2084,8 @@
       "valueScore": 1700,
       "welcome": true,
       "enTitle": "Mox Card (Asia Miles) welcome offer: up to HK$1,700 cash",
-      "enTerms": "New Mox customers must open an account via MoneySmart with invitation code MOXFLASHMS3 and get their card approved: HK$500 cash on approval with no spending required, plus a further HK$1,200 cash on HK$2,000 spending within 30 days of approval. The MoneySmart reward redemption form must be submitted by 31 March 2027."
+      "enTerms": "New Mox customers must open an account via MoneySmart with invitation code MOXFLASHMS3 and get their card approved: HK$500 cash on approval with no spending required, plus a further HK$1,200 cash on HK$2,000 spending within 30 days of approval. The MoneySmart reward redemption form must be submitted by 31 March 2027.",
+      "welcomeCategory": "Online"
     },
     {
       "category": "Welcome",
@@ -2092,7 +2105,8 @@
       "valueScore": 700,
       "welcome": true,
       "enTitle": "Hang Seng MMPOWER welcome offer: $700 +FUN Dollars",
-      "enTerms": "New credit card customers who accumulate HK$5,000 in eligible spending within 60 days of card issuance get $700 +FUN Dollars (existing customers get $300)."
+      "enTerms": "New credit card customers who accumulate HK$5,000 in eligible spending within 60 days of card issuance get $700 +FUN Dollars (existing customers get $300).",
+      "welcomeCategory": "Dining"
     },
     {
       "category": "Welcome",
@@ -2112,7 +2126,8 @@
       "valueScore": 1200,
       "welcome": true,
       "enTitle": "Hang Seng Travel+ dining welcome offer: up to $1,200 +FUN Dollars",
-      "enTerms": "New credit card customers choose one of two options: $1,200 +FUN Dollars on HK$8,000 cumulative eligible dining spending within 60 days of issuance, or $700 +FUN Dollars on HK$5,000 general eligible spending. Applications must be approved and cards issued by 31 January 2027."
+      "enTerms": "New credit card customers choose one of two options: $1,200 +FUN Dollars on HK$8,000 cumulative eligible dining spending within 60 days of issuance, or $700 +FUN Dollars on HK$5,000 general eligible spending. Applications must be approved and cards issued by 31 January 2027.",
+      "welcomeCategory": "Dining"
     },
     {
       "category": "Welcome",
@@ -2132,7 +2147,8 @@
       "valueScore": 700,
       "welcome": true,
       "enTitle": "Hang Seng enJoy welcome offer: 140,000 yuu points",
-      "enTerms": "New credit card customers must apply and be approved during the promotion period, link their enJoy card to the yuu Rewards Programme and accumulate HK$5,000 in eligible retail spending within 60 days of issuance to get 140,000 yuu points (existing customers get 60,000 points)."
+      "enTerms": "New credit card customers must apply and be approved during the promotion period, link their enJoy card to the yuu Rewards Programme and accumulate HK$5,000 in eligible retail spending within 60 days of issuance to get 140,000 yuu points (existing customers get 60,000 points).",
+      "welcomeCategory": "Dining"
     },
     {
       "category": "Welcome",
@@ -2152,7 +2168,8 @@
       "valueScore": 600,
       "welcome": true,
       "enTitle": "BOC Cheers Visa Signature welcome offer: 150,000 points",
-      "enTerms": "New customers who successfully apply for a BOC Cheers Visa Signature card, activate it and accumulate HK$10,000 in spending within the month of issuance and the following two calendar months get a 150,000-point reward. The Visa Infinite version is HK$12,000 spending for 225,000 points (about HK$900)."
+      "enTerms": "New customers who successfully apply for a BOC Cheers Visa Signature card, activate it and accumulate HK$10,000 in spending within the month of issuance and the following two calendar months get a 150,000-point reward. The Visa Infinite version is HK$12,000 spending for 225,000 points (about HK$900).",
+      "welcomeCategory": "Dining"
     },
     {
       "category": "Welcome",
@@ -2172,7 +2189,8 @@
       "valueScore": 500,
       "welcome": true,
       "enTitle": "BOC Chill World welcome offer: HK$500 cashback",
-      "enTerms": "New customers who successfully apply for a BOC Chill World Mastercard, activate it and accumulate HK$5,000 in spending within the month of issuance and the following two calendar months get HK$500 cashback. The Chill Platinum version is HK$3,000 spending for HK$300, with a further HK$300 when applying via the designated link or a student branch."
+      "enTerms": "New customers who successfully apply for a BOC Chill World Mastercard, activate it and accumulate HK$5,000 in spending within the month of issuance and the following two calendar months get HK$500 cashback. The Chill Platinum version is HK$3,000 spending for HK$300, with a further HK$300 when applying via the designated link or a student branch.",
+      "welcomeCategory": "Shopping"
     },
     {
       "category": "Welcome",
@@ -2192,7 +2210,8 @@
       "valueScore": 500,
       "welcome": true,
       "enTitle": "BOC SOGO Visa welcome offer: HK$500 SOGO e-shopping voucher",
-      "enTerms": "New customers who successfully apply, activate the card and accumulate HK$5,000 in spending within the month of issuance and the following two calendar months can choose a HK$500 SOGO e-shopping voucher (register for SOGO Rewards and provide the membership number) or 10% mobile-payment cashback (capped at HK$300)."
+      "enTerms": "New customers who successfully apply, activate the card and accumulate HK$5,000 in spending within the month of issuance and the following two calendar months can choose a HK$500 SOGO e-shopping voucher (register for SOGO Rewards and provide the membership number) or 10% mobile-payment cashback (capped at HK$300).",
+      "welcomeCategory": "Shopping"
     },
     {
       "category": "Welcome",
@@ -2212,7 +2231,8 @@
       "valueScore": 600,
       "welcome": true,
       "enTitle": "DBS Eminent welcome offer: up to HK$600 cashback",
-      "enTerms": "New customers get HK$500 cashback on HK$5,000 cumulative retail spending within 3 months of new card issuance, plus a further HK$100 for successfully applying for one Flexi Shopping instalment in the same period. Download and register DBS Card+ and confirm the physical card."
+      "enTerms": "New customers get HK$500 cashback on HK$5,000 cumulative retail spending within 3 months of new card issuance, plus a further HK$100 for successfully applying for one Flexi Shopping instalment in the same period. Download and register DBS Card+ and confirm the physical card.",
+      "welcomeCategory": "Shopping"
     },
     {
       "category": "Welcome",
@@ -2232,7 +2252,8 @@
       "valueScore": 600,
       "welcome": true,
       "enTitle": "DBS Black welcome offer: up to HK$600 cashback or 32,000 miles",
-      "enTerms": "New customers choose one of two options: HK$500 cashback on HK$5,000 cumulative retail spending within 3 months of new card issuance, or 8,000 / 12,000 / 30,000 miles on HK$8,000 / HK$20,000 / HK$60,000 spending; a further HK$100 or 2,000 miles for successfully applying for one Flexi Shopping instalment in the same period. Download and register DBS Card+ and confirm the physical card."
+      "enTerms": "New customers choose one of two options: HK$500 cashback on HK$5,000 cumulative retail spending within 3 months of new card issuance, or 8,000 / 12,000 / 30,000 miles on HK$8,000 / HK$20,000 / HK$60,000 spending; a further HK$100 or 2,000 miles for successfully applying for one Flexi Shopping instalment in the same period. Download and register DBS Card+ and confirm the physical card.",
+      "welcomeCategory": "Travel"
     },
     {
       "category": "Welcome",
@@ -2252,7 +2273,8 @@
       "valueScore": 2100,
       "welcome": true,
       "enTitle": "EarnMORE UnionPay Diamond welcome offer: up to HK$2,100 cash rewards",
-      "enTerms": "New PrimeCredit customers must apply via MoneySmart: 3,000 SmartPoints (worth HK$300) and HK$300 cashback with no spending required, plus HK$1,800 cashback on HK$30,000 spending within the first 90 days after issuance (including up to an extra 2% cashback)."
+      "enTerms": "New PrimeCredit customers must apply via MoneySmart: 3,000 SmartPoints (worth HK$300) and HK$300 cashback with no spending required, plus HK$1,800 cashback on HK$30,000 spending within the first 90 days after issuance (including up to an extra 2% cashback).",
+      "welcomeCategory": "Travel"
     },
     {
       "category": "Welcome",
@@ -2272,7 +2294,8 @@
       "valueScore": 1300,
       "welcome": true,
       "enTitle": "WeWa welcome offer: up to HK$1,300 cash rewards",
-      "enTerms": "New PrimeCredit customers must apply via MoneySmart by 31 December 2026: 3,000 SmartPoints (worth HK$300) on approval with no spending required; or choose the \"Earn HK$1,000 cashback\" option, with HK$1,000 cashback on HK$12,000 spending within the first 90 days after issuance."
+      "enTerms": "New PrimeCredit customers must apply via MoneySmart by 31 December 2026: 3,000 SmartPoints (worth HK$300) on approval with no spending required; or choose the \"Earn HK$1,000 cashback\" option, with HK$1,000 cashback on HK$12,000 spending within the first 90 days after issuance.",
+      "welcomeCategory": "Entertainment"
     },
     {
       "category": "Welcome",
@@ -2292,7 +2315,8 @@
       "valueScore": 5250,
       "welcome": true,
       "enTitle": "American Express Platinum welcome offer: up to HK$5,250 in statement-credit-equivalent rewards",
-      "enTerms": "New American Express cardmembers must apply via MoneySmart between 1 and 20 December 2026: HK$3,000 statement credit on HK$60,000 spending within the first 6 months after approval, plus HK$50 for a single Octopus add-value of HK$600 or more within the first 3 months; a further 660,000 points (worth HK$2,200 in statement credit or 36,666 miles) for any eligible transaction in months 15–17."
+      "enTerms": "New American Express cardmembers must apply via MoneySmart between 1 and 20 December 2026: HK$3,000 statement credit on HK$60,000 spending within the first 6 months after approval, plus HK$50 for a single Octopus add-value of HK$600 or more within the first 3 months; a further 660,000 points (worth HK$2,200 in statement credit or 36,666 miles) for any eligible transaction in months 15–17.",
+      "welcomeCategory": "Travel"
     },
     {
       "category": "Welcome",
@@ -2312,7 +2336,8 @@
       "valueScore": 1610,
       "welcome": true,
       "enTitle": "American Express Explorer welcome offer: up to 26,000 miles",
-      "enTerms": "New American Express cardmembers must apply via the designated online link by 31 December 2026, then spend HK$8,000 locally and HK$30,000 in total within the first 3 months after approval and register for the Local Spend Rewards programme to get up to 26,000 miles; a single Octopus add-value of HK$600 or more within the first 3 months earns a further HK$50 statement credit."
+      "enTerms": "New American Express cardmembers must apply via the designated online link by 31 December 2026, then spend HK$8,000 locally and HK$30,000 in total within the first 3 months after approval and register for the Local Spend Rewards programme to get up to 26,000 miles; a single Octopus add-value of HK$600 or more within the first 3 months earns a further HK$50 statement credit.",
+      "welcomeCategory": "Travel"
     },
     {
       "category": "Welcome",
@@ -2332,7 +2357,8 @@
       "valueScore": 1900,
       "welcome": true,
       "enTitle": "WeLab Bank account-opening welcome offer: up to HK$1,900 cash rewards",
-      "enTerms": "New customers must open a WeLab Bank core account by 31 December 2026 using MoneySmart referral code \"MSTEAT\": after activating the Global Wallet debit card, HK$300 cash on HK$500 dining spend within 30 days, plus up to HK$1,600 total cashback on cumulative eligible dining spend of HK$15,000."
+      "enTerms": "New customers must open a WeLab Bank core account by 31 December 2026 using MoneySmart referral code \"MSTEAT\": after activating the Global Wallet debit card, HK$300 cash on HK$500 dining spend within 30 days, plus up to HK$1,600 total cashback on cumulative eligible dining spend of HK$15,000.",
+      "welcomeCategory": "Dining"
     },
     {
       "category": "Welcome",
@@ -2352,7 +2378,8 @@
       "valueScore": 1750,
       "welcome": true,
       "enTitle": "sim World Mastercard welcome offer: up to HK$1,750 cash rewards",
-      "enTerms": "New customers must apply via MoneySmart by 20 December 2026: HK$1,000 cash on HK$100 spending within 30 days of approval, plus HK$50 for completing electronic identity verification within 3 hours of application; a further HK$700 cashback or Apple Store gift card on HK$8,000 spending within 90 days of issuance."
+      "enTerms": "New customers must apply via MoneySmart by 20 December 2026: HK$1,000 cash on HK$100 spending within 30 days of approval, plus HK$50 for completing electronic identity verification within 3 hours of application; a further HK$700 cashback or Apple Store gift card on HK$8,000 spending within 90 days of issuance.",
+      "welcomeCategory": "Shopping"
     },
     {
       "category": "Welcome",
@@ -2372,7 +2399,8 @@
       "valueScore": 500,
       "welcome": true,
       "enTitle": "Dah Sing ONE+ welcome offer: HK$500 cashback",
-      "enTerms": "New Dah Sing credit card customers must successfully apply by 31 December 2026, then accumulate HK$5,000 in eligible spending and make at least 5 eligible transactions within the first 2 months after issuance to get HK$500 cashback."
+      "enTerms": "New Dah Sing credit card customers must successfully apply by 31 December 2026, then accumulate HK$5,000 in eligible spending and make at least 5 eligible transactions within the first 2 months after issuance to get HK$500 cashback.",
+      "welcomeCategory": "Dining"
     },
     {
       "category": "Welcome",
@@ -2392,7 +2420,8 @@
       "valueScore": 500,
       "welcome": true,
       "enTitle": "BEA GOAL welcome offer: HK$500 cashback",
-      "enTerms": "New customers must successfully apply for a BEA GOAL card by 13 January 2027, then confirm the new card and accumulate HK$5,000 in eligible spending within the first 3 months after issuance to get HK$500 cashback."
+      "enTerms": "New customers must successfully apply for a BEA GOAL card by 13 January 2027, then confirm the new card and accumulate HK$5,000 in eligible spending within the first 3 months after issuance to get HK$500 cashback.",
+      "welcomeCategory": "Online"
     }
   ]
 }
