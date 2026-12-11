@@ -1812,6 +1812,24 @@
     },
     {
       "category": "Welcome",
+      "discountLabel": "HK$800 現金回贈",
+      "distanceKm": 0,
+      "district": "Online",
+      "eligibleCardIds": [
+        "sc-smart"
+      ],
+      "expiry": "2027-01-03",
+      "id": "welcome-sc-smart",
+      "lastVerified": "2026-12-11",
+      "merchant": "渣打銀行",
+      "sourceUrl": "https://av.sc.com/hk/content/docs/hk-cc-tncs-downloadnow.pdf",
+      "terms": "全新渣打信用卡客戶須經渣打網頁申請並於2026年12月31日或之前獲發Smart信用卡，發卡後首1個月內累積合資格簽賬滿HK$3,500，可獲HK$800現金回贈，於發卡後4個月內顯示於「360°全面賞」平台，需自行換領（每次最低HK$50）。八達通自動增值、電子錢包個人轉賬、網上繳費及保費不計入迎新簽賬。過去6個月內曾取消渣打或MANHATTAN信用卡主卡者不合資格。",
+      "title": "渣打Smart信用卡迎新：HK$800現金回贈",
+      "valueScore": 800,
+      "welcome": true
+    },
+    {
+      "category": "Welcome",
       "discountLabel": "HK$1,700 現金",
       "distanceKm": 0,
       "district": "Online",
