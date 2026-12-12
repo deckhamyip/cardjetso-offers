@@ -9353,6 +9353,12 @@
      "district": "Eastern",
      "lat": 22.292,
      "lng": 114.2
+    },
+    {
+     "name": "馬鞍山新港城中心",
+     "district": "Sha Tin",
+     "lat": 22.42414,
+     "lng": 114.23146
     }
    ]
   },
