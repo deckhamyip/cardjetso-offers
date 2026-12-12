@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "source": "CardJetso curated feed, approved by Kenneth 2026-12-08. Always re-verify an offer at its source before relying on it.",
   "offers": [
     {
@@ -2422,6 +2422,58 @@
       "enTitle": "BEA GOAL welcome offer: HK$500 cashback",
       "enTerms": "New customers must successfully apply for a BEA GOAL card by 13 January 2027, then confirm the new card and accumulate HK$5,000 in eligible spending within the first 3 months after issuance to get HK$500 cashback.",
       "welcomeCategory": "Online"
+    },
+    {
+      "id": "hangseng-visa-tripcom-1360-2027",
+      "title": "恒生Visa信用卡Trip.com旅遊產品即減高達HK$1,360",
+      "merchant": "Trip.com",
+      "category": "Travel",
+      "eligibleCardIds": [
+        "hangseng-travel-plus",
+        "hangseng-enjoy"
+      ],
+      "discountLabel": "機票/酒店滿HK$2,000減HK$180",
+      "valueScore": 9,
+      "expiry": "2027-01-05",
+      "terms": "即日起至2027年1月5日，以恒生Visa信用卡於Trip.com預訂指定旅遊產品並輸入優惠碼：機票單一簽賬滿HK$2,000減HK$180（HASEFLIGHT180W）、酒店滿HK$2,000減HK$180（HASEHOTEL180W）、機票+酒店套票滿HK$2,000減HK$200（HASEBUNDLE200W）、旅行團滿HK$4,000減HK$200／滿HK$8,000減HK$400、郵輪滿HK$4,000減HK$200，合共即減高達HK$1,360。名額逢星期三00:00更新，先到先得；須以港幣直接簽賬，不適用於流動支付工具。",
+      "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp04/p81/eng/index.html",
+      "lastVerified": "2026-12-12",
+      "district": "Online",
+      "distanceKm": 0,
+      "enTitle": "Hang Seng Visa Trip.com instant discount up to HK$1,360",
+      "enTerms": "From now until 5 January 2027, book designated travel products on Trip.com with a Hang Seng Visa credit card and enter the promo code: HK$180 off flight bookings of HK$2,000 or more (HASEFLIGHT180W), HK$180 off hotel bookings of HK$2,000 or more (HASEHOTEL180W), HK$200 off flight+hotel packages of HK$2,000 or more (HASEBUNDLE200W), HK$200 off tours of HK$4,000 or more / HK$400 off tours of HK$8,000 or more, and HK$200 off cruises of HK$4,000 or more, up to HK$1,360 off in total. Quotas refresh every Wednesday at 00:00, first come first served; payment must be a direct HKD card transaction, mobile payment tools do not qualify."
+    },
+    {
+      "id": "mastercard-tripcom-100-off-3000-2027",
+      "title": "Mastercard Trip.com機票/酒店滿HK$3,000減HK$100",
+      "merchant": "Trip.com",
+      "category": "Travel",
+      "eligibleCardIds": [
+        "hsbc-red",
+        "citi-cash-back",
+        "citi-premiermiles",
+        "citi-prestige",
+        "sc-cathay-mastercard",
+        "sc-smart",
+        "mox-cashback",
+        "mox-asia-miles",
+        "hangseng-mmpower",
+        "boc-chill",
+        "dbs-black",
+        "welab",
+        "sim-world",
+        "dahsing-one"
+      ],
+      "discountLabel": "滿HK$3,000減HK$100",
+      "valueScore": 3.3,
+      "expiry": "2027-01-10",
+      "terms": "即日起至2027年1月10日，以香港或澳門發行之Mastercard於Trip.com預訂：機票淨額滿HK$3,000輸入MCFLIGHT減HK$100（中國內地國內航班不適用），預付酒店滿HK$3,000輸入MCHOTEL減HK$100，每項優惠於推廣期內最多可享4次。名額逢星期一00:00更新，先到先得；只限港幣簽賬，不適用於Apple Pay／Google Pay等流動支付工具及Trip Coins同用。",
+      "sourceUrl": "http://hk.trip.com/sale/w/qtb2r0nfiq4ao99a/hkmastercard26-27.html?fontFactor=100&from_native_page=1&locale=en-HK&transparentBar=1&wkp=1",
+      "lastVerified": "2026-12-12",
+      "district": "Online",
+      "distanceKm": 0,
+      "enTitle": "Mastercard Trip.com HK$100 off flights/hotels over HK$3,000",
+      "enTerms": "From now until 10 January 2027, book on Trip.com with a Mastercard issued in Hong Kong or Macau: HK$100 off flight bookings with a net fare of HK$3,000 or more with code MCFLIGHT (domestic flights within Mainland China excluded), and HK$100 off prepaid hotel bookings of HK$3,000 or more with code MCHOTEL; each offer can be enjoyed up to 4 times during the promotion period. Quotas refresh every Monday at 00:00, first come first served; HKD transactions only, not applicable to mobile payment tools such as Apple Pay/Google Pay or use with Trip Coins."
     }
   ]
 }
