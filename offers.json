@@ -88,130 +88,280 @@
    "enTerms": "Enjoy 8% RewardCash rebate at designated merchants including Sushiro, TamJai and Suica. You can apply for this card online by 28 February 2027.",
    "locations": [
     {
-     "name": "上環無限極廣場",
-     "district": "Central and Western",
-     "lat": 22.286,
-     "lng": 114.151
-    },
-    {
-     "name": "灣仔英皇集團中心",
-     "district": "Wan Chai",
-     "lat": 22.278,
-     "lng": 114.173
-    },
-    {
-     "name": "北角匯",
-     "district": "Eastern",
-     "lat": 22.293,
-     "lng": 114.2
-    },
-    {
-     "name": "香港仔利港商場",
      "district": "Southern",
      "lat": 22.248,
-     "lng": 114.155
+     "lng": 114.155,
+     "name": "香港仔利港商場"
     },
     {
-     "name": "佐敦",
-     "district": "Yau Tsim Mong",
-     "lat": 22.305,
-     "lng": 114.171
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.184,
+     "name": "銅鑼灣廣場二期"
     },
     {
-     "name": "旺角瓊華中心",
-     "district": "Yau Tsim Mong",
-     "lat": 22.318,
-     "lng": 114.17
-    },
-    {
-     "name": "深水埗西九龍中心",
      "district": "Sham Shui Po",
      "lat": 22.331,
-     "lng": 114.163
+     "lng": 114.162,
+     "name": "深水埗西九龍中心"
     },
     {
-     "name": "黃埔天地",
-     "district": "Kowloon City",
-     "lat": 22.305,
-     "lng": 114.19
-    },
-    {
-     "name": "啟德零售館",
-     "district": "Kowloon City",
-     "lat": 22.323,
-     "lng": 114.196
-    },
-    {
-     "name": "黃大仙",
-     "district": "Wong Tai Sin",
-     "lat": 22.342,
-     "lng": 114.194
-    },
-    {
-     "name": "九龍灣德福廣場",
-     "district": "Kwun Tong",
-     "lat": 22.324,
-     "lng": 114.213
-    },
-    {
-     "name": "觀塘開源道",
-     "district": "Kwun Tong",
-     "lat": 22.312,
-     "lng": 114.226
-    },
-    {
-     "name": "葵芳新都會廣場",
-     "district": "Kwai Tsing",
-     "lat": 22.357,
-     "lng": 114.128
-    },
-    {
-     "name": "荃灣廣場",
-     "district": "Tsuen Wan",
-     "lat": 22.37,
-     "lng": 114.113
-    },
-    {
-     "name": "屯門市廣場",
-     "district": "Tuen Mun",
-     "lat": 22.395,
-     "lng": 113.976
-    },
-    {
-     "name": "元朗千色匯",
-     "district": "Yuen Long",
-     "lat": 22.444,
-     "lng": 114.035
-    },
-    {
-     "name": "粉嶺中心",
      "district": "North",
      "lat": 22.492,
-     "lng": 114.139
+     "lng": 114.139,
+     "name": "粉嶺中心"
     },
     {
-     "name": "大埔超級城",
-     "district": "Tai Po",
-     "lat": 22.454,
-     "lng": 114.171
+     "district": "Sai Kung",
+     "lat": 22.315,
+     "lng": 114.264,
+     "name": "坑口TKO Gateway"
     },
     {
-     "name": "沙田中心",
+     "district": "Eastern",
+     "lat": 22.291,
+     "lng": 114.2,
+     "name": "北角匯二期"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.305,
+     "lng": 114.171,
+     "name": "佐敦薈"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.32,
+     "lng": 114.198,
+     "name": "啟德零售館二"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.325,
+     "lng": 114.214,
+     "name": "九龍灣淘大商場"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.324,
+     "lng": 114.213,
+     "name": "九龍灣德福廣場二期"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.357,
+     "lng": 114.127,
+     "name": "葵芳新都會廣場"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.311,
+     "lng": 114.225,
+     "name": "觀塘源成中心"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.337,
+     "lng": 114.148,
+     "name": "荔枝角麗新商業中心"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.309,
+     "lng": 114.237,
+     "name": "藍田啟田商場"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.339,
+     "lng": 114.186,
+     "name": "樂富廣場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.425,
+     "lng": 114.231,
+     "name": "馬鞍山新港城中心"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.359,
+     "lng": 114.108,
+     "name": "青衣城一期"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.337,
+     "lng": 114.197,
+     "name": "新蒲崗Mikiki"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.318,
+     "lng": 114.169,
+     "name": "旺角瓊華中心"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.322,
+     "lng": 114.174,
+     "name": "旺角東MOKO新世紀廣場"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.326,
+     "lng": 114.155,
+     "name": "南昌V Walk"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.381,
+     "lng": 114.188,
+     "name": "沙田新城市廣場三期"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.317,
+     "lng": 114.161,
+     "name": "大角咀奧海城二期"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.322,
+     "lng": 114.258,
+     "name": "寶琳新都城中心三期"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.288,
+     "lng": 114.213,
+     "name": "鰂魚涌柏蕙苑"
+    },
+    {
      "district": "Sha Tin",
      "lat": 22.382,
-     "lng": 114.189
+     "lng": 114.19,
+     "name": "沙田中心"
     },
     {
-     "name": "將軍澳康城",
+     "district": "North",
+     "lat": 22.502,
+     "lng": 114.128,
+     "name": "上水匯"
+    },
+    {
+     "district": "Central and Western",
+     "lat": 22.287,
+     "lng": 114.151,
+     "name": "上環無限極廣場"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.451,
+     "lng": 114.17,
+     "name": "大埔超級城"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.451,
+     "lng": 114.161,
+     "name": "太和廣場"
+    },
+    {
      "district": "Sai Kung",
-     "lat": 22.295,
-     "lng": 114.27
+     "lat": 22.296,
+     "lng": 114.27,
+     "name": "將軍澳康城The LOHAS"
     },
     {
-     "name": "馬鞍山新港城中心",
+     "district": "Yuen Long",
+     "lat": 22.462,
+     "lng": 114.002,
+     "name": "天水圍T Town"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.308,
+     "lng": 114.26,
+     "name": "將軍澳廣場"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.297,
+     "lng": 114.172,
+     "name": "尖沙咀加連威老道愛賓商業大廈"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.372,
+     "lng": 114.112,
+     "name": "荃灣綠楊坊"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.37,
+     "lng": 114.114,
+     "name": "荃灣廣場"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.394,
+     "lng": 113.976,
+     "name": "屯門市廣場一期"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.391,
+     "lng": 113.973,
+     "name": "屯門華都大道"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.278,
+     "lng": 114.173,
+     "name": "灣仔英皇集團中心"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.305,
+     "lng": 114.19,
+     "name": "黃埔享膳坊"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.304,
+     "lng": 114.188,
+     "name": "黃埔時尚坊二期"
+    },
+    {
      "district": "Sha Tin",
-     "lat": 22.424,
-     "lng": 114.232
+     "lat": 22.386,
+     "lng": 114.194,
+     "name": "沙田禾輋廣場"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.342,
+     "lng": 114.194,
+     "name": "黃大仙豪苑翔盈里"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.297,
+     "lng": 114.237,
+     "name": "油塘大本型"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.446,
+     "lng": 114.033,
+     "name": "元朗千色匯"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.445,
+     "lng": 114.035,
+     "name": "元朗廣場"
     }
    ]
   },
@@ -358,52 +508,52 @@
    "enTerms": "Monday to Thursday, pay with an HSBC Visa Signature card by mobile phone, Visa contactless, self-service ticket machine, website or mobile app to enjoy buy 1 get 1 free on regular 2D tickets and small popcorn, and 10% off regular 3D tickets; Friday to Sunday, regular 2D tickets are 20% off. Each offer can be used once per day, with a maximum of 4 free tickets per transaction for the same screening.",
    "locations": [
     {
-     "name": "中環娛樂行",
      "district": "Central and Western",
-     "lat": 22.284,
-     "lng": 114.157
+     "lat": 22.282,
+     "lng": 114.157,
+     "name": "中環娛樂行"
     },
     {
-     "name": "銅鑼灣時代廣場",
      "district": "Wan Chai",
      "lat": 22.278,
-     "lng": 114.182
+     "lng": 114.182,
+     "name": "銅鑼灣時代廣場"
     },
     {
-     "name": "黃竹坑THE SOUTHSIDE",
      "district": "Southern",
-     "lat": 22.248,
-     "lng": 114.169
+     "lat": 22.247,
+     "lng": 114.168,
+     "name": "黃竹坑THE SOUTHSIDE Plus+"
     },
     {
-     "name": "尖沙咀iSQUARE",
      "district": "Yau Tsim Mong",
      "lat": 22.297,
-     "lng": 114.172
+     "lng": 114.173,
+     "name": "尖沙咀iSQUARE國際廣場"
     },
     {
-     "name": "大圍圍方",
      "district": "Sha Tin",
      "lat": 22.373,
-     "lng": 114.178
+     "lng": 114.178,
+     "name": "大圍圍方Plus+"
     },
     {
-     "name": "荃灣荃新天地",
      "district": "Tsuen Wan",
-     "lat": 22.367,
-     "lng": 114.113
+     "lat": 22.369,
+     "lng": 114.113,
+     "name": "荃灣荃新天地二期"
     },
     {
-     "name": "將軍澳康城",
      "district": "Sai Kung",
-     "lat": 22.295,
-     "lng": 114.271
+     "lat": 22.296,
+     "lng": 114.27,
+     "name": "將軍澳康城The LOHAS"
     },
     {
-     "name": "屯門新都商場",
      "district": "Tuen Mun",
-     "lat": 22.395,
-     "lng": 113.977
+     "lat": 22.391,
+     "lng": 113.973,
+     "name": "屯門新都商場"
     }
    ]
   },
@@ -428,112 +578,376 @@
    "enTerms": "After registering via +FUN Centre in the Hang Seng Mobile App, a single net spend of HK$4,000–HK$7,999 at FORTRESS Hong Kong stores or online shop earns $100 +FUN Dollars, HK$8,000 earns $200, and HK$12,000 paid with an eligible Visa credit card earns an extra $150. Each customer can earn at most an extra $450 +FUN Dollars over the whole promotion period, and each reward tier can be enjoyed only once.",
    "locations": [
     {
-     "name": "中環",
      "district": "Central and Western",
      "lat": 22.285,
-     "lng": 114.155
+     "lng": 114.154,
+     "name": "中環德輔道中余崇本行"
     },
     {
-     "name": "銅鑼灣時代廣場",
+     "district": "Central and Western",
+     "lat": 22.28,
+     "lng": 114.161,
+     "name": "中環長江中心"
+    },
+    {
+     "district": "Central and Western",
+     "lat": 22.282,
+     "lng": 114.158,
+     "name": "中環萬邦行"
+    },
+    {
+     "district": "Central and Western",
+     "lat": 22.287,
+     "lng": 114.142,
+     "name": "西環德輔道西華明中心"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.277,
+     "lng": 114.172,
+     "name": "灣仔莊士敦道鴻昌大廈"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.183,
+     "name": "銅鑼灣怡和街V Causeway Bay"
+    },
+    {
      "district": "Wan Chai",
      "lat": 22.278,
-     "lng": 114.182
+     "lng": 114.182,
+     "name": "銅鑼灣時代廣場"
     },
     {
-     "name": "太古城中心",
+     "district": "Eastern",
+     "lat": 22.288,
+     "lng": 114.193,
+     "name": "炮台山英皇道怡安中心"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.291,
+     "lng": 114.2,
+     "name": "北角英皇道健威坊"
+    },
+    {
      "district": "Eastern",
      "lat": 22.286,
-     "lng": 114.217
+     "lng": 114.216,
+     "name": "太古城中心"
     },
     {
-     "name": "香港仔中心",
+     "district": "Eastern",
+     "lat": 22.265,
+     "lng": 114.237,
+     "name": "柴灣新翠商場"
+    },
+    {
      "district": "Southern",
      "lat": 22.249,
-     "lng": 114.156
+     "lng": 114.154,
+     "name": "香港仔中心"
     },
     {
-     "name": "旺角",
-     "district": "Yau Tsim Mong",
-     "lat": 22.319,
-     "lng": 114.169
+     "district": "Kwun Tong",
+     "lat": 22.325,
+     "lng": 114.214,
+     "name": "九龍灣淘大商場一期"
     },
     {
-     "name": "深水埗西九龍中心",
-     "district": "Sham Shui Po",
-     "lat": 22.331,
-     "lng": 114.159
+     "district": "Kwun Tong",
+     "lat": 22.324,
+     "lng": 114.213,
+     "name": "九龍灣德福廣場一期"
     },
     {
-     "name": "九龍塘又一城",
-     "district": "Kowloon City",
-     "lat": 22.337,
-     "lng": 114.174
-    },
-    {
-     "name": "鑽石山荷里活廣場",
      "district": "Wong Tai Sin",
-     "lat": 22.341,
-     "lng": 114.201
+     "lat": 22.342,
+     "lng": 114.194,
+     "name": "黃大仙中心北館"
     },
     {
-     "name": "觀塘apm",
+     "district": "Wong Tai Sin",
+     "lat": 22.349,
+     "lng": 114.2,
+     "name": "慈雲山中心"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.34,
+     "lng": 114.201,
+     "name": "鑽石山荷里活廣場"
+    },
+    {
      "district": "Kwun Tong",
      "lat": 22.312,
-     "lng": 114.225
+     "lng": 114.225,
+     "name": "觀塘apm創紀之城五期L5-5"
     },
     {
-     "name": "葵芳新都會廣場",
-     "district": "Kwai Tsing",
-     "lat": 22.357,
-     "lng": 114.127
+     "district": "Kwun Tong",
+     "lat": 22.312,
+     "lng": 114.225,
+     "name": "觀塘apm創紀之城五期L5-X"
     },
     {
-     "name": "荃灣廣場",
+     "district": "Kwun Tong",
+     "lat": 22.309,
+     "lng": 114.237,
+     "name": "藍田啟田商場"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.297,
+     "lng": 114.237,
+     "name": "油塘大本型"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.322,
+     "lng": 114.174,
+     "name": "旺角東MOKO新世紀廣場"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.318,
+     "lng": 114.171,
+     "name": "旺角山東街星際城市"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.316,
+     "lng": 114.171,
+     "name": "旺角西洋菜南街好望角大廈"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.318,
+     "lng": 114.169,
+     "name": "旺角彌敦道惠豐中心"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.326,
+     "lng": 114.155,
+     "name": "南昌V Walk"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.331,
+     "lng": 114.162,
+     "name": "深水埗西九龍中心"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.331,
+     "lng": 114.16,
+     "name": "深水埗福華街黃金大廈"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.338,
+     "lng": 114.138,
+     "name": "美孚萬事達廣場"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.326,
+     "lng": 114.198,
+     "name": "啟德AIRSIDE"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.317,
+     "lng": 114.161,
+     "name": "大角咀奧海城二期"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.304,
+     "lng": 114.161,
+     "name": "西九龍圓方Elements"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.337,
+     "lng": 114.175,
+     "name": "九龍塘又一城"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.304,
+     "lng": 114.19,
+     "name": "紅磡黃埔花園家居庭"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.296,
+     "lng": 114.168,
+     "name": "尖沙咀海港城海洋中心"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.301,
+     "lng": 114.171,
+     "name": "尖沙咀柏麗購物大道"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.373,
+     "lng": 114.178,
+     "name": "大圍圍方"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.381,
+     "lng": 114.188,
+     "name": "沙田新城市廣場一期602號舖"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.381,
+     "lng": 114.188,
+     "name": "沙田新城市廣場一期614號舖"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.381,
+     "lng": 114.188,
+     "name": "沙田新城市廣場一期623號舖"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.381,
+     "lng": 114.188,
+     "name": "沙田新城市廣場一期635號舖"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.451,
+     "lng": 114.17,
+     "name": "大埔超級城"
+    },
+    {
+     "district": "North",
+     "lat": 22.502,
+     "lng": 114.128,
+     "name": "上水匯"
+    },
+    {
+     "district": "North",
+     "lat": 22.493,
+     "lng": 114.138,
+     "name": "粉嶺名都商場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.425,
+     "lng": 114.23,
+     "name": "馬鞍山廣場"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.37,
+     "lng": 114.114,
+     "name": "荃灣廣場"
+    },
+    {
      "district": "Tsuen Wan",
      "lat": 22.371,
-     "lng": 114.111
+     "lng": 114.117,
+     "name": "荃灣眾安街周氏商業中心"
     },
     {
-     "name": "屯門市廣場",
+     "district": "Yuen Long",
+     "lat": 22.456,
+     "lng": 114.003,
+     "name": "天水圍嘉湖一期+WOO"
+    },
+    {
      "district": "Tuen Mun",
-     "lat": 22.392,
-     "lng": 113.976
+     "lat": 22.395,
+     "lng": 113.974,
+     "name": "屯門V City"
     },
     {
-     "name": "元朗形點",
+     "district": "Tuen Mun",
+     "lat": 22.394,
+     "lng": 113.976,
+     "name": "屯門市廣場一期"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.444,
+     "lng": 114.037,
+     "name": "元朗光華廣場"
+    },
+    {
      "district": "Yuen Long",
      "lat": 22.445,
-     "lng": 114.035
+     "lng": 114.035,
+     "name": "元朗廣場"
     },
     {
-     "name": "上水廣場",
-     "district": "North",
-     "lat": 22.501,
-     "lng": 114.128
+     "district": "Yuen Long",
+     "lat": 22.45,
+     "lng": 114.038,
+     "name": "元朗形點二期YOHO MALL II"
     },
     {
-     "name": "大埔超級城",
-     "district": "Tai Po",
-     "lat": 22.452,
-     "lng": 114.17
+     "district": "Sai Kung",
+     "lat": 22.308,
+     "lng": 114.261,
+     "name": "將軍澳中心Park Central"
     },
     {
-     "name": "沙田新城市廣場",
-     "district": "Sha Tin",
-     "lat": 22.382,
-     "lng": 114.189
-    },
-    {
-     "name": "將軍澳新都城",
      "district": "Sai Kung",
      "lat": 22.322,
-     "lng": 114.259
+     "lng": 114.258,
+     "name": "寶琳新都城中心二期"
     },
     {
-     "name": "東涌東薈城",
+     "district": "Sai Kung",
+     "lat": 22.317,
+     "lng": 114.264,
+     "name": "坑口東港城"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.296,
+     "lng": 114.27,
+     "name": "將軍澳康城The LOHAS"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.308,
+     "lng": 114.259,
+     "name": "將軍澳PopCorn二期"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.357,
+     "lng": 114.127,
+     "name": "葵芳新都會廣場"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.359,
+     "lng": 114.108,
+     "name": "青衣城305號舖"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.359,
+     "lng": 114.108,
+     "name": "青衣城303號舖"
+    },
+    {
      "district": "Islands",
      "lat": 22.289,
-     "lng": 113.941
+     "lng": 113.942,
+     "name": "東涌東薈城名店倉"
     }
    ]
   },
@@ -597,64 +1011,64 @@
    "enTerms": "A single net spend of HK$3,000 / HK$6,000 / HK$10,000 at the Samsung online store, Shop App or designated specialty stores earns up to 4% / 5% / 6% back, capped at HK$2,000 per cardholder for the whole promotion period and limited to the first 2,000 transactions. Registration is required at specialty stores but not for the online store or app.",
    "locations": [
     {
-     "name": "中環華人行",
      "district": "Central and Western",
-     "lat": 22.281,
-     "lng": 114.157
+     "lat": 22.282,
+     "lng": 114.157,
+     "name": "中環華人行"
     },
     {
-     "name": "太古城中心",
-     "district": "Eastern",
-     "lat": 22.285,
-     "lng": 114.217
-    },
-    {
-     "name": "尖沙咀海港城",
-     "district": "Yau Tsim Mong",
-     "lat": 22.296,
-     "lng": 114.168
-    },
-    {
-     "name": "旺角MOKO",
-     "district": "Yau Tsim Mong",
-     "lat": 22.322,
-     "lng": 114.173
-    },
-    {
-     "name": "啟德AIRSIDE",
-     "district": "Kowloon City",
-     "lat": 22.325,
-     "lng": 114.2
-    },
-    {
-     "name": "九龍灣德福廣場",
      "district": "Kwun Tong",
-     "lat": 22.323,
-     "lng": 114.213
+     "lat": 22.324,
+     "lng": 114.214,
+     "name": "九龍灣德福廣場"
     },
     {
-     "name": "將軍澳PopCorn",
-     "district": "Sai Kung",
-     "lat": 22.308,
-     "lng": 114.26
-    },
-    {
-     "name": "沙田新城市廣場",
      "district": "Sha Tin",
      "lat": 22.381,
-     "lng": 114.188
+     "lng": 114.188,
+     "name": "沙田新城市廣場"
     },
     {
-     "name": "荃灣千色匯",
+     "district": "Yau Tsim Mong",
+     "lat": 22.295,
+     "lng": 114.169,
+     "name": "尖沙咀海港城海洋中心"
+    },
+    {
      "district": "Tsuen Wan",
-     "lat": 22.37,
-     "lng": 114.12
+     "lat": 22.371,
+     "lng": 114.117,
+     "name": "荃灣千色匯"
     },
     {
-     "name": "元朗形點",
+     "district": "Sai Kung",
+     "lat": 22.307,
+     "lng": 114.259,
+     "name": "將軍澳PopCorn"
+    },
+    {
      "district": "Yuen Long",
-     "lat": 22.445,
-     "lng": 114.035
+     "lat": 22.434,
+     "lng": 114.034,
+     "name": "元朗形點I"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.322,
+     "lng": 114.173,
+     "name": "旺角MOKO"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.332,
+     "lng": 114.198,
+     "name": "啟德AIRSIDE"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.285,
+     "lng": 114.217,
+     "name": "太古城中心"
     }
    ]
   },
@@ -680,106 +1094,418 @@
    "enTerms": "Pay with a Standard Chartered credit card for Kee Wah gifts of HK$250 or more (at regular price) to enjoy 15% off, during the promotion period until 31 December 2026 (unless otherwise stated).",
    "locations": [
     {
-     "name": "中環國際金融中心",
-     "district": "Central and Western",
-     "lat": 22.285,
-     "lng": 114.157
+     "district": "Islands",
+     "lat": 22.315,
+     "lng": 113.914,
+     "name": "機場一號客運大樓7E101號舖"
     },
     {
-     "name": "灣仔皇后大道東",
+     "district": "Islands",
+     "lat": 22.315,
+     "lng": 113.914,
+     "name": "機場一號客運大樓7T115號舖"
+    },
+    {
+     "district": "Islands",
+     "lat": 22.315,
+     "lng": 113.914,
+     "name": "機場一號客運大樓6W533號舖"
+    },
+    {
+     "district": "Islands",
+     "lat": 22.313,
+     "lng": 113.918,
+     "name": "機場二號客運大樓7TL017號舖"
+    },
+    {
+     "district": "Islands",
+     "lat": 22.289,
+     "lng": 113.942,
+     "name": "東涌東薈城名店倉"
+    },
+    {
      "district": "Wan Chai",
-     "lat": 22.275,
-     "lng": 114.172
+     "lat": 22.28,
+     "lng": 114.184,
+     "name": "銅鑼灣崇光百貨"
     },
     {
-     "name": "太古城中心",
      "district": "Eastern",
      "lat": 22.286,
-     "lng": 114.217
+     "lng": 114.216,
+     "name": "太古城中心二期"
     },
     {
-     "name": "香港仔利港中心",
+     "district": "Eastern",
+     "lat": 22.265,
+     "lng": 114.237,
+     "name": "柴灣新翠商場"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.288,
+     "lng": 114.193,
+     "name": "炮台山英皇道怡安中心"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.291,
+     "lng": 114.2,
+     "name": "港鐵北角站"
+    },
+    {
+     "district": "Central and Western",
+     "lat": 22.279,
+     "lng": 114.165,
+     "name": "港鐵金鐘站"
+    },
+    {
      "district": "Southern",
-     "lat": 22.25,
-     "lng": 114.155
+     "lat": 22.248,
+     "lng": 114.155,
+     "name": "香港仔利港中心"
     },
     {
-     "name": "旺角MOKO",
-     "district": "Yau Tsim Mong",
-     "lat": 22.322,
-     "lng": 114.172
+     "district": "Central and Western",
+     "lat": 22.282,
+     "lng": 114.158,
+     "name": "港鐵中環站"
     },
     {
-     "name": "深水埗西九龍中心",
-     "district": "Sham Shui Po",
-     "lat": 22.331,
-     "lng": 114.159
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.173,
+     "name": "灣仔新鴻基中心"
     },
     {
-     "name": "九龍塘又一城",
-     "district": "Kowloon City",
-     "lat": 22.337,
-     "lng": 114.174
+     "district": "Central and Western",
+     "lat": 22.288,
+     "lng": 114.152,
+     "name": "上環信德中心"
     },
     {
-     "name": "鑽石山荷里活廣場",
-     "district": "Wong Tai Sin",
-     "lat": 22.341,
-     "lng": 114.201
+     "district": "Wan Chai",
+     "lat": 22.276,
+     "lng": 114.173,
+     "name": "灣仔皇后大道東"
     },
     {
-     "name": "觀塘apm",
-     "district": "Kwun Tong",
-     "lat": 22.312,
-     "lng": 114.225
+     "district": "Wan Chai",
+     "lat": 22.279,
+     "lng": 114.184,
+     "name": "銅鑼灣利園山道"
     },
     {
-     "name": "青衣城",
-     "district": "Kwai Tsing",
-     "lat": 22.358,
-     "lng": 114.108
+     "district": "Southern",
+     "lat": 22.247,
+     "lng": 114.168,
+     "name": "黃竹坑THE SOUTHSIDE港島南岸"
     },
     {
-     "name": "荃灣荃新天地",
-     "district": "Tsuen Wan",
-     "lat": 22.367,
-     "lng": 114.113
+     "district": "Central and Western",
+     "lat": 22.285,
+     "lng": 114.158,
+     "name": "中環國際金融中心商場"
     },
     {
-     "name": "屯門市廣場",
      "district": "Tuen Mun",
-     "lat": 22.392,
-     "lng": 113.976
+     "lat": 22.394,
+     "lng": 113.976,
+     "name": "屯門市廣場一期"
     },
     {
-     "name": "元朗千色匯",
-     "district": "Yuen Long",
-     "lat": 22.445,
-     "lng": 114.03
+     "district": "Kwai Tsing",
+     "lat": 22.359,
+     "lng": 114.108,
+     "name": "青衣城"
     },
     {
-     "name": "粉嶺",
-     "district": "North",
-     "lat": 22.493,
-     "lng": 114.139
+     "district": "Tsuen Wan",
+     "lat": 22.369,
+     "lng": 114.113,
+     "name": "荃灣荃新天地"
     },
     {
-     "name": "大埔超級城",
-     "district": "Tai Po",
-     "lat": 22.452,
-     "lng": 114.17
+     "district": "Tsuen Wan",
+     "lat": 22.372,
+     "lng": 114.112,
+     "name": "荃灣綠楊坊"
     },
     {
-     "name": "馬鞍山廣場",
      "district": "Sha Tin",
      "lat": 22.425,
-     "lng": 114.231
+     "lng": 114.23,
+     "name": "馬鞍山廣場"
     },
     {
-     "name": "將軍澳PopCorn",
+     "district": "Yuen Long",
+     "lat": 22.515,
+     "lng": 114.066,
+     "name": "港鐵落馬洲站"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.322,
+     "lng": 114.258,
+     "name": "寶琳新都城中心二期"
+    },
+    {
      "district": "Sai Kung",
      "lat": 22.308,
-     "lng": 114.26
+     "lng": 114.259,
+     "name": "將軍澳PopCorn"
+    },
+    {
+     "district": "North",
+     "lat": 22.495,
+     "lng": 114.141,
+     "name": "粉嶺聯和墟帝庭軒商場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.384,
+     "lng": 114.203,
+     "name": "沙田第一城置富第一城・樂薈"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.446,
+     "lng": 114.033,
+     "name": "元朗千色匯"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.395,
+     "lng": 113.974,
+     "name": "屯門V City"
+    },
+    {
+     "district": "North",
+     "lat": 22.492,
+     "lng": 114.139,
+     "name": "港鐵粉嶺站"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.389,
+     "lng": 113.97,
+     "name": "屯門卓爾廣場"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.36,
+     "lng": 114.13,
+     "name": "葵涌九龍貿易中心"
+    },
+    {
+     "district": "North",
+     "lat": 22.502,
+     "lng": 114.128,
+     "name": "上水廣場"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.357,
+     "lng": 114.127,
+     "name": "葵芳新都會廣場"
+    },
+    {
+     "district": "North",
+     "lat": 22.502,
+     "lng": 114.128,
+     "name": "上水中心"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.448,
+     "lng": 114.004,
+     "name": "港鐵天水圍站"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.37,
+     "lng": 114.121,
+     "name": "荃灣悅來坊"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.444,
+     "lng": 114.169,
+     "name": "大埔新達廣場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.382,
+     "lng": 114.188,
+     "name": "港鐵沙田站"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.451,
+     "lng": 114.17,
+     "name": "大埔超級城"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.296,
+     "lng": 114.27,
+     "name": "將軍澳康城The LOHAS"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.462,
+     "lng": 114.002,
+     "name": "天水圍T Town"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.373,
+     "lng": 114.178,
+     "name": "大圍圍方"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.317,
+     "lng": 114.264,
+     "name": "坑口東港城"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.445,
+     "lng": 114.035,
+     "name": "元朗廣場"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.45,
+     "lng": 114.038,
+     "name": "元朗形點二期YOHO MALL II"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.371,
+     "lng": 114.117,
+     "name": "荃灣千色匯一期"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.337,
+     "lng": 114.148,
+     "name": "長沙灣青山道奇華工業大廈"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.337,
+     "lng": 114.175,
+     "name": "九龍塘又一城"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.305,
+     "lng": 114.19,
+     "name": "紅磡黃埔花園聚寶坊"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.298,
+     "lng": 114.167,
+     "name": "尖沙咀中港城"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.324,
+     "lng": 114.17,
+     "name": "太子始創中心"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.318,
+     "lng": 114.168,
+     "name": "旺角朗豪坊"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.34,
+     "lng": 114.201,
+     "name": "鑽石山荷里活廣場"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.321,
+     "lng": 114.163,
+     "name": "大角咀新九龍廣場"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.331,
+     "lng": 114.162,
+     "name": "深水埗西九龍中心"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.342,
+     "lng": 114.194,
+     "name": "黃大仙中心北館"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.339,
+     "lng": 114.186,
+     "name": "樂富廣場"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.297,
+     "lng": 114.237,
+     "name": "油塘大本型"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.309,
+     "lng": 114.237,
+     "name": "藍田啟田商場"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.298,
+     "lng": 114.172,
+     "name": "尖沙咀加拿分道金輝大廈"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.322,
+     "lng": 114.174,
+     "name": "旺角東MOKO新世紀廣場"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.302,
+     "lng": 114.182,
+     "name": "港鐵紅磡站"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.326,
+     "lng": 114.198,
+     "name": "啟德AIRSIDE"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.324,
+     "lng": 114.213,
+     "name": "九龍灣德福廣場一期"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.326,
+     "lng": 114.155,
+     "name": "南昌V Walk"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.312,
+     "lng": 114.225,
+     "name": "觀塘apm創紀之城五期"
     }
    ]
   },
@@ -880,94 +1606,418 @@
    "enTerms": "For DBS Eminent principal cardholders only. You must register on DBS Card+ before spending and turn on \"Instant Redemption\" notifications. A single net spend of HK$800 earns 8% off (maximum deduction HK$80) and HK$1,300 earns 12% off (maximum deduction HK$180). Each offer can be enjoyed once, quotas are limited, and the deduction must be clicked in DBS Card+ by 14 January 2027.",
    "locations": [
     {
-     "name": "銅鑼灣希慎廣場",
-     "district": "Wan Chai",
-     "lat": 22.28,
-     "lng": 114.184
-    },
-    {
-     "name": "旺角",
-     "district": "Yau Tsim Mong",
-     "lat": 22.319,
-     "lng": 114.17
-    },
-    {
-     "name": "紅磡黃埔",
-     "district": "Kowloon City",
-     "lat": 22.303,
-     "lng": 114.19
-    },
-    {
-     "name": "啟德AIRSIDE",
-     "district": "Kowloon City",
-     "lat": 22.325,
-     "lng": 114.2
-    },
-    {
-     "name": "鑽石山荷里活廣場",
-     "district": "Wong Tai Sin",
-     "lat": 22.34,
-     "lng": 114.202
-    },
-    {
-     "name": "觀塘apm",
-     "district": "Kwun Tong",
-     "lat": 22.312,
-     "lng": 114.226
-    },
-    {
-     "name": "九龍灣德福廣場",
-     "district": "Kwun Tong",
-     "lat": 22.323,
-     "lng": 114.213
-    },
-    {
-     "name": "葵芳新都會廣場",
-     "district": "Kwai Tsing",
-     "lat": 22.357,
-     "lng": 114.126
-    },
-    {
-     "name": "青衣城",
-     "district": "Kwai Tsing",
-     "lat": 22.359,
-     "lng": 114.108
-    },
-    {
-     "name": "荃灣如心廣場",
-     "district": "Tsuen Wan",
-     "lat": 22.37,
-     "lng": 114.114
-    },
-    {
-     "name": "屯門市廣場",
      "district": "Tuen Mun",
      "lat": 22.394,
-     "lng": 113.974
+     "lng": 113.977,
+     "name": "屯門市廣場3207號舖"
     },
     {
-     "name": "將軍澳PopCorn",
+     "district": "Kwun Tong",
+     "lat": 22.323,
+     "lng": 114.213,
+     "name": "九龍灣德福廣場305號舖"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.357,
+     "lng": 114.13,
+     "name": "葵芳新都會廣場150號舖"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.452,
+     "lng": 114.17,
+     "name": "大埔超級城593號舖"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.341,
+     "lng": 114.201,
+     "name": "鑽石山荷里活廣場229號舖"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.303,
+     "lng": 114.19,
+     "name": "紅磡黃埔花園B14號舖"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.319,
+     "lng": 114.171,
+     "name": "旺角花園街64號"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.381,
+     "lng": 114.188,
+     "name": "沙田新城市廣場529號舖"
+    },
+    {
+     "district": "North",
+     "lat": 22.5,
+     "lng": 114.128,
+     "name": "上水新都廣場223號舖"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.445,
+     "lng": 114.037,
+     "name": "元朗廣場220號舖"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.318,
+     "lng": 114.17,
+     "name": "旺角山東街A6號舖"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.322,
+     "lng": 114.257,
+     "name": "將軍澳新都城中心1007號舖"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.372,
+     "lng": 114.111,
+     "name": "荃灣廣場367號舖"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.369,
+     "lng": 114.113,
+     "name": "荃灣如心廣場306號舖"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.359,
+     "lng": 114.108,
+     "name": "青衣城108A號舖"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.425,
+     "lng": 114.23,
+     "name": "馬鞍山MOSTown2128號舖"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.374,
+     "lng": 114.179,
+     "name": "大圍圍方326B號舖"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.32,
+     "lng": 114.209,
+     "name": "九龍灣MegaBox17號舖"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.331,
+     "lng": 114.198,
+     "name": "啟德AIRSIDE G007號舖"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.394,
+     "lng": 113.977,
+     "name": "屯門市廣場3277號舖"
+    },
+    {
      "district": "Sai Kung",
      "lat": 22.308,
-     "lng": 114.26
+     "lng": 114.259,
+     "name": "將軍澳PopCorn F08號舖"
     },
     {
-     "name": "大埔超級城",
-     "district": "Tai Po",
-     "lat": 22.451,
-     "lng": 114.17
+     "district": "Kwai Tsing",
+     "lat": 22.359,
+     "lng": 114.108,
+     "name": "青衣城165號舖"
     },
     {
-     "name": "大圍圍方",
+     "district": "Yau Tsim Mong",
+     "lat": 22.322,
+     "lng": 114.173,
+     "name": "旺角MOKO455號舖"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.319,
+     "lng": 114.171,
+     "name": "旺角花園街35號"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.318,
+     "lng": 114.17,
+     "name": "旺角山東街A4號舖"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.357,
+     "lng": 114.13,
+     "name": "葵芳新都會廣場101號舖"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.184,
+     "name": "銅鑼灣希慎廣場306號舖"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.319,
+     "lng": 114.17,
+     "name": "旺角The Forest102號舖"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.312,
+     "lng": 114.225,
+     "name": "觀塘apm"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.184,
+     "name": "銅鑼灣希慎廣場509號舖"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.357,
+     "lng": 114.13,
+     "name": "葵芳新都會廣場120號舖"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.318,
+     "lng": 114.17,
+     "name": "旺角山東街50號"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.281,
+     "lng": 114.185,
+     "name": "銅鑼灣百德新街57號"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.32,
+     "lng": 114.171,
+     "name": "旺角花園街100號"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.323,
+     "lng": 114.197,
+     "name": "啟德體育園零售館"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.319,
+     "lng": 114.17,
+     "name": "旺角奶路臣街15D號"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.319,
+     "lng": 114.171,
+     "name": "旺角花園街60號"
+    },
+    {
      "district": "Sha Tin",
-     "lat": 22.373,
-     "lng": 114.178
+     "lat": 22.374,
+     "lng": 114.179,
+     "name": "大圍圍方312號舖"
     },
     {
-     "name": "上水廣場",
-     "district": "North",
-     "lat": 22.501,
-     "lng": 114.128
+     "district": "Yau Tsim Mong",
+     "lat": 22.298,
+     "lng": 114.174,
+     "name": "尖沙咀K11"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.381,
+     "lng": 114.188,
+     "name": "沙田新城市廣場512號舖"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.185,
+     "name": "銅鑼灣崇光4樓03號專櫃"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.303,
+     "lng": 114.19,
+     "name": "紅磡黃埔花園G18A號舖"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.319,
+     "lng": 114.17,
+     "name": "旺角The Forest101號舖"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.323,
+     "lng": 114.213,
+     "name": "九龍灣德福廣場353號舖"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.278,
+     "lng": 114.185,
+     "name": "銅鑼灣禮頓中心G04號舖"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.185,
+     "name": "銅鑼灣崇光4樓02號專櫃"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.374,
+     "lng": 114.179,
+     "name": "大圍圍方308號舖"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.303,
+     "lng": 114.19,
+     "name": "紅磡黃埔花園G1號舖"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.394,
+     "lng": 113.977,
+     "name": "屯門市廣場3250號舖"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.322,
+     "lng": 114.173,
+     "name": "旺角MOKO450號舖"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.372,
+     "lng": 114.111,
+     "name": "荃灣廣場325號舖"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.381,
+     "lng": 114.188,
+     "name": "沙田新城市廣場508號舖"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.452,
+     "lng": 114.17,
+     "name": "大埔超級城238C號舖"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.323,
+     "lng": 114.213,
+     "name": "九龍灣德福廣場F30號舖"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.357,
+     "lng": 114.13,
+     "name": "葵芳新都會廣場115號舖"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.387,
+     "lng": 114.195,
+     "name": "沙田禾輋廣場233號舖"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.452,
+     "lng": 114.17,
+     "name": "大埔超級城277號舖"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.357,
+     "lng": 114.13,
+     "name": "葵芳新都會廣場113A號舖"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.323,
+     "lng": 114.213,
+     "name": "九龍灣德福廣場353B號舖"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.184,
+     "name": "銅鑼灣怡和街42號"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.434,
+     "lng": 114.035,
+     "name": "元朗形點II A248號舖"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.32,
+     "lng": 114.171,
+     "name": "旺角花園街95號"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.331,
+     "lng": 114.198,
+     "name": "啟德AIRSIDE G008號舖"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.185,
+     "name": "銅鑼灣崇光4樓08號專櫃"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.278,
+     "lng": 114.185,
+     "name": "銅鑼灣禮頓中心G09號舖"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.318,
+     "lng": 114.17,
+     "name": "旺角山東街A5A號舖"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.281,
+     "lng": 114.185,
+     "name": "銅鑼灣百德新街55號"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.294,
+     "lng": 114.174,
+     "name": "尖沙咀K11 MUSEA"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.319,
+     "lng": 114.17,
+     "name": "旺角奶路臣街15B號"
     }
    ]
   },
@@ -1144,16 +2194,16 @@
    "enTerms": "Pay in full at SOGO designated merchants/selected products with a physical card or Apple/Google/Samsung Pay to enjoy 5% cashback (Causeway Bay and Kai Tak stores; the designated merchant list is as announced by SOGO).",
    "locations": [
     {
-     "name": "銅鑼灣店",
      "district": "Wan Chai",
      "lat": 22.28,
-     "lng": 114.184
+     "lng": 114.185,
+     "name": "銅鑼灣店"
     },
     {
-     "name": "啟德店",
      "district": "Kowloon City",
-     "lat": 22.325,
-     "lng": 114.195
+     "lat": 22.33,
+     "lng": 114.2,
+     "name": "啟德店"
     }
    ]
   },
@@ -1294,16 +2344,16 @@
    "enTerms": "You must register via HSBC Reward+ before spending. A single net spend of HK$500 at SOGO Causeway Bay, Kai Tak or online store, with cumulative spending of HK$3,500 during the promotion period, earns an extra 6% RewardCash. EveryMile is capped at $450 RewardCash for the whole period and other eligible credit cards at $700; instalments and e-wallet transactions do not count.",
    "locations": [
     {
-     "name": "銅鑼灣店",
      "district": "Wan Chai",
      "lat": 22.28,
-     "lng": 114.184
+     "lng": 114.185,
+     "name": "銅鑼灣店"
     },
     {
-     "name": "啟德店",
      "district": "Kowloon City",
-     "lat": 22.325,
-     "lng": 114.195
+     "lat": 22.33,
+     "lng": 114.2,
+     "name": "啟德店"
     }
    ]
   },
@@ -1569,88 +2619,148 @@
    "enTerms": "In-store purchases only at Hong Kong physical branches, paid in full with an eligible card; self-checkout, online shop, gift cards and designated items are excluded, and spending does not earn super e membership points. It cannot be combined with the super e-gold annual discount or other offers.",
    "locations": [
     {
-     "name": "中環國際金融中心",
-     "district": "Central and Western",
-     "lat": 22.285,
-     "lng": 114.158
-    },
-    {
-     "name": "銅鑼灣時代廣場",
      "district": "Wan Chai",
      "lat": 22.278,
-     "lng": 114.182
+     "lng": 114.182,
+     "name": "city'super銅鑼灣時代廣場"
     },
     {
-     "name": "太古城中心LOG-ON",
+     "district": "Yau Tsim Mong",
+     "lat": 22.296,
+     "lng": 114.168,
+     "name": "city'super尖沙咀海港城港威商場"
+    },
+    {
+     "district": "Central and Western",
+     "lat": 22.285,
+     "lng": 114.158,
+     "name": "city'super中環國際金融中心商場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.381,
+     "lng": 114.188,
+     "name": "city'super沙田新城市廣場一期"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.326,
+     "lng": 114.198,
+     "name": "city'super neighbourhood啟德AIRSIDE"
+    },
+    {
+     "district": "Southern",
+     "lat": 22.247,
+     "lng": 114.168,
+     "name": "city'super neighbourhood黃竹坑THE SOUTHSIDE"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.278,
+     "lng": 114.182,
+     "name": "LOG-ON銅鑼灣時代廣場"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.184,
+     "name": "LOG-ON銅鑼灣Fashion Walk"
+    },
+    {
      "district": "Eastern",
      "lat": 22.286,
-     "lng": 114.217
+     "lng": 114.216,
+     "name": "LOG-ON太古城中心"
     },
     {
-     "name": "黃竹坑THE SOUTHSIDE",
      "district": "Southern",
-     "lat": 22.248,
-     "lng": 114.169
+     "lat": 22.247,
+     "lng": 114.168,
+     "name": "LOG-ON黃竹坑THE SOUTHSIDE"
     },
     {
-     "name": "尖沙咀海港城",
      "district": "Yau Tsim Mong",
-     "lat": 22.295,
-     "lng": 114.169
+     "lat": 22.296,
+     "lng": 114.168,
+     "name": "LOG-ON尖沙咀海港城港威商場"
     },
     {
-     "name": "旺角朗豪坊LOG-ON",
      "district": "Yau Tsim Mong",
      "lat": 22.318,
-     "lng": 114.168
+     "lng": 114.168,
+     "name": "LOG-ON旺角朗豪坊"
     },
     {
-     "name": "九龍塘又一城LOG-ON",
      "district": "Kowloon City",
      "lat": 22.337,
-     "lng": 114.174
+     "lng": 114.175,
+     "name": "LOG-ON九龍塘又一城"
     },
     {
-     "name": "啟德AIRSIDE",
-     "district": "Kowloon City",
-     "lat": 22.327,
-     "lng": 114.195
-    },
-    {
-     "name": "觀塘apm LOG-ON",
      "district": "Kwun Tong",
      "lat": 22.312,
-     "lng": 114.225
+     "lng": 114.225,
+     "name": "LOG-ON觀塘apm"
     },
     {
-     "name": "葵芳新都會廣場LOG-ON",
+     "district": "Kowloon City",
+     "lat": 22.326,
+     "lng": 114.198,
+     "name": "LOG-ON啟德AIRSIDE"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.381,
+     "lng": 114.188,
+     "name": "LOG-ON沙田新城市廣場三期"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.451,
+     "lng": 114.17,
+     "name": "LOG-ON大埔超級城"
+    },
+    {
      "district": "Kwai Tsing",
      "lat": 22.357,
-     "lng": 114.127
+     "lng": 114.127,
+     "name": "LOG-ON葵芳新都會廣場"
     },
     {
-     "name": "屯門市廣場LOG-ON",
      "district": "Tuen Mun",
-     "lat": 22.392,
-     "lng": 113.976
+     "lat": 22.394,
+     "lng": 113.976,
+     "name": "LOG-ON屯門市廣場一期"
     },
     {
-     "name": "大埔超級城LOG-ON",
-     "district": "Tai Po",
-     "lat": 22.452,
-     "lng": 114.17
-    },
-    {
-     "name": "沙田新城市廣場",
-     "district": "Sha Tin",
-     "lat": 22.382,
-     "lng": 114.189
-    },
-    {
-     "name": "將軍澳PopCorn LOG-ON",
      "district": "Sai Kung",
      "lat": 22.308,
-     "lng": 114.26
+     "lng": 114.259,
+     "name": "LOG-ON將軍澳PopCorn"
+    },
+    {
+     "district": "Central and Western",
+     "lat": 22.279,
+     "lng": 114.164,
+     "name": "LOG-ON金鐘廊LAB Concept"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.37,
+     "lng": 114.114,
+     "name": "LOG-ON荃灣廣場"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.359,
+     "lng": 114.108,
+     "name": "LOG-ON青衣城一期"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.322,
+     "lng": 114.174,
+     "name": "LOG-ON旺角東MOKO新世紀廣場"
     }
    ]
   },
@@ -1773,82 +2883,82 @@
    "enTerms": "The Friday buy-one-get-one-free offer applies only to full-price 2D, 3D and IMAX tickets for the same session bought between 08:00 on Friday and 04:00 the following morning, up to 8 tickets per day, paid in full with the card at the box office or on the cinema website. Sessions from 2026-12-17 to 31, Tuesdays, morning/matinee shows, 4DX, VIP HOUSE and tickets of HK$35 or below are excluded, and online booking fees apply separately.",
    "locations": [
     {
-     "name": "PALACE ifc中環",
+     "name": "中環PALACE ifc",
      "district": "Central and Western",
      "lat": 22.285,
      "lng": 114.158
     },
     {
-     "name": "MOViE MOViE金鐘太古廣場",
+     "name": "金鐘MOViE MOViE Pacific Place",
      "district": "Central and Western",
      "lat": 22.277,
      "lng": 114.164
     },
     {
-     "name": "MOViE MOViE太古城中心",
+     "name": "太古MOViE MOViE Cityplaza",
      "district": "Eastern",
      "lat": 22.286,
      "lng": 114.217
     },
     {
-     "name": "百老匯旺角",
+     "name": "油麻地百老匯電影中心",
+     "district": "Yau Tsim Mong",
+     "lat": 22.31,
+     "lng": 114.17
+    },
+    {
+     "name": "旺角百老匯",
      "district": "Yau Tsim Mong",
      "lat": 22.316,
      "lng": 114.17
     },
     {
-     "name": "GALA CINEMA朗豪坊",
+     "name": "旺角朗豪坊GALA CINEMA",
      "district": "Yau Tsim Mong",
      "lat": 22.318,
-     "lng": 114.168
+     "lng": 114.169
     },
     {
-     "name": "B+ Cinema MOKO旺角東",
+     "name": "旺角東B+ cinema MOKO",
      "district": "Yau Tsim Mong",
-     "lat": 22.322,
-     "lng": 114.172
+     "lat": 22.324,
+     "lng": 114.173
     },
     {
-     "name": "百老匯電影中心油麻地",
+     "name": "西九龍圓方PREMIERE ELEMENTS",
      "district": "Yau Tsim Mong",
-     "lat": 22.313,
-     "lng": 114.17
+     "lat": 22.305,
+     "lng": 114.162
     },
     {
-     "name": "PREMIERE ELEMENTS尖沙咀圓方",
-     "district": "Yau Tsim Mong",
-     "lat": 22.304,
-     "lng": 114.161
-    },
-    {
-     "name": "B+ Cinema apm觀塘",
+     "name": "觀塘B+ cinema apm",
      "district": "Kwun Tong",
      "lat": 22.312,
      "lng": 114.225
     },
     {
-     "name": "百老匯荃灣廣場",
-     "district": "Tsuen Wan",
-     "lat": 22.37,
-     "lng": 114.113
-    },
-    {
-     "name": "百老匯葵芳新都會廣場",
+     "name": "葵芳百老匯",
      "district": "Kwai Tsing",
      "lat": 22.357,
      "lng": 114.128
     },
     {
-     "name": "MY CINEMA YOHO MALL元朗",
+     "name": "荃灣百老匯",
+     "district": "Tsuen Wan",
+     "lat": 22.37,
+     "lng": 114.111
+    },
+    {
+     "name": "天水圍嘉湖百老匯",
+     "district": "Yuen Long",
+     "lat": 22.458,
+     "lng": 114.005
+    },
+    {
+     "name": "元朗My Cinema YOHO MALL",
      "district": "Yuen Long",
      "lat": 22.445,
      "lng": 114.035
-    },
-    {
-     "name": "百老匯嘉湖天水圍",
-     "district": "Yuen Long",
-     "lat": 22.458,
-     "lng": 114.002
     }
    ]
   },
@@ -1946,112 +3056,220 @@
    "enTerms": "Register first in the Mox app; monthly cumulative spending at Xiaomi stores or mi.com reaching designated amounts earns extra cashback, including an extra HK$450 (extra 5%) on cumulative HK$9,000, for up to 7% combined with up to 2% uncapped CashBack. Quota is limited, first come first served.",
    "locations": [
     {
-     "name": "金鐘",
-     "district": "Central and Western",
-     "lat": 22.279,
-     "lng": 114.165
-    },
-    {
-     "name": "銅鑼灣怡和街",
-     "district": "Wan Chai",
-     "lat": 22.28,
-     "lng": 114.184
-    },
-    {
-     "name": "北角匯",
-     "district": "Eastern",
-     "lat": 22.291,
-     "lng": 114.2
-    },
-    {
-     "name": "旺角創興廣場",
-     "district": "Yau Tsim Mong",
-     "lat": 22.318,
-     "lng": 114.17
-    },
-    {
-     "name": "尖沙咀",
-     "district": "Yau Tsim Mong",
-     "lat": 22.298,
-     "lng": 114.172
-    },
-    {
-     "name": "南昌",
-     "district": "Sham Shui Po",
-     "lat": 22.326,
-     "lng": 114.156
-    },
-    {
-     "name": "啟德",
-     "district": "Kowloon City",
-     "lat": 22.325,
-     "lng": 114.2
-    },
-    {
-     "name": "黃大仙中心",
-     "district": "Wong Tai Sin",
-     "lat": 22.341,
-     "lng": 114.194
-    },
-    {
-     "name": "觀塘",
-     "district": "Kwun Tong",
-     "lat": 22.312,
-     "lng": 114.226
-    },
-    {
-     "name": "葵芳新都會廣場",
-     "district": "Kwai Tsing",
-     "lat": 22.357,
-     "lng": 114.126
-    },
-    {
-     "name": "荃灣廣場",
-     "district": "Tsuen Wan",
-     "lat": 22.372,
-     "lng": 114.117
-    },
-    {
-     "name": "屯門市廣場",
-     "district": "Tuen Mun",
-     "lat": 22.394,
-     "lng": 113.974
-    },
-    {
-     "name": "元朗YOHO MALL",
-     "district": "Yuen Long",
-     "lat": 22.445,
-     "lng": 114.035
-    },
-    {
-     "name": "天水圍T Town",
-     "district": "Yuen Long",
-     "lat": 22.461,
-     "lng": 114.005
-    },
-    {
-     "name": "上水新都廣場",
-     "district": "North",
-     "lat": 22.501,
-     "lng": 114.13
-    },
-    {
-     "name": "大埔超級城",
-     "district": "Tai Po",
-     "lat": 22.451,
-     "lng": 114.17
-    },
-    {
-     "name": "沙田新城市廣場",
      "district": "Sha Tin",
      "lat": 22.381,
-     "lng": 114.188
+     "lng": 114.188,
+     "name": "沙田新城市廣場"
     },
     {
-     "name": "將軍澳東港城",
+     "district": "Yau Tsim Mong",
+     "lat": 22.322,
+     "lng": 114.173,
+     "name": "旺角MOKO"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.384,
+     "lng": 114.204,
+     "name": "沙田置富第一城"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.374,
+     "lng": 114.179,
+     "name": "大圍圍方"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.312,
+     "lng": 114.219,
+     "name": "牛頭角The ANGLE"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.372,
+     "lng": 114.117,
+     "name": "荃灣荃錦中心"
+    },
+    {
+     "district": "Central and Western",
+     "lat": 22.279,
+     "lng": 114.165,
+     "name": "金鐘廊"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.365,
+     "lng": 114.14,
+     "name": "葵涌石籬商場"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.368,
+     "lng": 114.11,
+     "name": "荃灣海之戀商場"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.395,
+     "lng": 113.974,
+     "name": "屯門V City"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.32,
+     "lng": 114.209,
+     "name": "九龍灣MegaBox"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.291,
+     "lng": 114.2,
+     "name": "北角匯"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.33,
+     "lng": 114.2,
+     "name": "啟德雙子匯"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.359,
+     "lng": 114.108,
+     "name": "青衣城"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.37,
+     "lng": 114.12,
+     "name": "荃灣悅來坊"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.323,
+     "lng": 114.213,
+     "name": "九龍灣德福廣場"
+    },
+    {
+     "district": "North",
+     "lat": 22.5,
+     "lng": 114.128,
+     "name": "上水新都廣場"
+    },
+    {
+     "district": "North",
+     "lat": 22.492,
+     "lng": 114.139,
+     "name": "粉嶺名都商場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.424,
+     "lng": 114.231,
+     "name": "馬鞍山新港城中心"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.444,
+     "lng": 114.027,
+     "name": "元朗鈞德樓"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.327,
+     "lng": 114.154,
+     "name": "南昌V Walk"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.276,
+     "lng": 114.239,
+     "name": "杏花邨杏花新城"
+    },
+    {
      "district": "Sai Kung",
-     "lat": 22.318,
-     "lng": 114.27
+     "lat": 22.308,
+     "lng": 114.259,
+     "name": "將軍澳PopCorn"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.455,
+     "lng": 114.002,
+     "name": "天水圍T Town"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.341,
+     "lng": 114.201,
+     "name": "鑽石山荷里活廣場"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.295,
+     "lng": 114.27,
+     "name": "將軍澳康城THE LOHAS"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.184,
+     "name": "銅鑼灣怡和街"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.357,
+     "lng": 114.13,
+     "name": "葵芳新都會廣場"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.394,
+     "lng": 113.977,
+     "name": "屯門市廣場"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.338,
+     "lng": 114.187,
+     "name": "樂富廣場"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.308,
+     "lng": 114.237,
+     "name": "藍田啟田商場"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.3,
+     "lng": 114.172,
+     "name": "尖沙咀美麗華廣場"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.312,
+     "lng": 114.225,
+     "name": "觀塘apm"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.341,
+     "lng": 114.194,
+     "name": "黃大仙中心"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.452,
+     "lng": 114.17,
+     "name": "大埔超級城"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.317,
+     "lng": 114.264,
+     "name": "坑口東港城"
     }
    ]
   },
@@ -2096,112 +3314,940 @@
    "enTerms": "Spend a single eligible net HK$180 at a Best Mart 360° or FoodVille branch in Hong Kong to save HK$25 instantly, with special prices on designated products also available. Quota is limited, first come first served, and gift voucher purchases and split transactions do not qualify.",
    "locations": [
     {
-     "name": "中環",
-     "district": "Central and Western",
-     "lat": 22.282,
-     "lng": 114.158
-    },
-    {
-     "name": "灣仔",
-     "district": "Wan Chai",
-     "lat": 22.277,
-     "lng": 114.173
-    },
-    {
-     "name": "北角",
-     "district": "Eastern",
-     "lat": 22.291,
-     "lng": 114.195
-    },
-    {
-     "name": "香港仔",
-     "district": "Southern",
-     "lat": 22.248,
-     "lng": 114.155
-    },
-    {
-     "name": "旺角",
-     "district": "Yau Tsim Mong",
-     "lat": 22.319,
-     "lng": 114.169
-    },
-    {
-     "name": "深水埗西九龍中心",
-     "district": "Sham Shui Po",
-     "lat": 22.331,
-     "lng": 114.162
-    },
-    {
-     "name": "紅磡",
-     "district": "Kowloon City",
-     "lat": 22.305,
-     "lng": 114.185
-    },
-    {
-     "name": "黃大仙中心",
-     "district": "Wong Tai Sin",
-     "lat": 22.341,
-     "lng": 114.195
-    },
-    {
-     "name": "觀塘",
-     "district": "Kwun Tong",
-     "lat": 22.312,
-     "lng": 114.226
-    },
-    {
-     "name": "青衣",
-     "district": "Kwai Tsing",
-     "lat": 22.359,
-     "lng": 114.108
-    },
-    {
-     "name": "荃灣",
-     "district": "Tsuen Wan",
-     "lat": 22.371,
-     "lng": 114.113
-    },
-    {
-     "name": "屯門富泰",
-     "district": "Tuen Mun",
-     "lat": 22.414,
-     "lng": 113.979
-    },
-    {
-     "name": "元朗",
-     "district": "Yuen Long",
-     "lat": 22.445,
-     "lng": 114.028
-    },
-    {
-     "name": "上水",
-     "district": "North",
-     "lat": 22.501,
-     "lng": 114.128
-    },
-    {
-     "name": "大埔",
-     "district": "Tai Po",
-     "lat": 22.451,
-     "lng": 114.164
-    },
-    {
-     "name": "沙田",
      "district": "Sha Tin",
-     "lat": 22.381,
-     "lng": 114.187
+     "lat": 22.373,
+     "lng": 114.179,
+     "name": "大圍積輝街"
     },
     {
-     "name": "將軍澳",
+     "district": "Yuen Long",
+     "lat": 22.444,
+     "lng": 114.03,
+     "name": "元朗青山公路183號"
+    },
+    {
      "district": "Sai Kung",
      "lat": 22.308,
-     "lng": 114.26
+     "lng": 114.26,
+     "name": "將軍澳都會駅"
     },
     {
-     "name": "東涌富東",
+     "district": "Tai Po",
+     "lat": 22.45,
+     "lng": 114.167,
+     "name": "大埔廣福里"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.443,
+     "lng": 114.032,
+     "name": "元朗青山公路56號"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.382,
+     "lng": 114.189,
+     "name": "沙田中心"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.37,
+     "lng": 114.113,
+     "name": "荃灣愉景新城"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.387,
+     "lng": 114.195,
+     "name": "沙田禾輋廣場"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.308,
+     "lng": 114.259,
+     "name": "將軍澳PopCorn"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.452,
+     "lng": 114.17,
+     "name": "大埔超級城"
+    },
+    {
+     "district": "North",
+     "lat": 22.501,
+     "lng": 114.128,
+     "name": "上水中心"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.359,
+     "lng": 114.107,
+     "name": "青衣站"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.304,
+     "lng": 114.252,
+     "name": "將軍澳維景灣畔"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.451,
+     "lng": 114.161,
+     "name": "大埔太和廣場"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.317,
+     "lng": 114.263,
+     "name": "坑口The Lane"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.452,
+     "lng": 114.0,
+     "name": "天水圍頌富廣場"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.462,
+     "lng": 114.001,
+     "name": "天水圍天水商場"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.36,
+     "lng": 114.1,
+     "name": "青衣長發廣場"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.371,
+     "lng": 113.97,
+     "name": "屯門海趣坊"
+    },
+    {
+     "district": "North",
+     "lat": 22.491,
+     "lng": 114.14,
+     "name": "粉嶺花都廣場"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.406,
+     "lng": 113.962,
+     "name": "屯門良景廣場"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.443,
+     "lng": 114.026,
+     "name": "元朗裕景坊"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.45,
+     "lng": 114.023,
+     "name": "元朗朗屏邨"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.374,
+     "lng": 114.117,
+     "name": "荃灣萬景峯"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.395,
+     "lng": 113.973,
+     "name": "屯門站"
+    },
+    {
+     "district": "North",
+     "lat": 22.5,
+     "lng": 114.129,
+     "name": "上水新豐路"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.445,
+     "lng": 114.169,
+     "name": "大埔新達廣場"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.394,
+     "lng": 113.976,
+     "name": "屯門時代廣場"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.4,
+     "lng": 113.967,
+     "name": "屯門山景商場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.376,
+     "lng": 114.193,
+     "name": "沙田沙角商場"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.467,
+     "lng": 113.998,
+     "name": "天水圍天澤商場"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.445,
+     "lng": 114.037,
+     "name": "元朗廣場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.384,
+     "lng": 114.204,
+     "name": "沙田置富第一城"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.387,
+     "lng": 113.967,
+     "name": "屯門愛定商場"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.37,
+     "lng": 114.13,
+     "name": "葵涌大窩口"
+    },
+    {
+     "district": "North",
+     "lat": 22.504,
+     "lng": 114.126,
+     "name": "上水彩園廣場"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.373,
+     "lng": 114.12,
+     "name": "荃灣綠楊坊"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.402,
+     "lng": 113.975,
+     "name": "屯門卓爾廣場"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.322,
+     "lng": 114.257,
+     "name": "將軍澳新都城中心"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.357,
+     "lng": 114.127,
+     "name": "葵芳葵芳廣場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.422,
+     "lng": 114.228,
+     "name": "馬鞍山頌安商場"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.365,
+     "lng": 114.14,
+     "name": "葵涌石籬商場"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.453,
+     "lng": 114.165,
+     "name": "大埔富善商場"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.434,
+     "lng": 114.035,
+     "name": "元朗形點II"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.394,
+     "lng": 113.977,
+     "name": "屯門市廣場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.373,
+     "lng": 114.178,
+     "name": "大圍站"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.363,
+     "lng": 114.13,
+     "name": "葵涌新葵興廣場"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.451,
+     "lng": 114.003,
+     "name": "天水圍天耀廣場"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.372,
+     "lng": 114.116,
+     "name": "荃灣街市街"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.363,
+     "lng": 114.125,
+     "name": "葵涌葵盛東商場"
+    },
+    {
+     "district": "North",
+     "lat": 22.492,
+     "lng": 114.139,
+     "name": "粉嶺中心"
+    },
+    {
+     "district": "Yuen Long",
+     "lat": 22.461,
+     "lng": 114.004,
+     "name": "天水圍嘉湖銀座"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.369,
+     "lng": 114.113,
+     "name": "荃灣如心廣場"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.382,
+     "lng": 114.27,
+     "name": "西貢花園"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.311,
+     "lng": 114.26,
+     "name": "將軍澳尚德廣場"
+    },
+    {
+     "district": "North",
+     "lat": 22.488,
+     "lng": 114.144,
+     "name": "粉嶺雍盛商場"
+    },
+    {
+     "district": "North",
+     "lat": 22.489,
+     "lng": 114.143,
+     "name": "粉嶺祥華商場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.425,
+     "lng": 114.23,
+     "name": "馬鞍山MOSTown"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.396,
+     "lng": 114.21,
+     "name": "沙田京瑞廣場"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.357,
+     "lng": 114.13,
+     "name": "葵芳新都會廣場"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.378,
+     "lng": 114.122,
+     "name": "荃灣石圍角商場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.427,
+     "lng": 114.237,
+     "name": "馬鞍山迎海"
+    },
+    {
+     "district": "North",
+     "lat": 22.501,
+     "lng": 114.127,
+     "name": "上水新康街"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.377,
+     "lng": 113.962,
+     "name": "屯門蝴蝶廣場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.364,
+     "lng": 114.17,
+     "name": "沙田顯徑商場"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.317,
+     "lng": 114.26,
+     "name": "將軍澳TKO Gateway"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.366,
+     "lng": 114.137,
+     "name": "葵涌石蔭路"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.322,
+     "lng": 114.25,
+     "name": "將軍澳寶林邨"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.373,
+     "lng": 114.102,
+     "name": "荃灣麗城花園"
+    },
+    {
+     "district": "Kwai Tsing",
+     "lat": 22.367,
+     "lng": 114.133,
+     "name": "葵涌葵涌商場"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.306,
+     "lng": 114.252,
+     "name": "將軍澳彩明商場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.373,
+     "lng": 114.195,
+     "name": "沙田水泉澳廣場"
+    },
+    {
+     "district": "Tai Po",
+     "lat": 22.447,
+     "lng": 114.166,
+     "name": "大埔翠屏花園"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.367,
+     "lng": 114.11,
+     "name": "荃灣海灣花園"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.37,
+     "lng": 114.182,
+     "name": "大圍新翠商場"
+    },
+    {
+     "district": "North",
+     "lat": 22.502,
+     "lng": 114.163,
+     "name": "粉嶺皇后山商場"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.406,
+     "lng": 113.97,
+     "name": "屯門建生商場"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.377,
+     "lng": 114.135,
+     "name": "荃灣梨木樹商場"
+    },
+    {
+     "district": "Sai Kung",
+     "lat": 22.322,
+     "lng": 114.235,
+     "name": "安達商場"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.414,
+     "lng": 113.977,
+     "name": "屯門富泰商場"
+    },
+    {
+     "district": "Sha Tin",
+     "lat": 22.424,
+     "lng": 114.231,
+     "name": "馬鞍山廣場"
+    },
+    {
+     "district": "Tsuen Wan",
+     "lat": 22.371,
+     "lng": 114.117,
+     "name": "荃灣眾安街"
+    },
+    {
+     "district": "Tuen Mun",
+     "lat": 22.368,
+     "lng": 113.993,
+     "name": "屯門黃金海岸"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.338,
+     "lng": 114.138,
+     "name": "美孚新邨"
+    },
+    {
+     "district": "Central and Western",
+     "lat": 22.286,
+     "lng": 114.13,
+     "name": "石塘咀"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.322,
+     "lng": 114.168,
+     "name": "旺角砵蘭街"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.305,
+     "lng": 114.171,
+     "name": "佐敦彌敦道180號"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.305,
+     "lng": 114.17,
+     "name": "佐敦佐敦道"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.331,
+     "lng": 114.164,
+     "name": "深水埗白田街"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.277,
+     "lng": 114.173,
+     "name": "灣仔莊士敦道106號"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.337,
+     "lng": 114.199,
+     "name": "新蒲崗崇齡街"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.309,
+     "lng": 114.17,
+     "name": "佐敦彌敦道311號"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.324,
+     "lng": 114.168,
+     "name": "太子彌敦道"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.328,
+     "lng": 114.19,
+     "name": "九龍城衙前圍道"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.303,
+     "lng": 114.19,
+     "name": "紅磡黃埔花園"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.317,
+     "lng": 114.188,
+     "name": "土瓜灣道"
+    },
+    {
+     "district": "Central and Western",
+     "lat": 22.286,
+     "lng": 114.152,
+     "name": "上環永樂街"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.313,
+     "lng": 114.17,
+     "name": "油麻地彌敦道511號"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.297,
+     "lng": 114.238,
+     "name": "油塘大本型"
+    },
+    {
+     "district": "Southern",
+     "lat": 22.248,
+     "lng": 114.155,
+     "name": "香港仔成都道"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.283,
+     "lng": 114.193,
+     "name": "天后電氣道"
+    },
+    {
+     "district": "Central and Western",
+     "lat": 22.279,
+     "lng": 114.165,
+     "name": "金鐘金鐘廊"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.341,
+     "lng": 114.201,
+     "name": "鑽石山荷里活廣場"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.318,
+     "lng": 114.228,
+     "name": "秀茂坪商場"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.322,
+     "lng": 114.173,
+     "name": "旺角MOKO"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.31,
+     "lng": 114.217,
+     "name": "觀塘海濱匯"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.338,
+     "lng": 114.187,
+     "name": "樂富廣場"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.333,
+     "lng": 114.164,
+     "name": "深水埗白田商場"
+    },
+    {
      "district": "Islands",
      "lat": 22.289,
-     "lng": 113.941
+     "lng": 113.943,
+     "name": "東涌富東廣場"
+    },
+    {
+     "district": "Southern",
+     "lat": 22.218,
+     "lng": 114.212,
+     "name": "赤柱新街"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.302,
+     "lng": 114.186,
+     "name": "紅磡湖光街"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.308,
+     "lng": 114.237,
+     "name": "藍田啟田商場"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.318,
+     "lng": 114.169,
+     "name": "旺角華僑商業中心"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.337,
+     "lng": 114.154,
+     "name": "長沙灣順寧道"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.335,
+     "lng": 114.21,
+     "name": "彩虹清華街"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.278,
+     "lng": 114.177,
+     "name": "灣仔軒尼詩道"
+    },
+    {
+     "district": "Southern",
+     "lat": 22.25,
+     "lng": 114.15,
+     "name": "香港仔華貴坊"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.284,
+     "lng": 114.216,
+     "name": "太古康怡廣場"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.29,
+     "lng": 114.198,
+     "name": "北角英皇道250號"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.299,
+     "lng": 114.174,
+     "name": "尖沙咀漆咸道南"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.323,
+     "lng": 114.213,
+     "name": "九龍灣德福廣場"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.341,
+     "lng": 114.194,
+     "name": "黃大仙中心"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.338,
+     "lng": 114.148,
+     "name": "荔枝角昇悅居"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.317,
+     "lng": 114.162,
+     "name": "大角咀奧海城"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.335,
+     "lng": 114.156,
+     "name": "長沙灣元州商場"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.306,
+     "lng": 114.24,
+     "name": "藍田麗港城"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.312,
+     "lng": 114.238,
+     "name": "藍田德田廣場"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.297,
+     "lng": 114.172,
+     "name": "尖沙咀美麗都大廈"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.297,
+     "lng": 114.171,
+     "name": "尖沙咀漢口道"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.33,
+     "lng": 114.161,
+     "name": "深水埗南昌街"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.345,
+     "lng": 114.2,
+     "name": "鑽石山鳳德商場"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.31,
+     "lng": 114.182,
+     "name": "何文田廣場"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.292,
+     "lng": 114.2,
+     "name": "北角英皇道442號"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.278,
+     "lng": 114.175,
+     "name": "灣仔商業中心"
+    },
+    {
+     "district": "Central and Western",
+     "lat": 22.284,
+     "lng": 114.155,
+     "name": "中環德輔道中"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.291,
+     "lng": 114.199,
+     "name": "北角英皇道334號"
+    },
+    {
+     "district": "Central and Western",
+     "lat": 22.281,
+     "lng": 114.128,
+     "name": "堅尼地城"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.319,
+     "lng": 114.188,
+     "name": "土瓜灣欣榮花園"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.322,
+     "lng": 114.163,
+     "name": "大角咀港灣豪庭"
+    },
+    {
+     "district": "Kowloon City",
+     "lat": 22.313,
+     "lng": 114.183,
+     "name": "何文田愛民廣場"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.328,
+     "lng": 114.162,
+     "name": "深水埗西九龍中心"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.32,
+     "lng": 114.235,
+     "name": "秀茂坪寶達商場"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.298,
+     "lng": 114.168,
+     "name": "尖沙咀中港城"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.322,
+     "lng": 114.223,
+     "name": "牛頭角樂華商場"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.264,
+     "lng": 114.237,
+     "name": "柴灣新翠花園"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.263,
+     "lng": 114.238,
+     "name": "柴灣柴灣道"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.285,
+     "lng": 114.21,
+     "name": "鰂魚涌英皇道"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.299,
+     "lng": 114.235,
+     "name": "鯉魚門廣場"
+    },
+    {
+     "district": "Yau Tsim Mong",
+     "lat": 22.32,
+     "lng": 114.163,
+     "name": "大角咀詩歌舞街"
+    },
+    {
+     "district": "Sham Shui Po",
+     "lat": 22.335,
+     "lng": 114.158,
+     "name": "長沙灣道"
+    },
+    {
+     "district": "Wong Tai Sin",
+     "lat": 22.338,
+     "lng": 114.202,
+     "name": "鑽石山啟鑽商場"
+    },
+    {
+     "district": "Kwun Tong",
+     "lat": 22.31,
+     "lng": 114.227,
+     "name": "觀塘瑞和街"
+    },
+    {
+     "district": "Islands",
+     "lat": 22.288,
+     "lng": 113.938,
+     "name": "東涌逸東商場"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.276,
+     "lng": 114.239,
+     "name": "柴灣杏花新城"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.269,
+     "lng": 114.182,
+     "name": "跑馬地"
+    },
+    {
+     "district": "Eastern",
+     "lat": 22.281,
+     "lng": 114.222,
+     "name": "西灣河筲箕灣道"
     }
    ]
   },
@@ -2226,70 +4272,166 @@
    "enTerms": "Buy a designated token package at a Jumpin Gym USA Hong Kong branch: spend a single net HK$500 to receive 30 tokens (worth HK$60), or HK$1,500 to receive 90 tokens (worth HK$180), using the designated e-coupon. Each offer may be used at most once per week, and quota is limited.",
    "locations": [
     {
+     "name": "銅鑼灣利舞臺廣場",
+     "district": "Wan Chai",
+     "lat": 22.279,
+     "lng": 114.184
+    },
+    {
+     "name": "銅鑼灣金百利",
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.184
+    },
+    {
+     "name": "北角匯二期",
+     "district": "Eastern",
+     "lat": 22.293,
+     "lng": 114.2
+    },
+    {
      "name": "太古城中心",
      "district": "Eastern",
      "lat": 22.286,
      "lng": 114.217
     },
     {
-     "name": "北角匯",
+     "name": "小西灣藍灣廣場",
      "district": "Eastern",
-     "lat": 22.293,
-     "lng": 114.2
+     "lat": 22.264,
+     "lng": 114.25
     },
     {
-     "name": "銅鑼灣利舞臺",
-     "district": "Wan Chai",
-     "lat": 22.278,
-     "lng": 114.183
-    },
-    {
-     "name": "黃竹坑The Southside",
+     "name": "黃竹坑THE SOUTHSIDE",
      "district": "Southern",
-     "lat": 22.248,
-     "lng": 114.175
-    },
-    {
-     "name": "黃埔花園",
-     "district": "Kowloon City",
-     "lat": 22.305,
-     "lng": 114.19
+     "lat": 22.247,
+     "lng": 114.173
     },
     {
      "name": "尖沙咀海運大廈",
      "district": "Yau Tsim Mong",
      "lat": 22.295,
-     "lng": 114.169
+     "lng": 114.166
+    },
+    {
+     "name": "旺角文華商場",
+     "district": "Yau Tsim Mong",
+     "lat": 22.32,
+     "lng": 114.17
+    },
+    {
+     "name": "旺角T.O.P",
+     "district": "Yau Tsim Mong",
+     "lat": 22.317,
+     "lng": 114.17
     },
     {
      "name": "旺角始創中心",
      "district": "Yau Tsim Mong",
-     "lat": 22.322,
+     "lat": 22.325,
      "lng": 114.17
+    },
+    {
+     "name": "旺角新世紀廣場MOKO",
+     "district": "Yau Tsim Mong",
+     "lat": 22.324,
+     "lng": 114.173
+    },
+    {
+     "name": "尖沙咀K11 MUSEA",
+     "district": "Yau Tsim Mong",
+     "lat": 22.297,
+     "lng": 114.174
+    },
+    {
+     "name": "尖沙咀K11購物藝術館",
+     "district": "Yau Tsim Mong",
+     "lat": 22.297,
+     "lng": 114.172
+    },
+    {
+     "name": "大角咀奧海城二期",
+     "district": "Yau Tsim Mong",
+     "lat": 22.315,
+     "lng": 114.162
+    },
+    {
+     "name": "大角咀港灣豪庭廣場",
+     "district": "Yau Tsim Mong",
+     "lat": 22.32,
+     "lng": 114.162
     },
     {
      "name": "深水埗西九龍中心",
      "district": "Sham Shui Po",
      "lat": 22.331,
-     "lng": 114.163
+     "lng": 114.162
     },
     {
-     "name": "樂富廣場",
-     "district": "Wong Tai Sin",
+     "name": "荔枝角宇晴匯",
+     "district": "Sham Shui Po",
+     "lat": 22.337,
+     "lng": 114.148
+    },
+    {
+     "name": "深水埗V Walk",
+     "district": "Sham Shui Po",
+     "lat": 22.331,
+     "lng": 114.156
+    },
+    {
+     "name": "紅磡黃埔花園",
+     "district": "Kowloon City",
+     "lat": 22.305,
+     "lng": 114.189
+    },
+    {
+     "name": "土瓜灣翔龍灣廣場",
+     "district": "Kowloon City",
+     "lat": 22.318,
+     "lng": 114.19
+    },
+    {
+     "name": "啟德AIRSIDE",
+     "district": "Kowloon City",
+     "lat": 22.33,
+     "lng": 114.196
+    },
+    {
+     "name": "啟德天璽天商場",
+     "district": "Kowloon City",
+     "lat": 22.33,
+     "lng": 114.2
+    },
+    {
+     "name": "九龍塘又一城",
+     "district": "Kowloon City",
      "lat": 22.338,
-     "lng": 114.188
+     "lng": 114.174
     },
     {
      "name": "鑽石山荷里活廣場",
      "district": "Wong Tai Sin",
      "lat": 22.341,
-     "lng": 114.201
+     "lng": 114.202
     },
     {
-     "name": "啟德AIRSIDE",
-     "district": "Kowloon City",
-     "lat": 22.326,
-     "lng": 114.197
+     "name": "慈雲山中心",
+     "district": "Wong Tai Sin",
+     "lat": 22.348,
+     "lng": 114.2
+    },
+    {
+     "name": "樂富廣場",
+     "district": "Wong Tai Sin",
+     "lat": 22.338,
+     "lng": 114.187
+    },
+    {
+     "name": "牛頭角淘大商場",
+     "district": "Kwun Tong",
+     "lat": 22.322,
+     "lng": 114.219
     },
     {
      "name": "觀塘裕民坊",
@@ -2298,10 +4440,64 @@
      "lng": 114.226
     },
     {
-     "name": "將軍澳新都城",
+     "name": "藍田啟田商場",
+     "district": "Kwun Tong",
+     "lat": 22.309,
+     "lng": 114.238
+    },
+    {
+     "name": "油塘鯉魚門廣場",
+     "district": "Kwun Tong",
+     "lat": 22.297,
+     "lng": 114.237
+    },
+    {
+     "name": "觀塘巧明街Scramble Hill",
+     "district": "Kwun Tong",
+     "lat": 22.311,
+     "lng": 114.225
+    },
+    {
+     "name": "將軍澳廣場",
      "district": "Sai Kung",
      "lat": 22.323,
+     "lng": 114.261
+    },
+    {
+     "name": "將軍澳海翩滙",
+     "district": "Sai Kung",
+     "lat": 22.311,
+     "lng": 114.268
+    },
+    {
+     "name": "將軍澳東港城",
+     "district": "Sai Kung",
+     "lat": 22.318,
+     "lng": 114.264
+    },
+    {
+     "name": "將軍澳新都城中心二期",
+     "district": "Sai Kung",
+     "lat": 22.324,
      "lng": 114.26
+    },
+    {
+     "name": "調景嶺都會駅",
+     "district": "Sai Kung",
+     "lat": 22.309,
+     "lng": 114.253
+    },
+    {
+     "name": "西沙GO PARK",
+     "district": "Sai Kung",
+     "lat": 22.428,
+     "lng": 114.258
+    },
+    {
+     "name": "安達臣道The Anderson",
+     "district": "Sai Kung",
+     "lat": 22.323,
+     "lng": 114.222
     },
     {
      "name": "葵芳新都會廣場",
@@ -2310,37 +4506,163 @@
      "lng": 114.128
     },
     {
-     "name": "荃灣廣場",
+     "name": "青衣城二期",
+     "district": "Kwai Tsing",
+     "lat": 22.358,
+     "lng": 114.107
+    },
+    {
+     "name": "荃灣愉景新城",
      "district": "Tsuen Wan",
      "lat": 22.37,
      "lng": 114.113
     },
     {
+     "name": "荃灣如心廣場二期",
+     "district": "Tsuen Wan",
+     "lat": 22.369,
+     "lng": 114.113
+    },
+    {
+     "name": "荃灣悅來坊",
+     "district": "Tsuen Wan",
+     "lat": 22.372,
+     "lng": 114.102
+    },
+    {
+     "name": "荃灣千色匯一期",
+     "district": "Tsuen Wan",
+     "lat": 22.371,
+     "lng": 114.12
+    },
+    {
+     "name": "荃灣廣場",
+     "district": "Tsuen Wan",
+     "lat": 22.37,
+     "lng": 114.111
+    },
+    {
+     "name": "荃灣荃新天地",
+     "district": "Tsuen Wan",
+     "lat": 22.368,
+     "lng": 114.113
+    },
+    {
+     "name": "屯門H.A.N.D.S",
+     "district": "Tuen Mun",
+     "lat": 22.394,
+     "lng": 113.975
+    },
+    {
      "name": "屯門時代廣場",
      "district": "Tuen Mun",
-     "lat": 22.393,
+     "lat": 22.394,
      "lng": 113.976
+    },
+    {
+     "name": "屯門華都花園商場",
+     "district": "Tuen Mun",
+     "lat": 22.393,
+     "lng": 113.978
+    },
+    {
+     "name": "屯門蝴蝶廣場",
+     "district": "Tuen Mun",
+     "lat": 22.378,
+     "lng": 113.96
+    },
+    {
+     "name": "屯門良景廣場",
+     "district": "Tuen Mun",
+     "lat": 22.406,
+     "lng": 113.963
+    },
+    {
+     "name": "屯門V City",
+     "district": "Tuen Mun",
+     "lat": 22.395,
+     "lng": 113.974
+    },
+    {
+     "name": "元朗朗屏商場",
+     "district": "Yuen Long",
+     "lat": 22.448,
+     "lng": 114.025
     },
     {
      "name": "元朗廣場",
      "district": "Yuen Long",
      "lat": 22.444,
-     "lng": 114.035
+     "lng": 114.029
+    },
+    {
+     "name": "天水圍嘉湖銀座二期",
+     "district": "Yuen Long",
+     "lat": 22.458,
+     "lng": 114.005
+    },
+    {
+     "name": "天水圍T Town",
+     "district": "Yuen Long",
+     "lat": 22.465,
+     "lng": 114.0
+    },
+    {
+     "name": "沙田新城市廣場三期",
+     "district": "Sha Tin",
+     "lat": 22.381,
+     "lng": 114.187
+    },
+    {
+     "name": "沙田禾輋廣場",
+     "district": "Sha Tin",
+     "lat": 22.389,
+     "lng": 114.194
+    },
+    {
+     "name": "馬鞍山新港城中心",
+     "district": "Sha Tin",
+     "lat": 22.424,
+     "lng": 114.231
+    },
+    {
+     "name": "大圍圍方",
+     "district": "Sha Tin",
+     "lat": 22.373,
+     "lng": 114.179
+    },
+    {
+     "name": "大埔富善商場",
+     "district": "Tai Po",
+     "lat": 22.452,
+     "lng": 114.173
     },
     {
      "name": "大埔超級城",
      "district": "Tai Po",
-     "lat": 22.454,
-     "lng": 114.171
+     "lat": 22.451,
+     "lng": 114.17
     },
     {
-     "name": "沙田新城市廣場",
-     "district": "Sha Tin",
-     "lat": 22.382,
-     "lng": 114.188
+     "name": "上水中心",
+     "district": "North",
+     "lat": 22.502,
+     "lng": 114.128
+    },
+    {
+     "name": "粉嶺中心",
+     "district": "North",
+     "lat": 22.492,
+     "lng": 114.139
     },
     {
      "name": "上水廣場",
+     "district": "North",
+     "lat": 22.501,
+     "lng": 114.128
+    },
+    {
+     "name": "上水廣場二期",
      "district": "North",
      "lat": 22.502,
      "lng": 114.127
@@ -2349,7 +4671,7 @@
      "name": "東涌東薈城",
      "district": "Islands",
      "lat": 22.289,
-     "lng": 113.943
+     "lng": 113.942
     }
    ]
   },
@@ -2431,16 +4753,34 @@
    "enTerms": "From 14:00 to 17:00 on 2026-12-07 to 11, 2027-01-04 to 08 and 2027-02-01 to 05, present a WeLab Global Wallet debit card at a %ARABICA branch in Hong Kong (excluding the airport branch) and buy an eligible drink with the card to receive the same drink free. No advance registration is required.",
    "locations": [
     {
+     "name": "堅尼地城",
+     "district": "Central and Western",
+     "lat": 22.281,
+     "lng": 114.128
+    },
+    {
      "name": "中環國際金融中心",
      "district": "Central and Western",
-     "lat": 22.286,
+     "lat": 22.285,
      "lng": 114.158
     },
     {
-     "name": "堅尼地城",
+     "name": "中環娛樂行",
      "district": "Central and Western",
-     "lat": 22.284,
-     "lng": 114.124
+     "lat": 22.282,
+     "lng": 114.156
+    },
+    {
+     "name": "中環歷山大廈",
+     "district": "Central and Western",
+     "lat": 22.281,
+     "lng": 114.159
+    },
+    {
+     "name": "中環The Henderson",
+     "district": "Central and Western",
+     "lat": 22.279,
+     "lng": 114.162
     },
     {
      "name": "山頂凌霄閣",
@@ -2452,52 +4792,70 @@
      "name": "銅鑼灣希慎廣場",
      "district": "Wan Chai",
      "lat": 22.28,
-     "lng": 114.184
+     "lng": 114.183
     },
     {
      "name": "鰂魚涌怪獸大廈",
      "district": "Eastern",
      "lat": 22.284,
+     "lng": 114.211
+    },
+    {
+     "name": "鰂魚涌K11 ATELIER",
+     "district": "Eastern",
+     "lat": 22.286,
      "lng": 114.213
     },
     {
      "name": "淺水灣The Pulse",
      "district": "Southern",
-     "lat": 22.236,
-     "lng": 114.196
+     "lat": 22.237,
+     "lng": 114.197
     },
     {
      "name": "尖沙咀天星碼頭",
      "district": "Yau Tsim Mong",
      "lat": 22.294,
-     "lng": 114.168
+     "lng": 114.169
     },
     {
-     "name": "尖沙咀K11 Musea",
+     "name": "尖沙咀K11 MUSEA",
      "district": "Yau Tsim Mong",
-     "lat": 22.295,
-     "lng": 114.175
+     "lat": 22.297,
+     "lng": 114.174
     },
     {
-     "name": "長沙灣SOHO West",
+     "name": "西九龍文化區",
+     "district": "Yau Tsim Mong",
+     "lat": 22.301,
+     "lng": 114.16
+    },
+    {
+     "name": "南昌SOHO West",
      "district": "Sham Shui Po",
-     "lat": 22.337,
-     "lng": 114.146
+     "lat": 22.328,
+     "lng": 114.153
     },
     {
      "name": "啟德AIRSIDE",
      "district": "Kowloon City",
-     "lat": 22.327,
-     "lng": 114.195
+     "lat": 22.33,
+     "lng": 114.196
+    },
+    {
+     "name": "觀塘apm",
+     "district": "Kwun Tong",
+     "lat": 22.312,
+     "lng": 114.225
     },
     {
      "name": "荃灣南豐紗廠",
      "district": "Tsuen Wan",
-     "lat": 22.373,
-     "lng": 114.113
+     "lat": 22.375,
+     "lng": 114.114
     },
     {
-     "name": "香港國際機場",
+     "name": "香港國際機場一號客運大樓",
      "district": "Islands",
      "lat": 22.308,
      "lng": 113.918
@@ -2524,28 +4882,124 @@
    "enTerms": "Spend a single net HK$300 or more at any Lung Fung store in Hong Kong for 6% cashback, capped at HK$200 per month and HK$1,000 for the whole promotion period. Gift voucher purchases and e-wallet payments are excluded.",
    "locations": [
     {
-     "name": "上水",
-     "district": "North",
-     "lat": 22.501,
-     "lng": 114.128
+     "name": "中環皇后大道中",
+     "district": "Central and Western",
+     "lat": 22.282,
+     "lng": 114.157
     },
     {
-     "name": "粉嶺",
-     "district": "North",
-     "lat": 22.492,
-     "lng": 114.14
+     "name": "金鐘金鐘廊",
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.164
     },
     {
-     "name": "元朗",
-     "district": "Yuen Long",
-     "lat": 22.445,
-     "lng": 114.032
+     "name": "北角英皇道聯合大廈",
+     "district": "Eastern",
+     "lat": 22.291,
+     "lng": 114.2
+    },
+    {
+     "name": "銅鑼灣東角LAFORET",
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.185
+    },
+    {
+     "name": "鰂魚涌康怡廣場",
+     "district": "Eastern",
+     "lat": 22.285,
+     "lng": 114.216
+    },
+    {
+     "name": "香港仔中心",
+     "district": "Southern",
+     "lat": 22.248,
+     "lng": 114.155
+    },
+    {
+     "name": "尖沙咀加拿芬廣場",
+     "district": "Yau Tsim Mong",
+     "lat": 22.299,
+     "lng": 114.172
+    },
+    {
+     "name": "尖沙咀北京道",
+     "district": "Yau Tsim Mong",
+     "lat": 22.297,
+     "lng": 114.171
+    },
+    {
+     "name": "尖沙咀新港中心",
+     "district": "Yau Tsim Mong",
+     "lat": 22.297,
+     "lng": 114.168
+    },
+    {
+     "name": "尖沙咀廣東道文利大廈",
+     "district": "Yau Tsim Mong",
+     "lat": 22.3,
+     "lng": 114.167
+    },
+    {
+     "name": "尖沙咀星光行",
+     "district": "Yau Tsim Mong",
+     "lat": 22.295,
+     "lng": 114.17
+    },
+    {
+     "name": "佐敦道",
+     "district": "Yau Tsim Mong",
+     "lat": 22.306,
+     "lng": 114.17
+    },
+    {
+     "name": "旺角奶路臣街通菜街",
+     "district": "Yau Tsim Mong",
+     "lat": 22.32,
+     "lng": 114.17
+    },
+    {
+     "name": "旺角西洋菜南街彌敦道",
+     "district": "Yau Tsim Mong",
+     "lat": 22.323,
+     "lng": 114.169
+    },
+    {
+     "name": "旺角登打士街家樂坊",
+     "district": "Yau Tsim Mong",
+     "lat": 22.314,
+     "lng": 114.171
+    },
+    {
+     "name": "啟德體育園零售館",
+     "district": "Kowloon City",
+     "lat": 22.325,
+     "lng": 114.197
+    },
+    {
+     "name": "紅磡黃埔花園",
+     "district": "Kowloon City",
+     "lat": 22.305,
+     "lng": 114.189
+    },
+    {
+     "name": "將軍澳新都城中心二期",
+     "district": "Sai Kung",
+     "lat": 22.324,
+     "lng": 114.26
     },
     {
      "name": "沙田中心",
      "district": "Sha Tin",
-     "lat": 22.381,
+     "lat": 22.382,
      "lng": 114.188
+    },
+    {
+     "name": "沙田廣場",
+     "district": "Sha Tin",
+     "lat": 22.381,
+     "lng": 114.189
     },
     {
      "name": "大埔廣場",
@@ -2554,88 +5008,70 @@
      "lng": 114.17
     },
     {
-     "name": "屯門時代廣場",
-     "district": "Tuen Mun",
-     "lat": 22.393,
-     "lng": 113.976
-    },
-    {
-     "name": "將軍澳新都城",
-     "district": "Sai Kung",
-     "lat": 22.323,
-     "lng": 114.26
-    },
-    {
-     "name": "尖沙咀加拿芬道",
-     "district": "Yau Tsim Mong",
-     "lat": 22.298,
-     "lng": 114.172
-    },
-    {
-     "name": "佐敦",
-     "district": "Yau Tsim Mong",
-     "lat": 22.305,
-     "lng": 114.171
-    },
-    {
-     "name": "旺角家樂坊",
-     "district": "Yau Tsim Mong",
-     "lat": 22.319,
+     "name": "大埔新達廣場",
+     "district": "Tai Po",
+     "lat": 22.453,
      "lng": 114.169
     },
     {
-     "name": "啟德體育園",
-     "district": "Kowloon City",
-     "lat": 22.323,
-     "lng": 114.196
+     "name": "屯門時代廣場",
+     "district": "Tuen Mun",
+     "lat": 22.394,
+     "lng": 113.976
     },
     {
-     "name": "紅磡黃埔花園",
-     "district": "Kowloon City",
-     "lat": 22.303,
-     "lng": 114.185
+     "name": "元朗裕景坊",
+     "district": "Yuen Long",
+     "lat": 22.444,
+     "lng": 114.027
     },
     {
-     "name": "中環皇后大道中",
-     "district": "Central and Western",
-     "lat": 22.282,
-     "lng": 114.158
+     "name": "元朗壽富街19號",
+     "district": "Yuen Long",
+     "lat": 22.444,
+     "lng": 114.025
     },
     {
-     "name": "金鐘廊",
-     "district": "Central and Western",
-     "lat": 22.28,
-     "lng": 114.165
+     "name": "元朗中心壽富街",
+     "district": "Yuen Long",
+     "lat": 22.445,
+     "lng": 114.024
     },
     {
-     "name": "銅鑼灣東角",
-     "district": "Wan Chai",
-     "lat": 22.28,
-     "lng": 114.185
+     "name": "上水新康街66號",
+     "district": "North",
+     "lat": 22.501,
+     "lng": 114.128
     },
     {
-     "name": "北角英皇道",
-     "district": "Eastern",
-     "lat": 22.291,
-     "lng": 114.195
+     "name": "上水新康街67號",
+     "district": "North",
+     "lat": 22.502,
+     "lng": 114.128
     },
     {
-     "name": "香港仔中心",
-     "district": "Southern",
-     "lat": 22.247,
-     "lng": 114.155
+     "name": "上水新豐路",
+     "district": "North",
+     "lat": 22.501,
+     "lng": 114.13
     },
     {
-     "name": "鰂魚涌康怡廣場",
-     "district": "Eastern",
-     "lat": 22.284,
-     "lng": 114.217
+     "name": "上水龍琛路龍豐花園",
+     "district": "North",
+     "lat": 22.505,
+     "lng": 114.125
     },
     {
-     "name": "觀塘開源道",
-     "district": "Kwun Tong",
-     "lat": 22.312,
-     "lng": 114.227
+     "name": "粉嶺中心",
+     "district": "North",
+     "lat": 22.492,
+     "lng": 114.139
+    },
+    {
+     "name": "粉嶺聯和墟聯盛街",
+     "district": "North",
+     "lat": 22.497,
+     "lng": 114.142
     }
    ]
   },
@@ -2728,22 +5164,52 @@
    "enTerms": "Register in the HSBC Reward+ App before spending; spend a single HK$500 or more at a Broadway store or online shop and accumulate HK$3,500 or more to earn 3% to 6% extra RewardCash, reaching 6% at HK$10,000 cumulative spending. The cap is $600 RewardCash for EveryMile and $900 for other eligible credit cards, and spending across multiple cards cannot be combined.",
    "locations": [
     {
+     "name": "銅鑼灣時代廣場",
+     "district": "Wan Chai",
+     "lat": 22.278,
+     "lng": 114.182
+    },
+    {
+     "name": "銅鑼灣恒隆中心",
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.184
+    },
+    {
      "name": "太古城中心",
      "district": "Eastern",
      "lat": 22.286,
      "lng": 114.217
     },
     {
-     "name": "銅鑼灣百德新街",
-     "district": "Wan Chai",
-     "lat": 22.28,
-     "lng": 114.183
+     "name": "尖沙咀海港城海洋中心",
+     "district": "Yau Tsim Mong",
+     "lat": 22.295,
+     "lng": 114.167
     },
     {
-     "name": "銅鑼灣時代廣場",
-     "district": "Wan Chai",
-     "lat": 22.278,
-     "lng": 114.182
+     "name": "旺角豉油街",
+     "district": "Yau Tsim Mong",
+     "lat": 22.318,
+     "lng": 114.17
+    },
+    {
+     "name": "旺角西洋菜南街",
+     "district": "Yau Tsim Mong",
+     "lat": 22.318,
+     "lng": 114.17
+    },
+    {
+     "name": "鑽石山荷里活廣場",
+     "district": "Wong Tai Sin",
+     "lat": 22.341,
+     "lng": 114.202
+    },
+    {
+     "name": "九龍灣德福廣場",
+     "district": "Kwun Tong",
+     "lat": 22.322,
+     "lng": 114.213
     },
     {
      "name": "觀塘apm",
@@ -2752,64 +5218,40 @@
      "lng": 114.225
     },
     {
-     "name": "九龍灣德福廣場",
-     "district": "Kwun Tong",
-     "lat": 22.323,
-     "lng": 114.213
-    },
-    {
-     "name": "鑽石山荷里活廣場",
-     "district": "Wong Tai Sin",
-     "lat": 22.341,
-     "lng": 114.201
-    },
-    {
-     "name": "旺角西洋菜南街",
-     "district": "Yau Tsim Mong",
-     "lat": 22.319,
-     "lng": 114.169
-    },
-    {
-     "name": "尖沙咀海港城",
-     "district": "Yau Tsim Mong",
-     "lat": 22.295,
-     "lng": 114.169
-    },
-    {
-     "name": "上水新都廣場",
-     "district": "North",
-     "lat": 22.501,
-     "lng": 114.128
-    },
-    {
-     "name": "將軍澳東港城",
-     "district": "Sai Kung",
-     "lat": 22.325,
-     "lng": 114.261
-    },
-    {
-     "name": "沙田新城市廣場",
-     "district": "Sha Tin",
-     "lat": 22.382,
-     "lng": 114.188
-    },
-    {
      "name": "荃灣眾安街",
      "district": "Tsuen Wan",
-     "lat": 22.372,
-     "lng": 114.117
+     "lat": 22.37,
+     "lng": 114.12
     },
     {
      "name": "屯門市廣場",
      "district": "Tuen Mun",
-     "lat": 22.395,
-     "lng": 113.976
+     "lat": 22.393,
+     "lng": 113.977
     },
     {
-     "name": "元朗教育路",
+     "name": "沙田新城市廣場",
+     "district": "Sha Tin",
+     "lat": 22.381,
+     "lng": 114.188
+    },
+    {
+     "name": "將軍澳東港城",
+     "district": "Sai Kung",
+     "lat": 22.318,
+     "lng": 114.264
+    },
+    {
+     "name": "元朗教育路樂成大廈",
      "district": "Yuen Long",
      "lat": 22.444,
-     "lng": 114.034
+     "lng": 114.03
+    },
+    {
+     "name": "上水新都廣場",
+     "district": "North",
+     "lat": 22.503,
+     "lng": 114.128
     }
    ]
   },
@@ -3098,40 +5540,82 @@
      "lng": 114.182
     },
     {
-     "name": "旺角新世紀廣場",
-     "district": "Yau Tsim Mong",
-     "lat": 22.322,
-     "lng": 114.172
+     "name": "中環華人行三星專門店",
+     "district": "Central and Western",
+     "lat": 22.283,
+     "lng": 114.156
     },
     {
-     "name": "九龍灣德福廣場",
-     "district": "Kwun Tong",
-     "lat": 22.323,
-     "lng": 114.213
+     "name": "尖沙咀海港城海洋中心三星專門店",
+     "district": "Yau Tsim Mong",
+     "lat": 22.295,
+     "lng": 114.167
+    },
+    {
+     "name": "旺角新世紀廣場",
+     "district": "Yau Tsim Mong",
+     "lat": 22.324,
+     "lng": 114.173
+    },
+    {
+     "name": "旺角新世紀廣場三星專門店",
+     "district": "Yau Tsim Mong",
+     "lat": 22.324,
+     "lng": 114.173
     },
     {
      "name": "深水埗V Walk",
      "district": "Sham Shui Po",
-     "lat": 22.328,
-     "lng": 114.162
+     "lat": 22.331,
+     "lng": 114.156
     },
     {
-     "name": "將軍澳新都城",
-     "district": "Sai Kung",
-     "lat": 22.323,
-     "lng": 114.26
+     "name": "九龍灣德福廣場",
+     "district": "Kwun Tong",
+     "lat": 22.322,
+     "lng": 114.213
+    },
+    {
+     "name": "啟德AIRSIDE三星專門店",
+     "district": "Kowloon City",
+     "lat": 22.33,
+     "lng": 114.196
     },
     {
      "name": "荃灣廣場",
      "district": "Tsuen Wan",
      "lat": 22.37,
-     "lng": 114.113
+     "lng": 114.111
+    },
+    {
+     "name": "荃灣千色匯三星專門店",
+     "district": "Tsuen Wan",
+     "lat": 22.371,
+     "lng": 114.12
     },
     {
      "name": "大圍圍方",
      "district": "Sha Tin",
      "lat": 22.373,
      "lng": 114.179
+    },
+    {
+     "name": "將軍澳新都城中心二期",
+     "district": "Sai Kung",
+     "lat": 22.324,
+     "lng": 114.26
+    },
+    {
+     "name": "將軍澳PopCorn三星專門店",
+     "district": "Sai Kung",
+     "lat": 22.323,
+     "lng": 114.259
+    },
+    {
+     "name": "元朗形點三星專門店",
+     "district": "Yuen Long",
+     "lat": 22.445,
+     "lng": 114.035
     }
    ]
   },
@@ -3156,64 +5640,64 @@
    "enTerms": "Register in the OmyCard mobile app first, then spend a single net HK$300 at a DON DON DONKI Hong Kong store to get HK$30 cashback. Each cardholder can enjoy at most HK$60 cashback for the whole promotion period.",
    "locations": [
     {
-     "name": "中環100QRC",
-     "district": "Central and Western",
-     "lat": 22.282,
-     "lng": 114.155
-    },
-    {
-     "name": "銅鑼灣名珠城",
      "district": "Wan Chai",
-     "lat": 22.281,
-     "lng": 114.185
+     "lat": 22.28,
+     "lng": 114.184,
+     "name": "銅鑼灣名珠城"
     },
     {
-     "name": "尖沙咀美麗華",
+     "district": "Central and Western",
+     "lat": 22.284,
+     "lng": 114.155,
+     "name": "中環皇后大道中100號"
+    },
+    {
      "district": "Yau Tsim Mong",
-     "lat": 22.298,
-     "lng": 114.172
+     "lat": 22.301,
+     "lng": 114.171,
+     "name": "尖沙咀美麗華廣場二期"
     },
     {
-     "name": "旺角文華商場",
      "district": "Yau Tsim Mong",
      "lat": 22.318,
-     "lng": 114.17
+     "lng": 114.169,
+     "name": "旺角文華商場"
     },
     {
-     "name": "黃埔花園",
      "district": "Kowloon City",
-     "lat": 22.303,
-     "lng": 114.19
+     "lat": 22.304,
+     "lng": 114.19,
+     "name": "紅磡黃埔天地時尚坊"
     },
     {
-     "name": "鑽石山荷里活廣場",
-     "district": "Wong Tai Sin",
-     "lat": 22.341,
-     "lng": 114.201
-    },
-    {
-     "name": "九龍灣淘大商場",
      "district": "Kwun Tong",
-     "lat": 22.324,
-     "lng": 114.219
+     "lat": 22.325,
+     "lng": 114.214,
+     "name": "九龍灣淘大商場三期"
     },
     {
-     "name": "荃灣西海之戀",
+     "district": "Wong Tai Sin",
+     "lat": 22.34,
+     "lng": 114.201,
+     "name": "鑽石山荷里活廣場"
+    },
+    {
      "district": "Tsuen Wan",
-     "lat": 22.368,
-     "lng": 114.11
+     "lat": 22.369,
+     "lng": 114.111,
+     "name": "荃灣西海之戀商場"
     },
     {
-     "name": "屯門市廣場",
      "district": "Tuen Mun",
-     "lat": 22.392,
-     "lng": 113.976
+     "lat": 22.394,
+     "lng": 113.976,
+     "name": "屯門市廣場一期"
     },
     {
-     "name": "將軍澳Monterey Place",
      "district": "Sai Kung",
-     "lat": 22.307,
-     "lng": 114.264
+     "lat": 22.31,
+     "lng": 114.263,
+     "name": "將軍澳Monterey Place"
     }
    ]
   },
@@ -3315,16 +5799,16 @@
    "enTerms": "For sim World Mastercard principal cardholders; register on the designated sim webpage, then spend at a Uo Ichiban Sushi Hong Kong branch or a Wooo physical store to get 50% cashback. Each cardholder can enjoy the offer at most once per day, with a HK$200 cashback cap per participating merchant in the December 2026 phase; e-wallet and third-party food delivery transactions are excluded.",
    "locations": [
     {
-     "name": "銅鑼灣店",
-     "district": "Wan Chai",
-     "lat": 22.28,
-     "lng": 114.185
-    },
-    {
-     "name": "元朗店",
      "district": "Yuen Long",
      "lat": 22.444,
-     "lng": 114.027
+     "lng": 114.026,
+     "name": "元朗教育路店"
+    },
+    {
+     "district": "Wan Chai",
+     "lat": 22.28,
+     "lng": 114.183,
+     "name": "銅鑼灣京都廣場店"
     }
    ]
   },
