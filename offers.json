@@ -206,6 +206,12 @@
      "district": "Sai Kung",
      "lat": 22.295,
      "lng": 114.27
+    },
+    {
+     "name": "馬鞍山新港城中心",
+     "district": "Sha Tin",
+     "lat": 22.424,
+     "lng": 114.232
     }
    ]
   },
