@@ -9,7 +9,14 @@
 body{font-family:system-ui,-apple-system,"PingFang HK",sans-serif;margin:0;background:#f6f7f9;color:#1c2430}
 header{background:#0e7c86;color:#fff;padding:24px 20px 16px}
 header h1{margin:0;font-size:28px} header p{margin:6px 0 0;opacity:.9}
-#langBtn{margin-top:10px;padding:6px 14px;border:0;border-radius:999px;cursor:pointer;background:#fff;color:#0e7c86;font-weight:600}
+#langBtn,#authBtn,#signOutBtn{margin-top:10px;padding:6px 14px;border:0;border-radius:999px;cursor:pointer;background:#fff;color:#0e7c86;font-weight:600}
+#authBtn{margin-left:8px;background:#e4572e;color:#fff}
+#signOutBtn{margin-left:8px}
+#authUser{margin-left:10px;font-size:14px;opacity:.95}
+#authPanel{margin-top:14px;background:rgba(255,255,255,.14);border-radius:12px;padding:14px;max-width:520px}
+#authPanel input{width:100%;padding:11px;border:0;border-radius:9px;font-size:16px;margin:6px 0}
+#authPanel button{padding:10px 18px;border:0;border-radius:9px;background:#fff;color:#0e7c86;font-weight:700;cursor:pointer;margin-top:6px}
+#authMsg{margin:8px 0 0;font-size:14px}
 nav.tabs{position:sticky;top:0;background:#fff;display:flex;gap:4px;padding:8px 10px;box-shadow:0 1px 4px rgba(0,0,0,.08);overflow-x:auto;z-index:5}
 nav.tabs button{flex:1;min-width:92px;padding:10px 6px;border:0;border-radius:10px;background:#eef1f4;cursor:pointer;font-size:15px;font-weight:600;color:#344054}
 nav.tabs button.active{color:#fff}
@@ -41,10 +48,15 @@ footer{text-align:center;padding:24px;font-size:14px}
 </head>
 <body>
 <header><h1>CardJetso 卡著數</h1><p id="tagline">香港信用卡優惠，每日更新</p>
-<button id="langBtn">English</button></header>
+<button id="langBtn">English</button><button id="authBtn">登入</button><span id="authUser"></span><button id="signOutBtn" style="display:none">登出</button>
+<div id="authPanel" style="display:none">
+<div id="authStep1"><input id="authEmail" type="email" placeholder="電郵地址 Email"><button id="sendCodeBtn">寄驗證碼</button></div>
+<div id="authStep2" style="display:none"><input id="authCode" inputmode="numeric" placeholder="驗證碼 Code"><button id="verifyBtn">登入</button></div>
+<p id="authMsg"></p></div></header>
 <nav class="tabs" id="tabs"></nav>
 <main><div id="content">載入中…</div></main>
 <footer><a href="/privacy">Privacy Policy 私隱政策</a> · <a href="/support">Support 支援</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 function isOverseas(o){if(typeof o.overseasUsable==='boolean')return o.overseasUsable;if(o.locations&&o.locations.length)return false;var m=(o.merchant||'').toLowerCase();if(['agoda','trip.com','klook','expedia','hotels.com','airsim'].some(function(x){return m.indexOf(x)>=0}))return false;if(/海外|外幣/.test(o.merchant+o.title))return true;return /海外簽賬|外幣簽賬|海外實體|overseas spending/i.test(o.terms||'');}
 
@@ -107,6 +119,7 @@ function render(){
   renderTabs();
   $('tagline').textContent=L('香港信用卡優惠，每日更新','Hong Kong credit card offers, updated daily');
   $('langBtn').textContent=lang==='zh'?'English':'中文';
+  if(typeof renderAuth==='function')renderAuth();
   let h='';
   if(tab==='offers'){
     const cats=['All',...Object.keys(CATS).filter(c=>offers.some(o=>!o.welcome&&o.category===c&&live(o)))];
@@ -138,7 +151,7 @@ function render(){
     h+=`<h2 class="section">${L('全港通用','Citywide')}</h2>`;
     h+=city.map(o=>offerCard(o)).join('')||`<p>${L('冇全港通用優惠。','No citywide offers.')}</p>`;
   }else if(tab==='cards'){
-    h+=`<p class="note">${L('撳你持有嘅卡，優惠頁會只顯示啱你嘅優惠。選擇存喺呢個瀏覽器。','Tap the cards you hold; the Offers tab will show only matching offers. Saved in this browser.')} (${held.size}/29)</p>`;
+    h+=`<p class="note">${L('撳你持有嘅卡，優惠頁會只顯示啱你嘅優惠。登入後會同步到你帳戶。','Tap the cards you hold; the Offers tab will show only matching offers. Sign in to sync with your account.')} (${held.size}/29)</p>`;
     h+=`<div class="grid">${CARDS.map(c=>`<div class="creditcard ${held.has(c.id)?'held':''}" data-card="${c.id}" style="background:${c.color}">
       <span class="tick">${held.has(c.id)?'✓':''}</span><div class="bank">${esc(c.bank)}</div><div class="name">${esc(c.name)}</div></div>`).join('')}</div>`;
   }else if(tab==='saved'){
@@ -161,11 +174,94 @@ document.addEventListener('click',e=>{
   if(t.dataset.tab)tab=t.dataset.tab;
   else if(t.dataset.cat)cat=t.dataset.cat;
   else if(t.dataset.type)type=t.dataset.type;
-  else if(t.dataset.save){const id=t.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);localStorage.setItem('cj-saved',JSON.stringify([...saved]));}
-  else if(t.dataset.card){const id=t.dataset.card;held.has(id)?held.delete(id):held.add(id);localStorage.setItem('cj-held',JSON.stringify([...held]));}
+  else if(t.dataset.save){const id=t.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);localStorage.setItem('cj-saved',JSON.stringify([...saved]));queueSync();}
+  else if(t.dataset.card){const id=t.dataset.card;held.has(id)?held.delete(id):held.add(id);localStorage.setItem('cj-held',JSON.stringify([...held]));queueSync();}
   render();
 });
-$('langBtn').addEventListener('click',()=>{lang=lang==='zh'?'en':'zh';render();});
+$('langBtn').addEventListener('click',()=>{lang=lang==='zh'?'en':'zh';render();queueSync();});
+
+// ---- Email sign-in + account sync (same Supabase project as the app) ----
+const SUPABASE_URL='https://kdngxzkarergdshwxcvd.supabase.co';
+const SUPABASE_ANON_KEY='sb_publishable_3P9Ywz2wL1pZa61O91NBNQ_2Gc8kdfZ';
+const sb=(window.supabase&&window.supabase.createClient)?window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
+let authUser=null,customCards=[],syncTimer=null,authEmailPending='';
+function authMsg(t){$('authMsg').textContent=t||'';}
+function renderAuth(){
+  $('authBtn').style.display=authUser?'none':'';
+  $('authBtn').textContent=L('登入','Sign in');
+  $('signOutBtn').style.display=authUser?'':'none';
+  $('signOutBtn').textContent=L('登出','Sign out');
+  $('authUser').textContent=authUser?(authUser.email||''):'';
+  $('sendCodeBtn').textContent=L('寄驗證碼','Send code');
+  $('verifyBtn').textContent=L('登入','Sign in');
+  $('authEmail').placeholder=L('電郵地址','Email address');
+  $('authCode').placeholder=L('驗證碼','Verification code');
+  if(authUser)$('authPanel').style.display='none';
+}
+function persistLocal(){localStorage.setItem('cj-held',JSON.stringify([...held]));localStorage.setItem('cj-saved',JSON.stringify([...saved]));queueSync();}
+function queueSync(){
+  if(!sb||!authUser)return;
+  clearTimeout(syncTimer);
+  syncTimer=setTimeout(async()=>{
+    await sb.from('user_data').upsert({user_id:authUser.id,held_card_ids:[...held],custom_cards:customCards,saved_offer_ids:[...saved],lang:lang,updated_at:new Date().toISOString()});
+  },800);
+}
+async function loadAccountData(){
+  if(!sb||!authUser)return;
+  const {data,error}=await sb.from('user_data').select('held_card_ids, custom_cards, saved_offer_ids, lang').eq('user_id',authUser.id).maybeSingle();
+  if(error)return;
+  if(data){
+    held=new Set(data.held_card_ids||[]);saved=new Set(data.saved_offer_ids||[]);
+    customCards=data.custom_cards||[];lang=data.lang==='zh'?'zh':'en';
+    persistLocal();render();
+  }else{
+    queueSync(); // first sign-in: seed account from this browser's guest choices
+  }
+}
+async function initAuth(){
+  renderAuth();
+  if(!sb)return;
+  const {data}=await sb.auth.getSession();
+  authUser=data&&data.session?data.session.user:null;
+  renderAuth();
+  if(authUser)loadAccountData();
+  sb.auth.onAuthStateChange((event,session)=>{
+    const was=authUser&&authUser.id;
+    authUser=session?session.user:null;
+    renderAuth();
+    if(authUser&&authUser.id!==was)loadAccountData();
+  });
+}
+$('authBtn').addEventListener('click',()=>{
+  const panel=$('authPanel');
+  panel.style.display=panel.style.display==='none'?'':'none';
+  if(!sb)authMsg(L('登入服務載入失敗，請稍後再試。','Sign-in service failed to load. Please try again later.'));
+});
+$('sendCodeBtn').addEventListener('click',async()=>{
+  if(!sb)return;
+  const email=$('authEmail').value.trim();
+  if(!email){authMsg(L('請輸入電郵地址。','Please enter your email.'));return;}
+  authMsg(L('寄送中…','Sending…'));
+  const {error}=await sb.auth.signInWithOtp({email:email,options:{shouldCreateUser:true,emailRedirectTo:window.location.origin}});
+  if(error){authMsg(error.message);return;}
+  authEmailPending=email;
+  $('authStep1').style.display='none';$('authStep2').style.display='';
+  authMsg(L('驗證碼已寄出，請查電郵（唔好撳信入面連結，入驗證碼就得）。','Code sent. Check your email and enter the code here (do not click the link in the email).'));
+});
+$('verifyBtn').addEventListener('click',async()=>{
+  if(!sb)return;
+  const code=$('authCode').value.trim();
+  if(!code){authMsg(L('請輸入驗證碼。','Please enter the code.'));return;}
+  authMsg(L('驗證中…','Verifying…'));
+  let res=await sb.auth.verifyOtp({email:authEmailPending,token:code,type:'email'});
+  if(res.error)res=await sb.auth.verifyOtp({email:authEmailPending,token:code,type:'signup'});
+  if(res.error){authMsg(res.error.message);return;}
+  authMsg('');
+  $('authStep2').style.display='none';$('authStep1').style.display='';
+});
+$('signOutBtn').addEventListener('click',async()=>{if(sb)await sb.auth.signOut();authUser=null;renderAuth();});
+initAuth();
+
 fetch(FEED+'?t='+Date.now()).then(r=>r.json()).then(d=>{offers=d.offers||[];render();})
   .catch(()=>{$('content').textContent=L('載入失敗，請稍後再試。','Failed to load. Please try again later.');});
 renderTabs();
