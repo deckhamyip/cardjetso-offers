@@ -23,7 +23,8 @@
    "lat": 22.2811,
    "lng": 114.1568,
    "enTitle": "Mastercard Dining Privileges at LANDMARK",
-   "enTerms": "From now until 31 December 2026, BESPOKE members who spend HK$500 or more at designated LANDMARK restaurants receive a HK$100 dining voucher. Up to 10 vouchers can be redeemed per transaction and up to 99 during the promotion period."
+   "enTerms": "From now until 31 December 2026, BESPOKE members who spend HK$500 or more at designated LANDMARK restaurants receive a HK$100 dining voucher. Up to 10 vouchers can be redeemed per transaction and up to 99 during the promotion period.",
+   "enDiscountLabel": "HK$100 dining voucher on HK$500 spend"
   },
   {
    "id": "sc-cathay-landmark-miles",
@@ -44,7 +45,8 @@
    "lat": 22.2811,
    "lng": 114.1568,
    "enTitle": "Earn Miles at LANDMARK with Standard Chartered Cathay Mastercard",
-   "enTerms": "During the LANDMARK promotion period until 31 December 2026, spending with a Standard Chartered Cathay Mastercard earns HK$4 = 3 miles, and pairs well with the dining privileges."
+   "enTerms": "During the LANDMARK promotion period until 31 December 2026, spending with a Standard Chartered Cathay Mastercard earns HK$4 = 3 miles, and pairs well with the dining privileges.",
+   "enDiscountLabel": "HK$4 = 3 miles"
   },
   {
    "id": "hsbc-adidas-online",
@@ -66,7 +68,8 @@
    "district": "Online",
    "distanceKm": 0,
    "enTitle": "HSBC Credit Card adidas Online Shopping Offer",
-   "enTerms": "From 1 November to 31 December 2026, spend HK$800 or more on the adidas Hong Kong website and enter \"HSBC8OFF\" at checkout for 8% off. Limited to 3,000 redemptions."
+   "enTerms": "From 1 November to 31 December 2026, spend HK$800 or more on the adidas Hong Kong website and enter \"HSBC8OFF\" at checkout for 8% off. Limited to 3,000 redemptions.",
+   "enDiscountLabel": "8% off"
   },
   {
    "id": "hsbc-red-merchants",
@@ -363,7 +366,8 @@
      "lng": 114.02389,
      "name": "元朗廣場"
     }
-   ]
+   ],
+   "enDiscountLabel": "8% RewardCash at designated merchants"
   },
   {
    "id": "hsbc-red-online",
@@ -382,7 +386,8 @@
    "district": "Online",
    "distanceKm": 0,
    "enTitle": "HSBC Red Credit Card Online Shopping Rebate",
-   "enTerms": "Apply for the HSBC Red Credit Card online by 28 February 2027 and enjoy up to 4% RewardCash rebate on online shopping, with no registration required for the spending rewards."
+   "enTerms": "Apply for the HSBC Red Credit Card online by 28 February 2027 and enjoy up to 4% RewardCash rebate on online shopping, with no registration required for the spending rewards.",
+   "enDiscountLabel": "4% RewardCash on online shopping"
   },
   {
    "id": "hsbc-winter-dining",
@@ -404,7 +409,8 @@
    "district": "All districts",
    "distanceKm": 0,
    "enTitle": "HSBC Red Hot Winter Rewards: Local Dining Offer",
-   "enTerms": "From 20 November 2026 to 28 February 2027, register via Reward+ and accumulate HK$15,000 or HK$30,000 in spending to enjoy an extra 3% rebate on eligible in-store local dining. Registration is required."
+   "enTerms": "From 20 November 2026 to 28 February 2027, register via Reward+ and accumulate HK$15,000 or HK$30,000 in spending to enjoy an extra 3% rebate on eligible in-store local dining. Registration is required.",
+   "enDiscountLabel": "Extra 3% on local dining"
   },
   {
    "id": "hsbc-winter-overseas",
@@ -426,7 +432,8 @@
    "district": "Online",
    "distanceKm": 0,
    "enTitle": "HSBC Red Hot Winter Rewards: Overseas Spending Offer",
-   "enTerms": "From 20 November 2026 to 28 February 2027, register via Reward+ and accumulate HK$15,000 or HK$30,000 in spending to enjoy an extra 3% rebate on eligible in-store overseas spending. Registration is required."
+   "enTerms": "From 20 November 2026 to 28 February 2027, register via Reward+ and accumulate HK$15,000 or HK$30,000 in spending to enjoy an extra 3% rebate on eligible in-store overseas spending. Registration is required.",
+   "enDiscountLabel": "Extra 3% on overseas spending"
   },
   {
    "category": "Travel",
@@ -448,7 +455,8 @@
    "title": "Trip.com指定旅遊產品即減高達HK$670",
    "valueScore": 11.7,
    "enTitle": "Instant Discount of Up to HK$670 on Selected Trip.com Travel Products",
-   "enTerms": "Book selected products via the designated website or mobile app and enter the promo code: HK$350 off a single net flight spend of HK$3,000 or more, HK$300 off hotels of HK$2,500 or more, and HK$20 off attractions/tours of HK$400 or more. Weekly quotas are limited and first come, first served; payment must be in HKD."
+   "enTerms": "Book selected products via the designated website or mobile app and enter the promo code: HK$350 off a single net flight spend of HK$3,000 or more, HK$300 off hotels of HK$2,500 or more, and HK$20 off attractions/tours of HK$400 or more. Weekly quotas are limited and first come, first served; payment must be in HKD.",
+   "enDiscountLabel": "Up to HK$670 instant discount"
   },
   {
    "category": "Online",
@@ -467,7 +475,8 @@
    "title": "網上服飾、網上娛樂及指定商戶簽賬享高達8% +FUN Dollars",
    "valueScore": 8,
    "enTitle": "Up to 8% +FUN Dollars on Online Fashion, Online Entertainment and Designated Merchants",
-   "enTerms": "You must first register for the Hang Seng MMPOWER +FUN Dollars rewards programme and accumulate HK$3,000 in eligible retail spending per month (full-time university/college students are exempt from this threshold). Online fashion, online entertainment and designated merchants earn up to 8% back, other online shopping up to 5%, with a monthly extra rebate cap of $500 +FUN Dollars."
+   "enTerms": "You must first register for the Hang Seng MMPOWER +FUN Dollars rewards programme and accumulate HK$3,000 in eligible retail spending per month (full-time university/college students are exempt from this threshold). Online fashion, online entertainment and designated merchants earn up to 8% back, other online shopping up to 5%, with a monthly extra rebate cap of $500 +FUN Dollars.",
+   "enDiscountLabel": "Up to 8% rebate"
   },
   {
    "category": "Dining",
@@ -486,7 +495,8 @@
    "title": "本地餐飲簽賬高達5% +FUN Dollars",
    "valueScore": 5,
    "enTitle": "Up to 5% +FUN Dollars on Local Dining Spending",
-   "enTerms": "You must successfully register for the +FUN Dollars rewards programme and accumulate HK$6,000 in eligible spending per month to earn up to 5% +FUN Dollars on local dining. Total monthly rebate is capped at $500 +FUN Dollars."
+   "enTerms": "You must successfully register for the +FUN Dollars rewards programme and accumulate HK$6,000 in eligible spending per month to earn up to 5% +FUN Dollars on local dining. Total monthly rebate is capped at $500 +FUN Dollars.",
+   "enDiscountLabel": "Up to 5% rebate"
   },
   {
    "category": "Entertainment",
@@ -555,7 +565,8 @@
      "lng": 113.973,
      "name": "屯門新都商場"
     }
-   ]
+   ],
+   "enDiscountLabel": "Buy 1 get 1 free 2D tickets"
   },
   {
    "category": "Shopping",
@@ -997,7 +1008,8 @@
      "lat": 22.330967,
      "lng": 114.188338
     }
-   ]
+   ],
+   "enDiscountLabel": "Up to $450 +FUN Dollars"
   },
   {
    "category": "Dining",
@@ -1016,7 +1028,8 @@
    "title": "去大陸簽賬高達7.4%「獎賞錢」回贈",
    "valueScore": 7.4,
    "enTitle": "Up to 7.4% RewardCash Rebate on Mainland Spending",
-   "enTerms": "Register for the Mainland dining offer on HSBC Reward+ and accumulate HK$1,200 in eligible spending per month to earn an extra 3% RewardCash on eligible dining (capped at $80 per month). Combined with the 0.4% base rate, 2% Red Hot Rewards of Your Choice and an extra 2% for Mainland mobile payments, total rebate on dining paid by RMB mobile payment reaches up to 7.4%. Red Hot Rewards of Your Choice requires separate registration and allocation to a suitable category."
+   "enTerms": "Register for the Mainland dining offer on HSBC Reward+ and accumulate HK$1,200 in eligible spending per month to earn an extra 3% RewardCash on eligible dining (capped at $80 per month). Combined with the 0.4% base rate, 2% Red Hot Rewards of Your Choice and an extra 2% for Mainland mobile payments, total rebate on dining paid by RMB mobile payment reaches up to 7.4%. Red Hot Rewards of Your Choice requires separate registration and allocation to a suitable category.",
+   "enDiscountLabel": "Up to 7.4% rebate"
   },
   {
    "category": "Dining",
@@ -1035,7 +1048,8 @@
    "title": "Smart Card 餐餐同你慳！ foodpanda落單尊享高達5%現金回贈",
    "valueScore": 5,
    "enTitle": "Smart Card: Up to 5% Cashback on foodpanda Orders",
-   "enTerms": "No registration required. Monthly eligible spending must reach HK$4,000 or more, otherwise no rebate is earned that month. The 5% rebate includes the base rebate, and eligible spending for the extra rebate at partner merchants is capped at HK$5,000 per statement cycle."
+   "enTerms": "No registration required. Monthly eligible spending must reach HK$4,000 or more, otherwise no rebate is earned that month. The 5% rebate includes the base rebate, and eligible spending for the extra rebate at partner merchants is capped at HK$5,000 per statement cycle.",
+   "enDiscountLabel": "5% cashback"
   },
   {
    "category": "Shopping",
@@ -1118,7 +1132,8 @@
      "lng": 114.21705,
      "name": "太古城中心"
     }
-   ]
+   ],
+   "enDiscountLabel": "Up to 6% cashback"
   },
   {
    "category": "Groceries",
@@ -1555,7 +1570,8 @@
      "lng": 114.225,
      "name": "觀塘apm創紀之城五期"
     }
-   ]
+   ],
+   "enDiscountLabel": "15% off"
   },
   {
    "category": "Travel",
@@ -1575,7 +1591,8 @@
    "title": "機票預訂折扣",
    "valueScore": 10,
    "enTitle": "Flight Booking Discount",
-   "enTerms": "Book flights of HK$2,000 or more with a Citi credit card to enjoy a HK$200 discount, during the promotion period from now until 31 December 2026."
+   "enTerms": "Book flights of HK$2,000 or more with a Citi credit card to enjoy a HK$200 discount, during the promotion period from now until 31 December 2026.",
+   "enDiscountLabel": "HK$200 off"
   },
   {
    "category": "Shopping",
@@ -1872,7 +1889,8 @@
      "lat": 22.296658,
      "lng": 114.270237
     }
-   ]
+   ],
+   "enDiscountLabel": "Up to 7% cashback"
   },
   {
    "category": "Online",
@@ -1891,7 +1909,8 @@
    "title": "轉換里數模式以享 0% 外幣手續費",
    "valueScore": 1.95,
    "enTitle": "Switch to Miles Mode for 0% Foreign Currency Fees",
-   "enTerms": "After switching your spending rewards plan to \"Asia Miles\" in the Mox app, foreign currency conversion fees and cross-border HKD transaction fees are waived during the promotion period from 1 January to 31 December 2026, avoiding the usual 1.95% fee."
+   "enTerms": "After switching your spending rewards plan to \"Asia Miles\" in the Mox app, foreign currency conversion fees and cross-border HKD transaction fees are waived during the promotion period from 1 January to 31 December 2026, avoiding the usual 1.95% fee.",
+   "enDiscountLabel": "0% foreign currency fee"
   },
   {
    "category": "Dining",
@@ -1910,7 +1929,8 @@
    "title": "餐飲、寵物生活及旅遊簽賬 10X/8X 積分優惠",
    "valueScore": 4,
    "enTitle": "10X/8X Points Offer on Dining, Pet Living and Travel Spending",
-   "enTerms": "With accumulated retail spending of HK$5,000 per calendar month, local dining, pet living and foreign currency retail spending earn points rewards: 10X for Visa Infinite and 8X for Visa Signature, subject to a monthly points cap. Dining spending must be in HKD and excludes hotel banquets, private banquets and venue buyouts."
+   "enTerms": "With accumulated retail spending of HK$5,000 per calendar month, local dining, pet living and foreign currency retail spending earn points rewards: 10X for Visa Infinite and 8X for Visa Signature, subject to a monthly points cap. Dining spending must be in HKD and excludes hotel banquets, private banquets and venue buyouts.",
+   "enDiscountLabel": "Up to 10X points"
   },
   {
    "category": "Shopping",
@@ -2345,7 +2365,8 @@
      "lng": 114.17,
      "name": "旺角奶路臣街15B號"
     }
-   ]
+   ],
+   "enDiscountLabel": "Up to 12% off"
   },
   {
    "category": "Travel",
@@ -2364,7 +2385,8 @@
    "title": "高達9X積分加賞計劃｜低至HK$2=1里",
    "valueScore": 15,
    "enTitle": "Up to 9X Points Bonus Programme | As Low As HK$2 = 1 Mile",
-   "enTerms": "You must first successfully register your American Express Platinum Card; those who registered by 30 June 2026 must re-register from 1 July 2026. Foreign currency spending, designated travel merchants and designated everyday spending merchants earn extra points on the first HK$15,000 of eligible spending per calendar quarter in each category, up to 9 American Express points in total."
+   "enTerms": "You must first successfully register your American Express Platinum Card; those who registered by 30 June 2026 must re-register from 1 July 2026. Foreign currency spending, designated travel merchants and designated everyday spending merchants earn extra points on the first HK$15,000 of eligible spending per calendar quarter in each category, up to 9 American Express points in total.",
+   "enDiscountLabel": "From HK$2 = 1 mile"
   },
   {
    "category": "Travel",
@@ -2384,7 +2406,8 @@
    "title": "Agoda 預訂全球酒店高達86折優惠",
    "valueScore": 14,
    "enTitle": "Up to 14% Off Worldwide Hotel Bookings on Agoda",
-   "enTerms": "Book designated prepaid hotel rooms marked with the offer via the designated Agoda webpage and pay with an EarnMORE or WeWa credit card, with a maximum discount of HK$300 per booking. Check-in dates must be from 1 August 2026 to 31 March 2027, the offer applies to room rates only, and quotas are limited."
+   "enTerms": "Book designated prepaid hotel rooms marked with the offer via the designated Agoda webpage and pay with an EarnMORE or WeWa credit card, with a maximum discount of HK$300 per booking. Check-in dates must be from 1 August 2026 to 31 March 2027, the offer applies to room rates only, and quotas are limited.",
+   "enDiscountLabel": "Up to 14% off"
   },
   {
    "category": "Entertainment",
@@ -2403,7 +2426,8 @@
    "title": "指定類別簽賬有 4% 回贈",
    "valueScore": 4,
    "enTitle": "4% Cashback on Selected Category Spending",
-   "enTerms": "Overseas spending is the default 4% rebate category, and you can also choose mobile payments, travel spending or online entertainment via the OmyCard App. Each calendar month requires accumulated eligible retail spending of HK$1,500, and the extra rebate is capped at HK$200 per month."
+   "enTerms": "Overseas spending is the default 4% rebate category, and you can also choose mobile payments, travel spending or online entertainment via the OmyCard App. Each calendar month requires accumulated eligible retail spending of HK$1,500, and the extra rebate is capped at HK$200 per month.",
+   "enDiscountLabel": "4% rebate"
   },
   {
    "category": "Shopping",
@@ -2422,7 +2446,8 @@
    "title": "EarnMORE銀聯信用卡 | 任何零售簽賬均可享高達2%",
    "valueScore": 2,
    "enTitle": "EarnMORE UnionPay Credit Card | Up to 2% on Any Retail Spending",
-   "enTerms": "Any retail spending earns 2% cashback, comprising 1% base and 1% bonus — HK$2 back per HK$100 spent. The 1% bonus promotion runs until 30 June 2027, with a bonus rebate cap of HK$1,500."
+   "enTerms": "Any retail spending earns 2% cashback, comprising 1% base and 1% bonus — HK$2 back per HK$100 spent. The 1% bonus promotion runs until 30 June 2027, with a bonus rebate cap of HK$1,500.",
+   "enDiscountLabel": "2% rebate"
   },
   {
    "id": "hsbc-platinum-member-day-8pct",
@@ -4885,7 +4910,8 @@
      "lat": 22.247389,
      "lng": 114.16753
     }
-   ]
+   ],
+   "enDiscountLabel": "8% off on member days"
   },
   {
    "id": "citi-prestige-tripcom-500",
@@ -4904,7 +4930,8 @@
    "district": "Online",
    "distanceKm": 0,
    "enTitle": "Citi Prestige Trip.com Offer",
-   "enTerms": "Hotels and flights each enjoy HK$500 off spending of HK$2,500 or more, up to HK$1,000 combined per month. Promo codes are released from 00:00–00:30 on the 1st of each month, with limited quotas on a first-come, first-served basis."
+   "enTerms": "Hotels and flights each enjoy HK$500 off spending of HK$2,500 or more, up to HK$1,000 combined per month. Promo codes are released from 00:00–00:30 on the 1st of each month, with limited quotas on a first-come, first-served basis.",
+   "enDiscountLabel": "HK$500 off HK$2,500 spend"
   },
   {
    "id": "hangseng-enjoy-wellcome-8pct",
@@ -6893,7 +6920,8 @@
      "lat": 22.265578,
      "lng": 114.161446
     }
-   ]
+   ],
+   "enDiscountLabel": "8% off on designated days"
   },
   {
    "id": "boc-chill-merchants-10pct",
@@ -6912,7 +6940,8 @@
    "district": "All districts",
    "distanceKm": 0,
    "enTitle": "BOC Chill Designated Merchant Rebate",
-   "enTerms": "The Chill World Mastercard earns 10% cashback (8% for Platinum) at designated merchants; you must first accumulate HK$1,500 in eligible physical merchant spending in the same month (HK$1,000 for Platinum). Combined with overseas/online rebates, the monthly extra rebate cap is HK$150."
+   "enTerms": "The Chill World Mastercard earns 10% cashback (8% for Platinum) at designated merchants; you must first accumulate HK$1,500 in eligible physical merchant spending in the same month (HK$1,000 for Platinum). Combined with overseas/online rebates, the monthly extra rebate cap is HK$150.",
+   "enDiscountLabel": "Up to 10% cashback"
   },
   {
    "id": "boc-sogo-5pct",
@@ -6945,7 +6974,8 @@
      "lng": 114.2,
      "name": "啟德店"
     }
-   ]
+   ],
+   "enDiscountLabel": "5% cashback"
   },
   {
    "id": "dbs-black-overseas-miles",
@@ -6964,7 +6994,8 @@
    "district": "Online",
    "distanceKm": 0,
    "enTitle": "DBS Black Overseas Spending Miles",
-   "enTerms": "You must register once via DBS Card+. With eligible retail spending of HK$20,000 in the same month, overseas foreign currency spending earns as low as HK$2 = 1 mile; the extra reward is capped at DBS$240 per month. E-wallet spending counts only for the first HK$5,000."
+   "enTerms": "You must register once via DBS Card+. With eligible retail spending of HK$20,000 in the same month, overseas foreign currency spending earns as low as HK$2 = 1 mile; the extra reward is capped at DBS$240 per month. E-wallet spending counts only for the first HK$5,000.",
+   "enDiscountLabel": "From HK$2 = 1 mile"
   },
   {
    "id": "amex-explorer-fx-points",
@@ -6983,7 +7014,8 @@
    "district": "Online",
    "distanceKm": 0,
    "enTitle": "Amex Explorer Foreign Currency Spending Points",
-   "enTerms": "You must register once before spending. The first HK$10,000 of eligible foreign currency spending each quarter earns up to 10.75 points per HK$1 (about HK$1.68 = 1 mile). Transactions must be settled in foreign currency; HKD-converted/DCC transactions are excluded and currency conversion fees apply."
+   "enTerms": "You must register once before spending. The first HK$10,000 of eligible foreign currency spending each quarter earns up to 10.75 points per HK$1 (about HK$1.68 = 1 mile). Transactions must be settled in foreign currency; HKD-converted/DCC transactions are excluded and currency conversion fees apply.",
+   "enDiscountLabel": "Up to 10.75 points/HK$1"
   },
   {
    "id": "welab-overseas-2pct",
@@ -7002,7 +7034,8 @@
    "district": "Online",
    "distanceKm": 0,
    "enTitle": "WeLab Mainland and Overseas Rebate",
-   "enTerms": "WeLab Global Wallet debit card: Mainland and overseas spending earns 1% year-round rebate plus 1% extra rebate (until 28 February 2027), capped at HK$200 per transaction; you must register for the year-round rebate in the WeLab App."
+   "enTerms": "WeLab Global Wallet debit card: Mainland and overseas spending earns 1% year-round rebate plus 1% extra rebate (until 28 February 2027), capped at HK$200 per transaction; you must register for the year-round rebate in the WeLab App.",
+   "enDiscountLabel": "Up to 2% cashback"
   },
   {
    "id": "sim-world-online-overseas-8pct",
@@ -7021,7 +7054,8 @@
    "district": "Online",
    "distanceKm": 0,
    "enTitle": "sim World Online/Overseas Rebate",
-   "enTerms": "A single online retail spend of HK$500 or more, or overseas non-HKD retail spending, earns 8% back (including the 0.4% base rate); you must accumulate HK$1,000 in non-online retail spending in the same month. The monthly cap is HK$200 and the total promotion-period cap is HK$600."
+   "enTerms": "A single online retail spend of HK$500 or more, or overseas non-HKD retail spending, earns 8% back (including the 0.4% base rate); you must accumulate HK$1,000 in non-online retail spending in the same month. The monthly cap is HK$200 and the total promotion-period cap is HK$600.",
+   "enDiscountLabel": "Up to 8% cashback"
   },
   {
    "id": "dahsing-winter-5pct-dining",
@@ -7040,7 +7074,8 @@
    "district": "All districts",
    "distanceKm": 0,
    "enTitle": "Dah Sing Winter Rewards",
-   "enTerms": "You must register via the Dah Sing App or website, limited to the first 8,000 registrants. Local dining earns 5%, and online/travel/overseas earns 3%; each phase requires a single spend of HK$300 or more and accumulated eligible spending of HK$6,000, with a cap of HK$300 per phase and HK$900 in total."
+   "enTerms": "You must register via the Dah Sing App or website, limited to the first 8,000 registrants. Local dining earns 5%, and online/travel/overseas earns 3%; each phase requires a single spend of HK$300 or more and accumulated eligible spending of HK$6,000, with a cap of HK$300 per phase and HK$900 in total.",
+   "enDiscountLabel": "Dining 5% · Online travel 3%"
   },
   {
    "id": "bea-goal-extra-6pct",
@@ -7059,7 +7094,8 @@
    "district": "All districts",
    "distanceKm": 0,
    "enTitle": "BEA GOAL Extra Rebate",
-   "enTerms": "Travel and local transport earn 6% extra rebate, entertainment 5%, and online shopping and mobile payments 4% (plus the base rebate); you must accumulate HK$2,000 in eligible spending for base rewards in the same month, and the extra rebate is capped at HK$200 per month."
+   "enTerms": "Travel and local transport earn 6% extra rebate, entertainment 5%, and online shopping and mobile payments 4% (plus the base rebate); you must accumulate HK$2,000 in eligible spending for base rewards in the same month, and the extra rebate is capped at HK$200 per month.",
+   "enDiscountLabel": "Up to 6% extra rebate"
   },
   {
    "category": "Shopping",
@@ -7095,7 +7131,8 @@
      "lng": 114.2,
      "name": "啟德店"
     }
-   ]
+   ],
+   "enDiscountLabel": "Extra 6% RewardCash"
   },
   {
    "category": "Dining",
@@ -8724,7 +8761,8 @@
      "lng": 113.934,
      "name": "機場二號客運大樓"
     }
-   ]
+   ],
+   "enDiscountLabel": "Extra $15 RewardCash with 4 stamps"
   },
   {
    "category": "Transport",
@@ -8746,7 +8784,8 @@
    "title": "八達通自動增值簽賬回贈高達HK$200",
    "valueScore": 10,
    "enTitle": "Octopus Automatic Add Value Spending Rebate of Up to HK$200",
-   "enTerms": "Existing HSBC HKD personal primary cardholders must register via HSBC Reward+, successfully apply for Octopus Automatic Add Value and complete the first automatic add value. Each HK$250 add value earns HK$25 spending rebate and HK$500 earns HK$50, up to 4 times and HK$200 in total for the whole period. Octopus cards that already had HSBC credit card automatic add value set up by 31 January 2026 are not eligible, and the first add value must be completed by 28 February 2027."
+   "enTerms": "Existing HSBC HKD personal primary cardholders must register via HSBC Reward+, successfully apply for Octopus Automatic Add Value and complete the first automatic add value. Each HK$250 add value earns HK$25 spending rebate and HK$500 earns HK$50, up to 4 times and HK$200 in total for the whole period. Octopus cards that already had HSBC credit card automatic add value set up by 31 January 2026 are not eligible, and the first add value must be completed by 28 February 2027.",
+   "enDiscountLabel": "HK$25 back on HK$250 auto top-up / HK$50 on HK$500"
   },
   {
    "category": "Travel",
@@ -8765,7 +8804,8 @@
    "title": "滙豐EveryMile信用卡專享Agoda全球酒店85折",
    "valueScore": 15,
    "enTitle": "HSBC EveryMile Credit Card Exclusive 15% Off Agoda Worldwide Hotels",
-   "enTerms": "Book prepaid hotels marked \"EveryMile Exclusive 15% Off\" via the designated Agoda webpage with an HSBC EveryMile credit card, with a discount cap of HK$500 per booking and check-in until 30 June 2027. The 15%-off quota is limited and first come, first served; once full, the offer becomes 8% off (capped at HK$780 per booking)."
+   "enTerms": "Book prepaid hotels marked \"EveryMile Exclusive 15% Off\" via the designated Agoda webpage with an HSBC EveryMile credit card, with a discount cap of HK$500 per booking and check-in until 30 June 2027. The 15%-off quota is limited and first come, first served; once full, the offer becomes 8% off (capped at HK$780 per booking).",
+   "enDiscountLabel": "15% off hotels worldwide (max HK$500 off)"
   },
   {
    "category": "Dining",
@@ -8785,7 +8825,8 @@
    "title": "恒生冬日簽賬賞2026/27",
    "valueScore": 5,
    "enTitle": "Hang Seng Winter Spending Rewards 2026/27",
-   "enTerms": "You must first register online or via \"+FUN Centre\" in the Hang Seng Mobile App; only transactions of HK$500 or more in single net spend from the registration date count, across three phases in December 2026, January 2027 and February 2027. In each phase, accumulating HK$6,000 in local dining or online spending on a Hang Seng Visa card, together with the base phase reward, earns $300 +FUN Dollars (yuu points for enJoy cards); the maximum for the whole period is $2,600, and spending must be posted by 15 March 2027."
+   "enTerms": "You must first register online or via \"+FUN Centre\" in the Hang Seng Mobile App; only transactions of HK$500 or more in single net spend from the registration date count, across three phases in December 2026, January 2027 and February 2027. In each phase, accumulating HK$6,000 in local dining or online spending on a Hang Seng Visa card, together with the base phase reward, earns $300 +FUN Dollars (yuu points for enJoy cards); the maximum for the whole period is $2,600, and spending must be posted by 15 March 2027.",
+   "enDiscountLabel": "Up to $2,600 +FUN Dollars / 520,000 yuu points"
   },
   {
    "category": "Dining",
@@ -9444,7 +9485,8 @@
      "lat": 22.45054,
      "lng": 114.05167
     }
-   ]
+   ],
+   "enDiscountLabel": "20% off Christmas party sets"
   },
   {
    "category": "Groceries",
@@ -16029,7 +16071,8 @@
      "lat": 22.298,
      "lng": 113.925
     }
-   ]
+   ],
+   "enDiscountLabel": "5% off on the 8th and 18th monthly"
   },
   {
    "category": "Online",
@@ -16048,7 +16091,8 @@
    "title": "中銀Chill Card網上及外幣簽賬高達5%現金回贈",
    "valueScore": 5,
    "enTitle": "BOC Chill Card: up to 5% cashback on online and overseas spending",
-   "enTerms": "Chill World earns 5% combined cashback on online and foreign-currency spending, and Chill Platinum earns 4% (both including 0.4% base points conversion); online retail is unrestricted by location or currency, while overseas spending must be settled in foreign currency. Extra cashback shares a HK$150 monthly cap with Chill merchant cashback, and e-wallet payments and Octopus top-ups do not count."
+   "enTerms": "Chill World earns 5% combined cashback on online and foreign-currency spending, and Chill Platinum earns 4% (both including 0.4% base points conversion); online retail is unrestricted by location or currency, while overseas spending must be settled in foreign currency. Extra cashback shares a HK$150 monthly cap with Chill merchant cashback, and e-wallet payments and Octopus top-ups do not count.",
+   "enDiscountLabel": "Up to 5% on online/foreign currency spending"
   },
   {
    "category": "Travel",
@@ -16067,7 +16111,8 @@
    "title": "中銀Cheers Card預訂酒店75折優惠",
    "valueScore": 25,
    "enTitle": "BOC Cheers Card: 25% off hotel bookings on Hotels.com",
-   "enTerms": "For BOC Cheers Visa Infinite Card only, book a stay of 4 to 7 consecutive nights at the same hotel via the designated Hotels.com website with promo code \"BOCCHEERS\" and pay immediately; Hong Kong and Macau hotels and pay-at-hotel bookings are excluded. Quota is 500 per phase, first come first served, released at 10:00 on the first Friday of each month."
+   "enTerms": "For BOC Cheers Visa Infinite Card only, book a stay of 4 to 7 consecutive nights at the same hotel via the designated Hotels.com website with promo code \"BOCCHEERS\" and pay immediately; Hong Kong and Macau hotels and pay-at-hotel bookings are excluded. Quota is 500 per phase, first come first served, released at 10:00 on the first Friday of each month.",
+   "enDiscountLabel": "25% off stays of 4+ consecutive nights"
   },
   {
    "category": "Entertainment",
@@ -16086,7 +16131,8 @@
    "title": "BEA GOAL信用卡娛樂消費高達5.4%現金回贈",
    "valueScore": 5.4,
    "enTitle": "BEA GOAL Card: up to 5.4% cashback on entertainment spending",
-   "enTerms": "Once monthly eligible spending for basic rewards reaches HK$2,000, designated entertainment spending that month earns 5% extra cashback, 5.4% including the 0.4% base rate. Only designated local theme parks (official ticket channels or in-park spending), designated local karaoke, cinemas and ticketing networks qualify, and extra cashback across all designated categories shares a HK$200 monthly cap."
+   "enTerms": "Once monthly eligible spending for basic rewards reaches HK$2,000, designated entertainment spending that month earns 5% extra cashback, 5.4% including the 0.4% base rate. Only designated local theme parks (official ticket channels or in-park spending), designated local karaoke, cinemas and ticketing networks qualify, and extra cashback across all designated categories shares a HK$200 monthly cap.",
+   "enDiscountLabel": "5% extra cashback on entertainment"
   },
   {
    "category": "Dining",
@@ -16113,7 +16159,8 @@
      "lat": 22.37177,
      "lng": 113.99279
     }
-   ]
+   ],
+   "enDiscountLabel": "Buffet from 20% off"
   },
   {
    "category": "Groceries",
@@ -17520,7 +17567,8 @@
      "lat": 22.425,
      "lng": 114.214
     }
-   ]
+   ],
+   "enDiscountLabel": "Up to 5% cashback"
   },
   {
    "category": "Groceries",
@@ -22131,7 +22179,8 @@
      "lat": 22.247389,
      "lng": 114.16753
     }
-   ]
+   ],
+   "enDiscountLabel": "Up to 8 points/HK$1 (from HK$2.25 = 1 mile)"
   },
   {
    "category": "Groceries",
@@ -22296,7 +22345,8 @@
      "lng": 114.172527,
      "name": "LOG-ON旺角東MOKO新世紀廣場"
     }
-   ]
+   ],
+   "enDiscountLabel": "3% off designated regular-priced items"
   },
   {
    "category": "Transport",
@@ -22315,7 +22365,8 @@
    "title": "DBS Black World Mastercard增值SUICA專享JPY600回贈",
    "valueScore": 15,
    "enTitle": "DBS Black World Mastercard: JPY600 back on SUICA top-up",
-   "enTerms": "Top up SUICA by JPY4,000 or more in a single transaction via Apple Pay with DBS Black (settled in yen; Hong Kong dollar settlement does not qualify) to receive JPY600 back once. Quota is limited to the first 10,000 cardholders who complete and post the transaction, and the rebate is credited to the account in Hong Kong dollars at the exchange rate within 60 calendar days."
+   "enTerms": "Top up SUICA by JPY4,000 or more in a single transaction via Apple Pay with DBS Black (settled in yen; Hong Kong dollar settlement does not qualify) to receive JPY600 back once. Quota is limited to the first 10,000 cardholders who complete and post the transaction, and the rebate is credited to the account in Hong Kong dollars at the exchange rate within 60 calendar days.",
+   "enDiscountLabel": "JPY600 back on JPY4,000 top-up"
   },
   {
    "category": "Travel",
@@ -22336,7 +22387,8 @@
    "title": "Citi信用卡於Agoda預訂指定酒店享93折",
    "valueScore": 7,
    "enTitle": "Citi credit cards: 7% off designated hotels on Agoda",
-   "enTerms": "Select a designated hotel marked as eligible for the promotion and pay with a Citi credit card; booking and stay periods both run to 2027-12-31. The discount applies only to designated room types/rates, and taxes and surcharges follow the Agoda checkout page."
+   "enTerms": "Select a designated hotel marked as eligible for the promotion and pay with a Citi credit card; booking and stay periods both run to 2027-12-31. The discount applies only to designated room types/rates, and taxes and surcharges follow the Agoda checkout page.",
+   "enDiscountLabel": "7% off designated hotels"
   },
   {
    "category": "Travel",
@@ -22357,7 +22409,8 @@
    "title": "渣打信用卡於Klook訂購指定環球酒店即減HK$100",
    "valueScore": 10,
    "enTitle": "Standard Chartered credit cards: HK$100 off designated hotels worldwide on Klook",
-   "enTerms": "Standard Chartered Cathay Mastercard holders spend a single net HK$900 and enter SCBCX26HT100, while other Standard Chartered credit card holders spend HK$1,000 and enter SCB26HT100, for HK$100 instant discount on designated hotels worldwide. Each code has 500 places per month, first come first served, and full payment must be made with an eligible card; e-wallet payments are not accepted."
+   "enTerms": "Standard Chartered Cathay Mastercard holders spend a single net HK$900 and enter SCBCX26HT100, while other Standard Chartered credit card holders spend HK$1,000 and enter SCB26HT100, for HK$100 instant discount on designated hotels worldwide. Each code has 500 places per month, first come first served, and full payment must be made with an eligible card; e-wallet payments are not accepted.",
+   "enDiscountLabel": "HK$100 instant discount on qualifying hotel spend"
   },
   {
    "category": "Dining",
@@ -22376,7 +22429,8 @@
    "title": "DBS Eminent Card餐飲、健身、運動服飾及醫療簽賬高達5%回贈",
    "valueScore": 5,
    "enTitle": "DBS Eminent Card: up to 5% cashback on dining, fitness, sportswear and medical spending",
-   "enTerms": "Register first for the 2026 cashback programme on DBS Card+, with eligibility starting the day after successful registration; a single net transaction in a designated category must be HK$300 or more. Monthly spending eligible for the 5% cashback is capped at the first HK$8,000 for Visa Signature and HK$4,000 for Visa Platinum, and restaurants inside hotels, department stores or clubs do not count as dining."
+   "enTerms": "Register first for the 2026 cashback programme on DBS Card+, with eligibility starting the day after successful registration; a single net transaction in a designated category must be HK$300 or more. Monthly spending eligible for the 5% cashback is capped at the first HK$8,000 for Visa Signature and HK$4,000 for Visa Platinum, and restaurants inside hotels, department stores or clubs do not count as dining.",
+   "enDiscountLabel": "Up to 5% in designated categories"
   },
   {
    "category": "Dining",
@@ -22395,7 +22449,8 @@
    "title": "Citi Prestige信用卡於香港美利酒店指定餐廳享8折",
    "valueScore": 20,
    "enTitle": "Citi Prestige: 20% off designated restaurants at The Murray, Hong Kong",
-   "enTerms": "Book in advance and mention the offer; dine-in only, limited to the a la carte food menu and designated set menus (buffets, afternoon tea, drinks and more are excluded), for tables of 2 to 6 people and one use per transaction. The 10% service charge is calculated on the original price, and the offer does not apply on 2026-12-24 to 26 and 31."
+   "enTerms": "Book in advance and mention the offer; dine-in only, limited to the a la carte food menu and designated set menus (buffets, afternoon tea, drinks and more are excluded), for tables of 2 to 6 people and one use per transaction. The 10% service charge is calculated on the original price, and the offer does not apply on 2026-12-24 to 26 and 31.",
+   "enDiscountLabel": "20% off at designated restaurants"
   },
   {
    "category": "Entertainment",
@@ -22494,7 +22549,8 @@
      "lat": 22.445,
      "lng": 114.035
     }
-   ]
+   ],
+   "enDiscountLabel": "Buy 1 get 1 free Fridays / 20% off other days"
   },
   {
    "category": "Entertainment",
@@ -22527,7 +22583,8 @@
      "lat": 22.4,
      "lng": 114.204
     }
-   ]
+   ],
+   "enDiscountLabel": "Buffet buy 2 get 2 free"
   },
   {
    "category": "Shopping",
@@ -22548,7 +22605,8 @@
    "title": "渣打信用卡於指定電訊商以36個月免息分期購買iPhone享額外獎賞",
    "valueScore": 3.1,
    "enTitle": "Standard Chartered credit cards: extra rewards on iPhone purchases with 36-month interest-free instalments at designated telecoms",
-   "enTerms": "Register first on the Standard Chartered website (limited to the first 3,500 successful registrants, one card per person), then pay with a physical card in a single HK$8,000 or more transaction at a designated telecom store to buy an iPhone on a 36-month merchant interest-free instalment plan, with the statement merchant description starting with \"APPLE IPHONE\" or \"APPLE PRODUCT\". Cathay Mastercard holders earn 2,500 miles and other eligible cardholders earn HK$250 cashback, once per person, and online store and e-wallet transactions do not qualify."
+   "enTerms": "Register first on the Standard Chartered website (limited to the first 3,500 successful registrants, one card per person), then pay with a physical card in a single HK$8,000 or more transaction at a designated telecom store to buy an iPhone on a 36-month merchant interest-free instalment plan, with the statement merchant description starting with \"APPLE IPHONE\" or \"APPLE PRODUCT\". Cathay Mastercard holders earn 2,500 miles and other eligible cardholders earn HK$250 cashback, once per person, and online store and e-wallet transactions do not qualify.",
+   "enDiscountLabel": "Extra HK$250 rebate / 2,500 miles on Cathay card"
   },
   {
    "category": "Travel",
@@ -22568,7 +22626,8 @@
    "title": "Trip.com 酒店及機票專屬折扣高達8折",
    "valueScore": 6,
    "enTitle": "Trip.com hotel and flight discounts for Mox — up to 20% off",
-   "enTerms": "Book via the designated Trip.com page with a Mox card: hotels are 6% off with no minimum spend (8% off for new Trip.com customers), flights are HK$100 off on HK$4,000 or more and HK$200 off on HK$8,000 or more, and stay and departure dates must be on or before 2027-01-15. CashBack mode also earns up to 2% uncapped cashback."
+   "enTerms": "Book via the designated Trip.com page with a Mox card: hotels are 6% off with no minimum spend (8% off for new Trip.com customers), flights are HK$100 off on HK$4,000 or more and HK$200 off on HK$8,000 or more, and stay and departure dates must be on or before 2027-01-15. CashBack mode also earns up to 2% uncapped cashback.",
+   "enDiscountLabel": "6% off hotels"
   },
   {
    "category": "Shopping",
@@ -22805,7 +22864,8 @@
      "lng": 114.265362,
      "name": "坑口東港城"
     }
-   ]
+   ],
+   "enDiscountLabel": "Up to 7% rebate"
   },
   {
    "category": "Dining",
@@ -22825,7 +22885,8 @@
    "title": "OpenRice每星期食住賺 最高享HK$70即時折扣",
    "valueScore": 20,
    "enTitle": "OpenRice weekly dining deals: up to HK$70 instant discount",
-   "enTerms": "Buy dining vouchers on OpenRice for HK$300 net in a single transaction to save HK$50, or order takeaway for self-pickup for HK$100 to save HK$20, with each cardholder entitled to each offer once per week. Weekly quotas are 180 and 150 respectively, first come first served, and e-wallet payments do not qualify."
+   "enTerms": "Buy dining vouchers on OpenRice for HK$300 net in a single transaction to save HK$50, or order takeaway for self-pickup for HK$100 to save HK$20, with each cardholder entitled to each offer once per week. Weekly quotas are 180 and 150 respectively, first come first served, and e-wallet payments do not qualify.",
+   "enDiscountLabel": "Up to HK$70 off weekly"
   },
   {
    "category": "Groceries",
@@ -23783,7 +23844,8 @@
      "lng": 114.222,
      "name": "西灣河筲箕灣道"
     }
-   ]
+   ],
+   "enDiscountLabel": "HK$25 off HK$180 spend"
   },
   {
    "category": "Entertainment",
@@ -24207,7 +24269,8 @@
      "lat": 22.2898,
      "lng": 113.9407
     }
-   ]
+   ],
+   "enDiscountLabel": "30 free tokens on HK$500 spend"
   },
   {
    "category": "Transport",
@@ -24227,7 +24290,8 @@
    "title": "Klook合共高達HK$730即減折扣優惠",
    "valueScore": 15,
    "enTitle": "Klook: up to HK$730 total instant discounts",
-   "enTerms": "Enter promo code \"WEWA26TRAN\" on Klook to save HK$120 on a single net HK$800 or more purchase of worldwide transport products (200 places available), plus HK$120 off day tours, dining and attraction products, and codes for HK$50 off HK$500 and HK$200 off HK$1,500. Each promo code has limited quota, and e-wallet payments do not qualify."
+   "enTerms": "Enter promo code \"WEWA26TRAN\" on Klook to save HK$120 on a single net HK$800 or more purchase of worldwide transport products (200 places available), plus HK$120 off day tours, dining and attraction products, and codes for HK$50 off HK$500 and HK$200 off HK$1,500. Each promo code has limited quota, and e-wallet payments do not qualify.",
+   "enDiscountLabel": "HK$120 off HK$800 transport products"
   },
   {
    "category": "Travel",
@@ -24246,7 +24310,8 @@
    "title": "於中國內地或海外簽賬賺高達8%現金回贈",
    "valueScore": 8,
    "enTitle": "EarnMORE: up to 8% cashback on Mainland China or overseas spending",
-   "enTerms": "Register in the OmyCard App; each phase, accumulate HK$1,800 or more in foreign-currency in-store spending in Mainland China, Taiwan or Macau for 6% extra cashback, up to 8% including up to 2% base cashback, while other overseas regions earn 3% extra for up to 5% in total. Extra cashback per offer per phase is capped at HK$1,000, and online transactions do not qualify."
+   "enTerms": "Register in the OmyCard App; each phase, accumulate HK$1,800 or more in foreign-currency in-store spending in Mainland China, Taiwan or Macau for 6% extra cashback, up to 8% including up to 2% base cashback, while other overseas regions earn 3% extra for up to 5% in total. Extra cashback per offer per phase is capped at HK$1,000, and online transactions do not qualify.",
+   "enDiscountLabel": "Up to 8% rebate"
   },
   {
    "category": "Dining",
@@ -24265,7 +24330,8 @@
    "title": "食餐好・滋味再加賞 餐餐賞高達HK$1,000獎賞",
    "valueScore": 6.7,
    "enTitle": "WeLab Dine Rewards: up to HK$1,000 in rewards on dining spending",
-   "enTerms": "Register first for \"Meal Rewards\" (「餐餐賞」) in the WeLab Bank App, then accumulate eligible local and overseas dining spending with a WeLab Global Wallet debit card: HK$150 for HK$3,000, HK$400 in total for HK$8,000, and up to HK$1,000 in total for HK$15,000. This is the existing-cardholder version and cannot be used together with the new-customer welcome version."
+   "enTerms": "Register first for \"Meal Rewards\" (「餐餐賞」) in the WeLab Bank App, then accumulate eligible local and overseas dining spending with a WeLab Global Wallet debit card: HK$150 for HK$3,000, HK$400 in total for HK$8,000, and up to HK$1,000 in total for HK$15,000. This is the existing-cardholder version and cannot be used together with the new-customer welcome version.",
+   "enDiscountLabel": "HK$1,000 reward on HK$15,000 cumulative dining"
   },
   {
    "category": "Dining",
@@ -24394,7 +24460,8 @@
      "lat": 22.31499,
      "lng": 113.93442
     }
-   ]
+   ],
+   "enDiscountLabel": "Buy 1 get 1 free coffee"
   },
   {
    "category": "Shopping",
@@ -24607,7 +24674,8 @@
      "lat": 22.497,
      "lng": 114.142
     }
-   ]
+   ],
+   "enDiscountLabel": "6% cashback"
   },
   {
    "category": "Shopping",
@@ -24766,7 +24834,8 @@
      "lat": 22.337,
      "lng": 114.174
     }
-   ]
+   ],
+   "enDiscountLabel": "3% cashback"
   },
   {
    "category": "Online",
@@ -24789,7 +24858,8 @@
    "title": "滙豐信用卡大眾點評滿HK$100即減HK$50",
    "valueScore": 50,
    "enTitle": "HSBC credit cards: HK$50 off HK$100 on Dianping",
-   "enTerms": "For Hong Kong users only, order from a dining merchant in the Dianping App and save HK$50 on a single order of HK$100 or more. Each customer may enjoy the offer at most twice in December and at most once per day."
+   "enTerms": "For Hong Kong users only, order from a dining merchant in the Dianping App and save HK$50 on a single order of HK$100 or more. Each customer may enjoy the offer at most twice in December and at most once per day.",
+   "enDiscountLabel": "HK$50 instant discount on HK$100 spend"
   },
   {
    "category": "Shopping",
@@ -26710,7 +26780,8 @@
      "lat": 22.362344,
      "lng": 114.103248
     }
-   ]
+   ],
+   "enDiscountLabel": "Up to extra 10% RewardCash"
   },
   {
    "category": "Shopping",
@@ -26825,7 +26896,8 @@
      "lat": 22.502434,
      "lng": 114.129041
     }
-   ]
+   ],
+   "enDiscountLabel": "Up to extra 6% RewardCash"
   },
   {
    "category": "Shopping",
@@ -26844,7 +26916,8 @@
    "title": "中銀崇光Visa Signature手機支付5%現金回贈",
    "valueScore": 5,
    "enTitle": "BOC SOGO Visa Signature: 5% cashback on mobile payments",
-   "enTerms": "For BOC SOGO Visa Signature Card only, pay with Apple Pay, Google Pay or Samsung Pay at any merchant for 5% cashback. Monthly cashback is capped at HK$100."
+   "enTerms": "For BOC SOGO Visa Signature Card only, pay with Apple Pay, Google Pay or Samsung Pay at any merchant for 5% cashback. Monthly cashback is capped at HK$100.",
+   "enDiscountLabel": "5% rebate on mobile payment"
   },
   {
    "category": "Dining",
@@ -27369,7 +27442,8 @@
      "lat": 22.40543,
      "lng": 113.96066
     }
-   ]
+   ],
+   "enDiscountLabel": "12% off on Mondays"
   },
   {
    "category": "Travel",
@@ -27388,7 +27462,8 @@
    "title": "恒生Travel+ Expedia酒店預訂高達92折",
    "valueScore": 8,
    "enTitle": "Hang Seng Travel+: up to 8% off hotel bookings on Expedia",
-   "enTerms": "Book a designated hotel via the designated Expedia website and enter promo code \"VISAYRO\", paying with a Hang Seng Travel+ Visa Signature Card, for up to 8% off. Only designated hotels and room types qualify, subject to the terms and conditions."
+   "enTerms": "Book a designated hotel via the designated Expedia website and enter promo code \"VISAYRO\", paying with a Hang Seng Travel+ Visa Signature Card, for up to 8% off. Only designated hotels and room types qualify, subject to the terms and conditions.",
+   "enDiscountLabel": "Up to 8% off hotels"
   },
   {
    "category": "Travel",
@@ -27407,7 +27482,8 @@
    "title": "恒生Travel+指定地區外幣簽賬7%回贈",
    "valueScore": 7,
    "enTitle": "Hang Seng Travel+: 7% back on foreign-currency spending in designated regions",
-   "enTerms": "Register first; with monthly cumulative eligible spending of HK$6,000 or more, foreign-currency spending in Japan, South Korea, Thailand, Mainland China, Macau and Taiwan earns up to 7% +FUN Dollars, and other foreign-currency spending earns 5%. Extra cashback is capped at $500 +FUN Dollars per month."
+   "enTerms": "Register first; with monthly cumulative eligible spending of HK$6,000 or more, foreign-currency spending in Japan, South Korea, Thailand, Mainland China, Macau and Taiwan earns up to 7% +FUN Dollars, and other foreign-currency spending earns 5%. Extra cashback is capped at $500 +FUN Dollars per month.",
+   "enDiscountLabel": "Up to 7% on foreign currency spending"
   },
   {
    "category": "Online",
@@ -27426,7 +27502,8 @@
    "title": "渣打Smart卡HKTVmall簽賬享5%現金回贈",
    "valueScore": 5,
    "enTitle": "Standard Chartered Smart Card: 5% cashback at HKTVmall",
-   "enTerms": "No registration required; monthly eligible spending per statement cycle must reach HK$4,000, otherwise no cashback is earned that month. Spending eligible for 5% cashback at designated merchants is capped at HK$5,000 per cycle, and transactions must be posted within a 2026 statement cycle."
+   "enTerms": "No registration required; monthly eligible spending per statement cycle must reach HK$4,000, otherwise no cashback is earned that month. Spending eligible for 5% cashback at designated merchants is capped at HK$5,000 per cycle, and transactions must be posted within a 2026 statement cycle.",
+   "enDiscountLabel": "5% cashback"
   },
   {
    "category": "Groceries",
@@ -29787,7 +29864,8 @@
      "lat": 22.295133,
      "lng": 113.950842
     }
-   ]
+   ],
+   "enDiscountLabel": "5% cashback"
   },
   {
    "category": "Dining",
@@ -29806,7 +29884,8 @@
    "title": "渣打國泰Mastercard於國泰夥伴餐廳享HK$4=2里",
    "valueScore": 5,
    "enTitle": "Standard Chartered Cathay Mastercard: HK$4 = 2 miles at Cathay partner restaurants",
-   "enTerms": "Link the credit card to a Cathay membership account to earn both dining miles and credit card dining miles on eligible spending at designated Cathay partner restaurants, totalling HK$4 = 2 miles, and up to HK$4 = 3 miles at selected restaurants."
+   "enTerms": "Link the credit card to a Cathay membership account to earn both dining miles and credit card dining miles on eligible spending at designated Cathay partner restaurants, totalling HK$4 = 2 miles, and up to HK$4 = 3 miles at selected restaurants.",
+   "enDiscountLabel": "HK$4 = 2 miles"
   },
   {
    "category": "Travel",
@@ -29827,7 +29906,8 @@
    "title": "Citi信用卡於Hotels.com預訂指定酒店享92折",
    "valueScore": 8,
    "enTitle": "Citi credit cards: 8% off designated hotels on Hotels.com",
-   "enTerms": "Book via the designated link and enter promo code CITIHKYRO, paying with a Citi credit card; only designated hotels and online prepaid bookings qualify, with stays to 2027-06-30."
+   "enTerms": "Book via the designated link and enter promo code CITIHKYRO, paying with a Citi credit card; only designated hotels and online prepaid bookings qualify, with stays to 2027-06-30.",
+   "enDiscountLabel": "8% off"
   },
   {
    "category": "Entertainment",
@@ -29854,7 +29934,8 @@
      "lat": 22.295,
      "lng": 114.176
     }
-   ]
+   ],
+   "enDiscountLabel": "10% off"
   },
   {
    "category": "Online",
@@ -29873,7 +29954,8 @@
    "title": "Citi Prestige於Omtis Fine Wines買正價葡萄酒享9折",
    "valueScore": 10,
    "enTitle": "Citi Prestige: 10% off full-price wine at Omtis Fine Wines",
-   "enTerms": "Order on the Omtis website and enter promo code PRESTIGEOMTIS26 to get 10% off full-price wine; excludes spirits, accessories and discounted items. First orders with a discounted total of HK$2,800 or more also receive a complimentary bottle of selected champagne, while stocks last."
+   "enTerms": "Order on the Omtis website and enter promo code PRESTIGEOMTIS26 to get 10% off full-price wine; excludes spirits, accessories and discounted items. First orders with a discounted total of HK$2,800 or more also receive a complimentary bottle of selected champagne, while stocks last.",
+   "enDiscountLabel": "10% off"
   },
   {
    "category": "Online",
@@ -29893,7 +29975,8 @@
    "title": "DBS信用卡訂閱有賞會每月高達HK$60一扣即享",
    "valueScore": 40,
    "enTitle": "DBS cards: up to HK$60 a month in Instaredeem on subscriptions",
-   "enTerms": "Principal card only; enable Instaredeem notifications in DBS Card+ first. Make your 3rd, 4th and 5th single eligible subscription payments of HK$30 or more in a month to earn HK$10, HK$20 and HK$30 Instaredeem respectively. Quotas apply, and rewards must be used by tapping the red button by 15 January 2027."
+   "enTerms": "Principal card only; enable Instaredeem notifications in DBS Card+ first. Make your 3rd, 4th and 5th single eligible subscription payments of HK$30 or more in a month to earn HK$10, HK$20 and HK$30 Instaredeem respectively. Quotas apply, and rewards must be used by tapping the red button by 15 January 2027.",
+   "enDiscountLabel": "Up to HK$60 back monthly"
   },
   {
    "category": "Shopping",
@@ -29912,7 +29995,8 @@
    "title": "Amex Explorer登記本地簽賬賞享低至HK$3=1里",
    "valueScore": 3.3,
    "enTitle": "Amex Explorer: as low as HK$3 = 1 mile on local spending",
-   "enTerms": "Register for the Local Spend Rewards programme first; eligible HKD spending earns 6 points per HK$1 in total, i.e. as low as HK$3 = 1 mile. Bonus points apply only to the first HK$15,000 of local spending per quarter."
+   "enTerms": "Register for the Local Spend Rewards programme first; eligible HKD spending earns 6 points per HK$1 in total, i.e. as low as HK$3 = 1 mile. Bonus points apply only to the first HK$15,000 of local spending per quarter.",
+   "enDiscountLabel": "HK$3 = 1 mile"
   },
   {
    "category": "Dining",
@@ -29931,7 +30015,8 @@
    "title": "Amex白金卡於DiningCity指定餐廳享晚市套餐買一送一",
    "valueScore": 50,
    "enTitle": "Amex Platinum: buy-one-get-one dinner set menus at DiningCity restaurants",
-   "enTerms": "For Amex Platinum basic cardmembers booking via the designated channel only; max 2 diners and 1 free designated dinner menu per visit, up to 2 times per month. Participating restaurants are as published by DiningCity."
+   "enTerms": "For Amex Platinum basic cardmembers booking via the designated channel only; max 2 diners and 1 free designated dinner menu per visit, up to 2 times per month. Participating restaurants are as published by DiningCity.",
+   "enDiscountLabel": "Buy 1 get 1 free"
   },
   {
    "category": "Online",
@@ -30037,7 +30122,8 @@
      "lat": 22.445,
      "lng": 114.035
     }
-   ]
+   ],
+   "enDiscountLabel": "Up to HK$480 rebate"
   },
   {
    "category": "Groceries",
@@ -30119,7 +30205,8 @@
      "lng": 114.261676,
      "name": "將軍澳Monterey Place"
     }
-   ]
+   ],
+   "enDiscountLabel": "HK$30 cashback"
   },
   {
    "category": "Travel",
@@ -30138,7 +30225,8 @@
    "title": "大新AIRSIM上網卡低至74折",
    "valueScore": 26,
    "enTitle": "Dah Sing: AIRSIM data SIMs at up to 26% off",
-   "enTerms": "Buy an AIRSIM data SIM via the designated webpage at 26% off, or buy HK$100 of AIRSIMe travel eSIM credit for HK$88; enter promo code \"DSB2026\" at checkout. Full payment must be made with a Dah Sing credit card."
+   "enTerms": "Buy an AIRSIM data SIM via the designated webpage at 26% off, or buy HK$100 of AIRSIMe travel eSIM credit for HK$88; enter promo code \"DSB2026\" at checkout. Full payment must be made with a Dah Sing credit card.",
+   "enDiscountLabel": "From 26% off"
   },
   {
    "category": "Online",
@@ -30157,7 +30245,8 @@
    "title": "大新Häagen-Dazs雪糕蛋糕92折",
    "valueScore": 8,
    "enTitle": "Dah Sing: 8% off Häagen-Dazs ice cream cakes",
-   "enTerms": "Order an ice cream cake at a Hong Kong Häagen-Dazs shop or online store for 8% off; in-store takeaway pickup only, advance order required. Not valid for cake pickup on 24–26 December 2026 or 31 December 2026; last pickup date is 6 January 2027."
+   "enTerms": "Order an ice cream cake at a Hong Kong Häagen-Dazs shop or online store for 8% off; in-store takeaway pickup only, advance order required. Not valid for cake pickup on 24–26 December 2026 or 31 December 2026; last pickup date is 6 January 2027.",
+   "enDiscountLabel": "8% off ice cream cakes"
   },
   {
    "category": "Dining",
@@ -30683,7 +30772,8 @@
      "lat": 22.40543,
      "lng": 113.96066
     }
-   ]
+   ],
+   "enDiscountLabel": "HK$50 cashback"
   },
   {
    "category": "Dining",
@@ -31767,7 +31857,8 @@
      "lat": 22.337751,
      "lng": 114.138907
     }
-   ]
+   ],
+   "enDiscountLabel": "Up to HK$30 instant discount"
   },
   {
    "category": "Dining",
@@ -31800,7 +31891,8 @@
      "lng": 114.183,
      "name": "銅鑼灣京都廣場店"
     }
-   ]
+   ],
+   "enDiscountLabel": "Up to 50% cashback"
   },
   {
    "category": "Welcome",
@@ -31821,7 +31913,8 @@
    "welcome": true,
    "enTitle": "HSBC Red welcome offer: $300 RewardCash",
    "enTerms": "New HSBC credit card customers who apply online and accumulate HK$5,800 in eligible spending within the first 60 calendar days after card issuance get $300 RewardCash. Customers who cancelled an HSBC personal credit card basic card in the past 12 months are not eligible.",
-   "welcomeCategory": "Online"
+   "welcomeCategory": "Online",
+   "enDiscountLabel": "HK$300 RewardCash"
   },
   {
    "category": "Welcome",
@@ -31842,7 +31935,8 @@
    "welcome": true,
    "enTitle": "HSBC EveryMile welcome offer: up to $1,250 RewardCash (25,000 miles)",
    "enTerms": "New customers who apply via the HSBC website, online banking or the HSBC HK App get $800 RewardCash on HK$8,000 spending within the first 60 days after issuance, or $1,250 (redeemable for 25,000 miles) on HK$25,000 spending. Customers who cancelled an HSBC personal credit card basic card in the past 12 months are not eligible.",
-   "welcomeCategory": "Travel"
+   "welcomeCategory": "Travel",
+   "enDiscountLabel": "HK$1,250 RewardCash"
   },
   {
    "category": "Welcome",
@@ -31863,7 +31957,8 @@
    "welcome": true,
    "enTitle": "HSBC Visa Signature welcome offer: $800 RewardCash",
    "enTerms": "New customers who apply online and accumulate HK$8,000 in eligible spending within the first 60 days after issuance get $800 RewardCash (existing customers get $200). Customers who cancelled an HSBC personal credit card basic card in the past 12 months are not eligible.",
-   "welcomeCategory": "Shopping"
+   "welcomeCategory": "Shopping",
+   "enDiscountLabel": "HK$800 RewardCash"
   },
   {
    "category": "Welcome",
@@ -31884,7 +31979,8 @@
    "welcome": true,
    "enTitle": "HSBC Pulse UnionPay Dual Currency Diamond welcome offer: up to $1,080 RewardCash",
    "enTerms": "New customers get $800 RewardCash on HK$/RMB 8,000 spending within the first 60 days after issuance; apply online by 31 December 2026 with promo code \"HSBCPULSE\" and earn an extra $10 per HK$/RMB 50 spent via QR code payment, capped at $280. Customers who cancelled an HSBC personal credit card basic card in the past 12 months are not eligible.",
-   "welcomeCategory": "Online"
+   "welcomeCategory": "Online",
+   "enDiscountLabel": "HK$1,080 RewardCash"
   },
   {
    "category": "Welcome",
@@ -31905,7 +32001,8 @@
    "welcome": true,
    "enTitle": "HSBC easy card (formerly Platinum Visa) welcome offer: up to HK$1,700 in rewards",
    "enTerms": "New customers who apply online with promo code \"HSBCEASY\", spend HK$5,800 within the first 60 days after issuance and link the MoneyBack App within the first 30 days get $600 RewardCash or 35,000 MoneyBack points (worth $700), plus a HK$1,000 PARKnSHOP e-voucher. The extra gift promotion runs to 7 January 2027; the basic welcome offer runs to 28 February 2027.",
-   "welcomeCategory": "Shopping"
+   "welcomeCategory": "Shopping",
+   "enDiscountLabel": "HK$1,700 reward"
   },
   {
    "category": "Welcome",
@@ -31926,7 +32023,8 @@
    "welcome": true,
    "enTitle": "Citi Cash Back welcome offer: HK$2,000 voucher via MoneySmart",
    "enTerms": "New Citi credit card customers must apply via MoneySmart and be approved by 31 January 2027, then accumulate HK$4,000 in recognised spending within 30 days of card approval to choose a HK$2,000 PARKnSHOP e-voucher or one of eight reward options. The MoneySmart reward redemption form must be submitted by 10 January 2027.",
-   "welcomeCategory": "Travel"
+   "welcomeCategory": "Travel",
+   "enDiscountLabel": "HK$2,000 voucher"
   },
   {
    "category": "Welcome",
@@ -31947,7 +32045,8 @@
    "welcome": true,
    "enTitle": "Citi PremierMiles welcome offer: HK$2,000 voucher via MoneySmart",
    "enTerms": "New Citi credit card customers must apply via MoneySmart and be approved by 31 January 2027, then accumulate HK$4,000 in recognised spending within 30 days of card approval to choose a HK$2,000 PARKnSHOP e-voucher or one of eight reward options. The MoneySmart reward redemption form must be submitted by 10 January 2027.",
-   "welcomeCategory": "Travel"
+   "welcomeCategory": "Travel",
+   "enDiscountLabel": "HK$2,000 voucher"
   },
   {
    "category": "Welcome",
@@ -31968,7 +32067,8 @@
    "welcome": true,
    "enTitle": "Citi Prestige welcome offer: HK$1,600 cashback + 30,000 miles",
    "enTerms": "New customers who apply via the designated link and are approved by 31 January 2027 get HK$1,600 cashback on HK$5,000 cumulative recognised spending within the first 2 months after issuance, with at least 1 recognised transaction per month; paying the first-year annual fee of HK$3,800 in full earns a further 360,000 points (equivalent to 30,000 miles).",
-   "welcomeCategory": "Travel"
+   "welcomeCategory": "Travel",
+   "enDiscountLabel": "HK$1,600 + 30,000 miles"
   },
   {
    "category": "Welcome",
@@ -31989,7 +32089,8 @@
    "welcome": true,
    "enTitle": "Standard Chartered Simply Cash welcome offer: HK$1,200 cashback",
    "enTerms": "New Standard Chartered credit card customers must hold Premium Banking, Priority Banking or Priority Private and maintain a total balance of HK$100,000 or more until the cashback is credited, apply via the Standard Chartered website, and accumulate HK$3,000 in eligible spending within the first 2 months after issuance to get HK$1,200 cashback. Customers who cancelled a Standard Chartered or MANHATTAN credit card principal card in the past 6 months are not eligible.",
-   "welcomeCategory": "Shopping"
+   "welcomeCategory": "Shopping",
+   "enDiscountLabel": "HK$1,200 cashback"
   },
   {
    "category": "Welcome",
@@ -32010,7 +32111,8 @@
    "welcome": true,
    "enTitle": "Standard Chartered Cathay Mastercard welcome offer: HK$1,400 cash plus up to 40,000 miles",
    "enTerms": "Apply for the Standard Chartered Cathay Mastercard via HongKongCard from 11 to 31 December 2026, enter promo code \"HKRHKC500\" and choose the miles welcome offer to get HK$1,400 cash (converted from cc.points, paid via FPS) or an Apple Gift Card with no spending required; plus new Standard Chartered credit card customers get 10,000 miles on HK$5,000, 20,000 miles on HK$40,000, or 40,000 Asia Miles on HK$110,000 cumulative eligible spending within the first 2 months after issuance. Customers who cancelled a Standard Chartered or MANHATTAN credit card principal card in the past 6 months are not eligible.",
-   "welcomeCategory": "Dining"
+   "welcomeCategory": "Dining",
+   "enDiscountLabel": "HK$1,400 + up to 40,000 miles"
   },
   {
    "category": "Welcome",
@@ -32031,7 +32133,8 @@
    "welcome": true,
    "enTitle": "Standard Chartered Smart welcome offer: HK$800 cashback",
    "enTerms": "New Standard Chartered credit card customers must apply via the Standard Chartered website and be issued a Smart card by 31 December 2026, then accumulate HK$3,500 in eligible spending within the first 1 month after issuance to get HK$800 cashback, shown on the \"360° Rewards\" platform within 4 months of issuance and redeemable by the cardholder (minimum HK$50 per redemption). Octopus automatic add value, e-wallet person-to-person transfers, online bill payments and insurance premiums do not count toward the welcome spending. Customers who cancelled a Standard Chartered or MANHATTAN credit card principal card in the past 6 months are not eligible.",
-   "welcomeCategory": "Groceries"
+   "welcomeCategory": "Groceries",
+   "enDiscountLabel": "HK$800 cashback"
   },
   {
    "category": "Welcome",
@@ -32052,7 +32155,8 @@
    "welcome": true,
    "enTitle": "Mox Card (CashBack) welcome offer: up to HK$3,000 cash",
    "enTerms": "New Mox customers must open an account via MoneySmart with a designated invitation code and get their card approved between 8 and 14 December 2026: HK$500 cash on approval with no spending required; a further HK$1,200 cash on HK$2,000 spending within 30 days of approval with MOXFLASHMS3, or HK$2,000 cash on HK$9,000 spending with MOXPHONEMS; plus HK$500 cashback for depositing HK$50,000 within 7 days of account opening and keeping it for 30 days. The MoneySmart reward redemption form must be submitted by 31 March 2027.",
-   "welcomeCategory": "Shopping"
+   "welcomeCategory": "Shopping",
+   "enDiscountLabel": "Up to HK$3,000 cash"
   },
   {
    "category": "Welcome",
@@ -32073,7 +32177,8 @@
    "welcome": true,
    "enTitle": "Mox Card (Asia Miles) welcome offer: up to HK$3,000 cash",
    "enTerms": "New Mox customers must open an account via MoneySmart with a designated invitation code and get their card approved between 8 and 14 December 2026: HK$500 cash on approval with no spending required; a further HK$1,200 cash on HK$2,000 spending within 30 days of approval with MOXFLASHMS3, or HK$2,000 cash on HK$9,000 spending with MOXPHONEMS; plus HK$500 cashback for depositing HK$50,000 within 7 days of account opening and keeping it for 30 days. The MoneySmart reward redemption form must be submitted by 31 March 2027.",
-   "welcomeCategory": "Online"
+   "welcomeCategory": "Online",
+   "enDiscountLabel": "Up to HK$3,000 cash"
   },
   {
    "category": "Welcome",
@@ -32094,7 +32199,8 @@
    "welcome": true,
    "enTitle": "Hang Seng MMPOWER welcome offer: $700 +FUN Dollars",
    "enTerms": "New credit card customers who accumulate HK$5,000 in eligible spending within 60 days of card issuance get $700 +FUN Dollars (existing customers get $300).",
-   "welcomeCategory": "Dining"
+   "welcomeCategory": "Dining",
+   "enDiscountLabel": "HK$700 +FUN Dollars"
   },
   {
    "category": "Welcome",
@@ -32115,7 +32221,8 @@
    "welcome": true,
    "enTitle": "Hang Seng Travel+ dining welcome offer: up to $1,200 +FUN Dollars",
    "enTerms": "New credit card customers choose one of two options: $1,200 +FUN Dollars on HK$8,000 cumulative eligible dining spending within 60 days of issuance, or $700 +FUN Dollars on HK$5,000 general eligible spending. Applications must be approved and cards issued by 31 January 2027.",
-   "welcomeCategory": "Dining"
+   "welcomeCategory": "Dining",
+   "enDiscountLabel": "HK$1,200 +FUN Dollars"
   },
   {
    "category": "Welcome",
@@ -32136,7 +32243,8 @@
    "welcome": true,
    "enTitle": "Hang Seng enJoy welcome offer: HK$900 gift card plus 140,000 yuu points",
    "enTerms": "Apply for the Hang Seng enJoy card via a designated link (such as Mr Miles) from 1 to 31 December 2026: new credit card customers who accumulate HK$200 in eligible retail spending within 30 days of approval get an extra HK$900 Apple Gift Card / supermarket voucher (existing customers HK$400; form required); plus, by linking the enJoy card to the yuu Rewards Programme and accumulating HK$5,000 in eligible retail spending within 60 days of issuance, new customers get 140,000 yuu points (worth about HK$700; existing customers 60,000 points).",
-   "welcomeCategory": "Dining"
+   "welcomeCategory": "Dining",
+   "enDiscountLabel": "HK$900 + 140,000 yuu points"
   },
   {
    "category": "Welcome",
@@ -32157,7 +32265,8 @@
    "welcome": true,
    "enTitle": "BOC Cheers Visa Signature welcome offer: 150,000 points",
    "enTerms": "New customers who successfully apply for a BOC Cheers Visa Signature card, activate it and accumulate HK$10,000 in spending within the month of issuance and the following two calendar months get a 150,000-point reward. The Visa Infinite version is HK$12,000 spending for 225,000 points (about HK$900).",
-   "welcomeCategory": "Dining"
+   "welcomeCategory": "Dining",
+   "enDiscountLabel": "150,000 points (approx. HK$600)"
   },
   {
    "category": "Welcome",
@@ -32178,7 +32287,8 @@
    "welcome": true,
    "enTitle": "BOC Chill World welcome offer: HK$500 cashback",
    "enTerms": "New customers who successfully apply for a BOC Chill World Mastercard, activate it and accumulate HK$5,000 in spending within the month of issuance and the following two calendar months get HK$500 cashback. The Chill Platinum version is HK$3,000 spending for HK$300, with a further HK$300 when applying via the designated link or a student branch.",
-   "welcomeCategory": "Shopping"
+   "welcomeCategory": "Shopping",
+   "enDiscountLabel": "HK$500 cashback"
   },
   {
    "category": "Welcome",
@@ -32199,7 +32309,8 @@
    "welcome": true,
    "enTitle": "BOC SOGO Visa welcome offer: HK$500 SOGO e-shopping voucher",
    "enTerms": "New customers who successfully apply, activate the card and accumulate HK$5,000 in spending within the month of issuance and the following two calendar months can choose a HK$500 SOGO e-shopping voucher (register for SOGO Rewards and provide the membership number) or 10% mobile-payment cashback (capped at HK$300).",
-   "welcomeCategory": "Shopping"
+   "welcomeCategory": "Shopping",
+   "enDiscountLabel": "HK$500 SOGO e-shopping voucher"
   },
   {
    "category": "Welcome",
@@ -32220,7 +32331,8 @@
    "welcome": true,
    "enTitle": "DBS Eminent welcome offer: HK$1,500 Apple gift card plus up to HK$650 cashback",
    "enTerms": "New customers must apply for the DBS Eminent Card via MoneyHero by 14 December 2026 to get a HK$1,500 Apple Store gift card with no spending required (submit the MoneyHero reward redemption form within 7 days); plus the bank welcome offer: HK$500 cashback on HK$5,000 cumulative retail spending within 3 months of new card issuance, a further HK$100 for successfully applying for one Flexi Shopping instalment in the same period, and HK$50 InstaRedeem for downloading DBS Card+ via the designated MoneyHero link and applying through it. Download and register DBS Card+ and confirm the physical card.",
-   "welcomeCategory": "Shopping"
+   "welcomeCategory": "Shopping",
+   "enDiscountLabel": "HK$1,500 gift card + HK$650"
   },
   {
    "category": "Welcome",
@@ -32241,7 +32353,8 @@
    "welcome": true,
    "enTitle": "DBS Black welcome offer: HK$1,500 Apple gift card plus up to HK$650 cashback or 32,000 miles",
    "enTerms": "New customers must apply for the DBS Black World Mastercard via MoneyHero by 14 December 2026 to get a HK$1,500 Apple Store gift card with no spending required (submit the MoneyHero reward redemption form within 7 days); plus the bank welcome offer, choose one: HK$500 cashback on HK$5,000 cumulative retail spending within 3 months of new card issuance, or 8,000 / 12,000 / 30,000 miles on HK$8,000 / HK$20,000 / HK$60,000 spending; a further HK$100 or 2,000 miles for successfully applying for one Flexi Shopping instalment in the same period, and HK$50 InstaRedeem for downloading DBS Card+ via the designated MoneyHero link and applying through it. Download and register DBS Card+ and confirm the physical card.",
-   "welcomeCategory": "Travel"
+   "welcomeCategory": "Travel",
+   "enDiscountLabel": "HK$1,500 gift card + HK$650"
   },
   {
    "category": "Welcome",
@@ -32262,7 +32375,8 @@
    "welcome": true,
    "enTitle": "EarnMORE UnionPay Diamond welcome offer: up to HK$2,100 cash rewards",
    "enTerms": "New PrimeCredit customers must apply via MoneySmart: 3,000 SmartPoints (worth HK$300) and HK$300 cashback with no spending required, plus HK$1,800 cashback on HK$30,000 spending within the first 90 days after issuance (including up to an extra 2% cashback).",
-   "welcomeCategory": "Travel"
+   "welcomeCategory": "Travel",
+   "enDiscountLabel": "HK$2,100 cash reward"
   },
   {
    "category": "Welcome",
@@ -32283,7 +32397,8 @@
    "welcome": true,
    "enTitle": "WeWa welcome offer: up to HK$1,300 cash rewards",
    "enTerms": "New PrimeCredit customers must apply via MoneySmart by 31 December 2026: 3,000 SmartPoints (worth HK$300) on approval with no spending required; or choose the \"Earn HK$1,000 cashback\" option, with HK$1,000 cashback on HK$12,000 spending within the first 90 days after issuance.",
-   "welcomeCategory": "Entertainment"
+   "welcomeCategory": "Entertainment",
+   "enDiscountLabel": "HK$1,300 cash reward"
   },
   {
    "category": "Welcome",
@@ -32304,7 +32419,8 @@
    "welcome": true,
    "enTitle": "American Express Platinum welcome offer: up to HK$5,250 in statement-credit-equivalent rewards",
    "enTerms": "New American Express cardmembers must apply via MoneySmart between 1 and 20 December 2026: HK$3,000 statement credit on HK$60,000 spending within the first 6 months after approval, plus HK$50 for a single Octopus add-value of HK$600 or more within the first 3 months; a further 660,000 points (worth HK$2,200 in statement credit or 36,666 miles) for any eligible transaction in months 15–17.",
-   "welcomeCategory": "Travel"
+   "welcomeCategory": "Travel",
+   "enDiscountLabel": "Up to HK$5,250 in equivalent rewards"
   },
   {
    "category": "Welcome",
@@ -32325,7 +32441,8 @@
    "welcome": true,
    "enTitle": "American Express Explorer welcome offer: up to 26,000 miles plus HK$550 statement credit",
    "enTerms": "New American Express cardmembers must apply for the Explorer Credit Card via MoneySmart by 22 December 2026: make a first eligible transaction within the first 3 months after issuance (no minimum amount) for HK$500 statement credit, plus HK$50 for a single Octopus add-value of HK$600 or more; spend HK$8,000 in the first 3 months to earn 8,000 miles, and HK$30,000 in total for 468,000 points (equivalent to 26,000 miles).",
-   "welcomeCategory": "Travel"
+   "welcomeCategory": "Travel",
+   "enDiscountLabel": "Up to 26,000 miles + HK$550"
   },
   {
    "category": "Welcome",
@@ -32346,7 +32463,8 @@
    "welcome": true,
    "enTitle": "WeLab Bank account-opening welcome offer: up to HK$1,900 cash rewards",
    "enTerms": "New customers must open a WeLab Bank core account by 31 December 2026 using MoneySmart referral code \"MSTEAT\": after activating the Global Wallet debit card, HK$300 cash on HK$500 dining spend within 30 days, plus up to HK$1,600 total cashback on cumulative eligible dining spend of HK$15,000.",
-   "welcomeCategory": "Dining"
+   "welcomeCategory": "Dining",
+   "enDiscountLabel": "Up to HK$1,900 cash reward"
   },
   {
    "category": "Welcome",
@@ -32367,7 +32485,8 @@
    "welcome": true,
    "enTitle": "sim World Mastercard welcome offer: up to HK$1,750 cash rewards",
    "enTerms": "New customers must apply via MoneySmart by 20 December 2026: HK$1,000 cash on HK$100 spending within 30 days of approval, plus HK$50 for completing electronic identity verification within 3 hours of application; a further HK$700 cashback or Apple Store gift card on HK$8,000 spending within 90 days of issuance.",
-   "welcomeCategory": "Shopping"
+   "welcomeCategory": "Shopping",
+   "enDiscountLabel": "HK$1,750 cash reward"
   },
   {
    "category": "Welcome",
@@ -32388,7 +32507,8 @@
    "welcome": true,
    "enTitle": "Dah Sing ONE+ welcome offer: HK$500 cashback",
    "enTerms": "New Dah Sing credit card customers must successfully apply by 31 December 2026, then accumulate HK$5,000 in eligible spending and make at least 5 eligible transactions within the first 2 months after issuance to get HK$500 cashback.",
-   "welcomeCategory": "Dining"
+   "welcomeCategory": "Dining",
+   "enDiscountLabel": "HK$500 cashback"
   },
   {
    "category": "Welcome",
@@ -32409,7 +32529,8 @@
    "welcome": true,
    "enTitle": "BEA GOAL welcome offer: HK$500 cashback",
    "enTerms": "New customers must successfully apply for a BEA GOAL card by 13 January 2027, then confirm the new card and accumulate HK$5,000 in eligible spending within the first 3 months after issuance to get HK$500 cashback.",
-   "welcomeCategory": "Online"
+   "welcomeCategory": "Online",
+   "enDiscountLabel": "HK$500 cashback"
   },
   {
    "id": "hangseng-visa-tripcom-1360-2027",
@@ -32429,7 +32550,8 @@
    "district": "Online",
    "distanceKm": 0,
    "enTitle": "Hang Seng Visa Trip.com instant discount up to HK$1,360",
-   "enTerms": "From now until 5 January 2027, book designated travel products on Trip.com with a Hang Seng Visa credit card and enter the promo code: HK$180 off flight bookings of HK$2,000 or more (HASEFLIGHT180W), HK$180 off hotel bookings of HK$2,000 or more (HASEHOTEL180W), HK$200 off flight+hotel packages of HK$2,000 or more (HASEBUNDLE200W), HK$200 off tours of HK$4,000 or more / HK$400 off tours of HK$8,000 or more, and HK$200 off cruises of HK$4,000 or more, up to HK$1,360 off in total. Quotas refresh every Wednesday at 00:00, first come first served; payment must be a direct HKD card transaction, mobile payment tools do not qualify."
+   "enTerms": "From now until 5 January 2027, book designated travel products on Trip.com with a Hang Seng Visa credit card and enter the promo code: HK$180 off flight bookings of HK$2,000 or more (HASEFLIGHT180W), HK$180 off hotel bookings of HK$2,000 or more (HASEHOTEL180W), HK$200 off flight+hotel packages of HK$2,000 or more (HASEBUNDLE200W), HK$200 off tours of HK$4,000 or more / HK$400 off tours of HK$8,000 or more, and HK$200 off cruises of HK$4,000 or more, up to HK$1,360 off in total. Quotas refresh every Wednesday at 00:00, first come first served; payment must be a direct HKD card transaction, mobile payment tools do not qualify.",
+   "enDiscountLabel": "HK$180 off HK$2,000 flights/hotels"
   },
   {
    "id": "mastercard-tripcom-100-off-3000-2027",
@@ -32461,7 +32583,8 @@
    "district": "Online",
    "distanceKm": 0,
    "enTitle": "Mastercard Trip.com HK$100 off flights/hotels over HK$3,000",
-   "enTerms": "From now until 10 January 2027, book on Trip.com with a Mastercard issued in Hong Kong or Macau: HK$100 off flight bookings with a net fare of HK$3,000 or more with code MCFLIGHT (domestic flights within Mainland China excluded), and HK$100 off prepaid hotel bookings of HK$3,000 or more with code MCHOTEL; each offer can be enjoyed up to 4 times during the promotion period. Quotas refresh every Monday at 00:00, first come first served; HKD transactions only, not applicable to mobile payment tools such as Apple Pay/Google Pay or use with Trip Coins."
+   "enTerms": "From now until 10 January 2027, book on Trip.com with a Mastercard issued in Hong Kong or Macau: HK$100 off flight bookings with a net fare of HK$3,000 or more with code MCFLIGHT (domestic flights within Mainland China excluded), and HK$100 off prepaid hotel bookings of HK$3,000 or more with code MCHOTEL; each offer can be enjoyed up to 4 times during the promotion period. Quotas refresh every Monday at 00:00, first come first served; HKD transactions only, not applicable to mobile payment tools such as Apple Pay/Google Pay or use with Trip Coins.",
+   "enDiscountLabel": "HK$100 off HK$3,000 spend"
   },
   {
    "id": "bea-winter-spending-wow-2027",
@@ -32480,7 +32603,8 @@
    "district": "All districts",
    "distanceKm": 0,
    "enTitle": "BEA Credit Card Winter Spending WOW Rewards: up to 12.5X Bonus Points (5% rebate) on designated categories",
-   "enTerms": "Register first in the BEA Mall App with an eligible principal card (Offer 1 quota of 10,000, first-come first-served). The promotion runs from 2 November 2026 to 14 February 2027 in 3 phases, counting from the phase of registration. In each phase, accumulating HK$8,000 / HK$18,000 / HK$40,000 in eligible local and overseas retail spending (single transactions of HK$300 or more) earns an extra 7.5X (3%) / 10X (4%) / 12.5X (5%) Bonus Points on designated categories (flights / hotels / travel agents / overseas / home appliances or electronics / online shopping / online food delivery platforms), capped at 36,000 / 110,000 / 300,000 points per phase and 900,000 points in total. BEA GOAL cardholders receive rewards as cash rebate (HK$1 per 250 Bonus Points)."
+   "enTerms": "Register first in the BEA Mall App with an eligible principal card (Offer 1 quota of 10,000, first-come first-served). The promotion runs from 2 November 2026 to 14 February 2027 in 3 phases, counting from the phase of registration. In each phase, accumulating HK$8,000 / HK$18,000 / HK$40,000 in eligible local and overseas retail spending (single transactions of HK$300 or more) earns an extra 7.5X (3%) / 10X (4%) / 12.5X (5%) Bonus Points on designated categories (flights / hotels / travel agents / overseas / home appliances or electronics / online shopping / online food delivery platforms), capped at 36,000 / 110,000 / 300,000 points per phase and 900,000 points in total. BEA GOAL cardholders receive rewards as cash rebate (HK$1 per 250 Bonus Points).",
+   "enDiscountLabel": "Up to 5% rebate"
   },
   {
    "id": "dbs-cityplaza-christmas-550-2026",
@@ -32508,7 +32632,8 @@
      "lat": 22.286321,
      "lng": 114.21705
     }
-   ]
+   ],
+   "enDiscountLabel": "Up to HK$550 e-voucher"
   }
  ]
 }
