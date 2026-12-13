@@ -31993,23 +31993,23 @@
   },
   {
    "category": "Welcome",
-   "discountLabel": "高達40,000里",
+   "discountLabel": "HK$1,400＋高達40,000里",
    "distanceKm": 0,
    "district": "Online",
    "eligibleCardIds": [
     "sc-cathay-mastercard"
    ],
-   "expiry": "2027-01-17",
+   "expiry": "2026-12-31",
    "id": "welcome-sc-cathay-mastercard",
-   "lastVerified": "2026-12-11",
+   "lastVerified": "2026-12-13",
    "merchant": "渣打銀行",
-   "sourceUrl": "https://av.sc.com/hk/content/docs/hk-cc-tncs-downloadnow.pdf",
-   "terms": "全新渣打信用卡客戶經渣打網頁申請，發卡後首2個月內累積合資格簽賬滿HK$5,000獲10,000里、滿HK$40,000獲20,000里、滿HK$110,000獲40,000里。過去6個月內曾取消渣打或MANHATTAN信用卡主卡者不合資格。",
-   "title": "渣打國泰Mastercard迎新：高達40,000「亞洲萬里通」里數",
-   "valueScore": 4000,
+   "sourceUrl": "https://www.hongkongcard.com/cards/content/heavy-spending-credit-cards",
+   "terms": "2026年12月11日至31日經HongKongCard申請渣打國泰Mastercard，申請時輸入推廣碼「HKRHKC500」並選「里數迎新禮遇」，免簽賬享HK$1,400現金（由cc.points轉換，經轉數快FPS存入）或Apple Gift Card；另全新渣打信用卡客戶於發卡後首2個月內累積合資格簽賬滿HK$5,000獲10,000里、滿HK$40,000獲20,000里、滿HK$110,000獲40,000「亞洲萬里通」里數。過去6個月內曾取消渣打或MANHATTAN信用卡主卡者不合資格。",
+   "title": "渣打國泰Mastercard迎新：HK$1,400現金＋高達40,000里",
+   "valueScore": 5400,
    "welcome": true,
-   "enTitle": "Standard Chartered Cathay Mastercard welcome offer: up to 40,000 Asia Miles",
-   "enTerms": "New Standard Chartered credit card customers who apply via the Standard Chartered website get 10,000 miles on HK$5,000, 20,000 miles on HK$40,000, or 40,000 miles on HK$110,000 cumulative eligible spending within the first 2 months after issuance. Customers who cancelled a Standard Chartered or MANHATTAN credit card principal card in the past 6 months are not eligible.",
+   "enTitle": "Standard Chartered Cathay Mastercard welcome offer: HK$1,400 cash plus up to 40,000 miles",
+   "enTerms": "Apply for the Standard Chartered Cathay Mastercard via HongKongCard from 11 to 31 December 2026, enter promo code \"HKRHKC500\" and choose the miles welcome offer to get HK$1,400 cash (converted from cc.points, paid via FPS) or an Apple Gift Card with no spending required; plus new Standard Chartered credit card customers get 10,000 miles on HK$5,000, 20,000 miles on HK$40,000, or 40,000 Asia Miles on HK$110,000 cumulative eligible spending within the first 2 months after issuance. Customers who cancelled a Standard Chartered or MANHATTAN credit card principal card in the past 6 months are not eligible.",
    "welcomeCategory": "Dining"
   },
   {
@@ -32035,7 +32035,7 @@
   },
   {
    "category": "Welcome",
-   "discountLabel": "HK$1,700 現金",
+   "discountLabel": "高達HK$3,000 現金",
    "distanceKm": 0,
    "district": "Online",
    "eligibleCardIds": [
@@ -32043,20 +32043,20 @@
    ],
    "expiry": "2026-12-14",
    "id": "welcome-mox-cashback-moneysmart",
-   "lastVerified": "2026-12-11",
+   "lastVerified": "2026-12-13",
    "merchant": "Mox",
    "sourceUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/ctp-hk-cc-hotpick-ms",
-   "terms": "Mox全新客戶須經MoneySmart以邀請碼MOXFLASHMS3開戶及獲批信用卡，批卡免簽賬送HK$500現金，批卡後30日內簽賬滿HK$2,000再送HK$1,200現金。須於2027年3月31日或之前提交MoneySmart獎賞換領表格。",
-   "title": "Mox信用卡（CashBack）迎新高達HK$1,700現金",
-   "valueScore": 1700,
+   "terms": "Mox全新客戶須於2026年12月8日至14日經MoneySmart以指定邀請碼開戶及獲批信用卡：批卡免簽賬送HK$500現金；以MOXFLASHMS3於批卡後30日內簽賬滿HK$2,000再送HK$1,200現金，或以MOXPHONEMS簽賬滿HK$9,000再送HK$2,000現金；開戶後7日內存入HK$50,000並維持30日另享HK$500現金回贈。須於2027年3月31日或之前提交MoneySmart獎賞換領表格。",
+   "title": "Mox信用卡（CashBack）迎新高達HK$3,000現金",
+   "valueScore": 3000,
    "welcome": true,
-   "enTitle": "Mox Card (CashBack) welcome offer: up to HK$1,700 cash",
-   "enTerms": "New Mox customers must open an account via MoneySmart with invitation code MOXFLASHMS3 and get their card approved: HK$500 cash on approval with no spending required, plus a further HK$1,200 cash on HK$2,000 spending within 30 days of approval. The MoneySmart reward redemption form must be submitted by 31 March 2027.",
+   "enTitle": "Mox Card (CashBack) welcome offer: up to HK$3,000 cash",
+   "enTerms": "New Mox customers must open an account via MoneySmart with a designated invitation code and get their card approved between 8 and 14 December 2026: HK$500 cash on approval with no spending required; a further HK$1,200 cash on HK$2,000 spending within 30 days of approval with MOXFLASHMS3, or HK$2,000 cash on HK$9,000 spending with MOXPHONEMS; plus HK$500 cashback for depositing HK$50,000 within 7 days of account opening and keeping it for 30 days. The MoneySmart reward redemption form must be submitted by 31 March 2027.",
    "welcomeCategory": "Shopping"
   },
   {
    "category": "Welcome",
-   "discountLabel": "HK$1,700 現金",
+   "discountLabel": "高達HK$3,000 現金",
    "distanceKm": 0,
    "district": "Online",
    "eligibleCardIds": [
@@ -32064,15 +32064,15 @@
    ],
    "expiry": "2026-12-14",
    "id": "welcome-mox-asia-miles-moneysmart",
-   "lastVerified": "2026-12-11",
+   "lastVerified": "2026-12-13",
    "merchant": "Mox",
    "sourceUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/mox-credit-card?affiliate_id=31",
-   "terms": "Mox全新客戶須經MoneySmart以邀請碼MOXFLASHMS3開戶及獲批信用卡，批卡免簽賬送HK$500現金，批卡後30日內簽賬滿HK$2,000再送HK$1,200現金。須於2027年3月31日或之前提交MoneySmart獎賞換領表格。",
-   "title": "Mox信用卡（亞洲萬里通）迎新高達HK$1,700現金",
-   "valueScore": 1700,
+   "terms": "Mox全新客戶須於2026年12月8日至14日經MoneySmart以指定邀請碼開戶及獲批信用卡：批卡免簽賬送HK$500現金；以MOXFLASHMS3於批卡後30日內簽賬滿HK$2,000再送HK$1,200現金，或以MOXPHONEMS簽賬滿HK$9,000再送HK$2,000現金；開戶後7日內存入HK$50,000並維持30日另享HK$500現金回贈。須於2027年3月31日或之前提交MoneySmart獎賞換領表格。",
+   "title": "Mox信用卡（亞洲萬里通）迎新高達HK$3,000現金",
+   "valueScore": 3000,
    "welcome": true,
-   "enTitle": "Mox Card (Asia Miles) welcome offer: up to HK$1,700 cash",
-   "enTerms": "New Mox customers must open an account via MoneySmart with invitation code MOXFLASHMS3 and get their card approved: HK$500 cash on approval with no spending required, plus a further HK$1,200 cash on HK$2,000 spending within 30 days of approval. The MoneySmart reward redemption form must be submitted by 31 March 2027.",
+   "enTitle": "Mox Card (Asia Miles) welcome offer: up to HK$3,000 cash",
+   "enTerms": "New Mox customers must open an account via MoneySmart with a designated invitation code and get their card approved between 8 and 14 December 2026: HK$500 cash on approval with no spending required; a further HK$1,200 cash on HK$2,000 spending within 30 days of approval with MOXFLASHMS3, or HK$2,000 cash on HK$9,000 spending with MOXPHONEMS; plus HK$500 cashback for depositing HK$50,000 within 7 days of account opening and keeping it for 30 days. The MoneySmart reward redemption form must be submitted by 31 March 2027.",
    "welcomeCategory": "Online"
   },
   {
@@ -32119,7 +32119,7 @@
   },
   {
    "category": "Welcome",
-   "discountLabel": "140,000 yuu積分（約HK$700）",
+   "discountLabel": "HK$900＋140,000 yuu積分",
    "distanceKm": 0,
    "district": "Online",
    "eligibleCardIds": [
@@ -32127,15 +32127,15 @@
    ],
    "expiry": "2026-12-31",
    "id": "welcome-hangseng-enjoy",
-   "lastVerified": "2026-12-11",
+   "lastVerified": "2026-12-13",
    "merchant": "恒生銀行",
-   "sourceUrl": "https://www.hangseng.com/content/dam/hase/rwd/personal/cards/pdfs/enjoy_feature.pdf",
-   "terms": "全新信用卡客戶須於推廣期內申請並獲批，發卡後60日內綁定enJoy卡至yuu獎賞計劃及累積合資格零售簽賬滿HK$5,000，可享140,000 yuu積分（現有客戶60,000積分）。",
-   "title": "恒生enJoy迎新140,000 yuu積分",
-   "valueScore": 700,
+   "sourceUrl": "https://www.mrmiles.hk/welcome-offer/",
+   "terms": "2026年12月1日至31日經指定連結（里先生等）申請恒生enJoy卡：全新信用卡客戶批卡後30日內合資格零售簽賬滿HK$200，額外享HK$900 Apple Gift Card／超市禮券（現有客戶HK$400，須填表）；另發卡後60日內綁定enJoy卡至yuu獎賞計劃及累積合資格零售簽賬滿HK$5,000，全新客戶可享140,000 yuu積分（約HK$700，現有客戶60,000積分）。",
+   "title": "恒生enJoy迎新：HK$900禮品卡＋140,000 yuu積分",
+   "valueScore": 1600,
    "welcome": true,
-   "enTitle": "Hang Seng enJoy welcome offer: 140,000 yuu points",
-   "enTerms": "New credit card customers must apply and be approved during the promotion period, link their enJoy card to the yuu Rewards Programme and accumulate HK$5,000 in eligible retail spending within 60 days of issuance to get 140,000 yuu points (existing customers get 60,000 points).",
+   "enTitle": "Hang Seng enJoy welcome offer: HK$900 gift card plus 140,000 yuu points",
+   "enTerms": "Apply for the Hang Seng enJoy card via a designated link (such as Mr Miles) from 1 to 31 December 2026: new credit card customers who accumulate HK$200 in eligible retail spending within 30 days of approval get an extra HK$900 Apple Gift Card / supermarket voucher (existing customers HK$400; form required); plus, by linking the enJoy card to the yuu Rewards Programme and accumulating HK$5,000 in eligible retail spending within 60 days of issuance, new customers get 140,000 yuu points (worth about HK$700; existing customers 60,000 points).",
    "welcomeCategory": "Dining"
   },
   {
@@ -32203,44 +32203,44 @@
   },
   {
    "category": "Welcome",
-   "discountLabel": "HK$600 現金回贈",
+   "discountLabel": "HK$1,500禮品卡＋HK$650",
    "distanceKm": 0,
    "district": "Online",
    "eligibleCardIds": [
     "dbs-eminent"
    ],
-   "expiry": "2027-01-06",
+   "expiry": "2026-12-14",
    "id": "welcome-dbs-eminent",
-   "lastVerified": "2026-12-11",
+   "lastVerified": "2026-12-13",
    "merchant": "DBS星展銀行",
-   "sourceUrl": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-en26Q4.pdf?source=external",
-   "terms": "全新客戶於新卡發出後3個月內累積零售簽賬滿HK$5,000享HK$500現金回贈，期內成功申請一次Flexi Shopping分期再享HK$100。須下載及登記DBS Card+並確認實體卡。",
-   "title": "DBS Eminent迎新高達HK$600現金回贈",
-   "valueScore": 600,
+   "sourceUrl": "https://www.moneyhero.com.hk/zh/credit-card/provider/DBS",
+   "terms": "全新客戶須於2026年12月14日或之前經MoneyHero申請DBS Eminent Card，免簽賬享HK$1,500 Apple Store禮品卡（須於7日內填寫MoneyHero獎賞換領表格）；另銀行迎新：新卡發出後3個月內累積零售簽賬滿HK$5,000享HK$500現金回贈，期內成功申請一次Flexi Shopping分期再享HK$100，經MoneyHero指定連結下載DBS Card+並申請另享HK$50「一扣即享」。須下載及登記DBS Card+並確認實體卡。",
+   "title": "DBS Eminent迎新：HK$1,500 Apple禮品卡＋高達HK$650回贈",
+   "valueScore": 2150,
    "welcome": true,
-   "enTitle": "DBS Eminent welcome offer: up to HK$600 cashback",
-   "enTerms": "New customers get HK$500 cashback on HK$5,000 cumulative retail spending within 3 months of new card issuance, plus a further HK$100 for successfully applying for one Flexi Shopping instalment in the same period. Download and register DBS Card+ and confirm the physical card.",
+   "enTitle": "DBS Eminent welcome offer: HK$1,500 Apple gift card plus up to HK$650 cashback",
+   "enTerms": "New customers must apply for the DBS Eminent Card via MoneyHero by 14 December 2026 to get a HK$1,500 Apple Store gift card with no spending required (submit the MoneyHero reward redemption form within 7 days); plus the bank welcome offer: HK$500 cashback on HK$5,000 cumulative retail spending within 3 months of new card issuance, a further HK$100 for successfully applying for one Flexi Shopping instalment in the same period, and HK$50 InstaRedeem for downloading DBS Card+ via the designated MoneyHero link and applying through it. Download and register DBS Card+ and confirm the physical card.",
    "welcomeCategory": "Shopping"
   },
   {
    "category": "Welcome",
-   "discountLabel": "HK$600 現金回贈",
+   "discountLabel": "HK$1,500禮品卡＋HK$650",
    "distanceKm": 0,
    "district": "Online",
    "eligibleCardIds": [
     "dbs-black"
    ],
-   "expiry": "2027-01-06",
+   "expiry": "2026-12-14",
    "id": "welcome-dbs-black",
-   "lastVerified": "2026-12-11",
+   "lastVerified": "2026-12-13",
    "merchant": "DBS星展銀行",
-   "sourceUrl": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-en26Q4.pdf?source=external",
-   "terms": "全新客戶二選一：新卡發出後3個月內累積零售簽賬滿HK$5,000享HK$500現金回贈，或簽賬滿HK$8,000／HK$20,000／HK$60,000享8,000／12,000／30,000里；期內成功申請一次Flexi Shopping分期再享HK$100或2,000里。須下載及登記DBS Card+並確認實體卡。",
-   "title": "DBS Black迎新高達HK$600現金回贈或32,000里",
-   "valueScore": 600,
+   "sourceUrl": "https://www.moneyhero.com.hk/zh/credit-card/provider/DBS",
+   "terms": "全新客戶須於2026年12月14日或之前經MoneyHero申請DBS Black World Mastercard，免簽賬享HK$1,500 Apple Store禮品卡（須於7日內填寫MoneyHero獎賞換領表格）；另銀行迎新二選一：新卡發出後3個月內累積零售簽賬滿HK$5,000享HK$500現金回贈，或簽賬滿HK$8,000／HK$20,000／HK$60,000享8,000／12,000／30,000里；期內成功申請一次Flexi Shopping分期再享HK$100或2,000里，經MoneyHero指定連結下載DBS Card+並申請另享HK$50「一扣即享」。須下載及登記DBS Card+並確認實體卡。",
+   "title": "DBS Black迎新：HK$1,500 Apple禮品卡＋高達HK$650回贈或32,000里",
+   "valueScore": 2150,
    "welcome": true,
-   "enTitle": "DBS Black welcome offer: up to HK$600 cashback or 32,000 miles",
-   "enTerms": "New customers choose one of two options: HK$500 cashback on HK$5,000 cumulative retail spending within 3 months of new card issuance, or 8,000 / 12,000 / 30,000 miles on HK$8,000 / HK$20,000 / HK$60,000 spending; a further HK$100 or 2,000 miles for successfully applying for one Flexi Shopping instalment in the same period. Download and register DBS Card+ and confirm the physical card.",
+   "enTitle": "DBS Black welcome offer: HK$1,500 Apple gift card plus up to HK$650 cashback or 32,000 miles",
+   "enTerms": "New customers must apply for the DBS Black World Mastercard via MoneyHero by 14 December 2026 to get a HK$1,500 Apple Store gift card with no spending required (submit the MoneyHero reward redemption form within 7 days); plus the bank welcome offer, choose one: HK$500 cashback on HK$5,000 cumulative retail spending within 3 months of new card issuance, or 8,000 / 12,000 / 30,000 miles on HK$8,000 / HK$20,000 / HK$60,000 spending; a further HK$100 or 2,000 miles for successfully applying for one Flexi Shopping instalment in the same period, and HK$50 InstaRedeem for downloading DBS Card+ via the designated MoneyHero link and applying through it. Download and register DBS Card+ and confirm the physical card.",
    "welcomeCategory": "Travel"
   },
   {
@@ -32308,23 +32308,23 @@
   },
   {
    "category": "Welcome",
-   "discountLabel": "高達26,000 里 + HK$50",
+   "discountLabel": "高達26,000里＋HK$550",
    "distanceKm": 0,
    "district": "Online",
    "eligibleCardIds": [
     "amex-explorer"
    ],
-   "expiry": "2026-12-31",
+   "expiry": "2026-12-22",
    "id": "welcome-amex-explorer-miles",
-   "lastVerified": "2026-12-11",
+   "lastVerified": "2026-12-13",
    "merchant": "美國運通",
-   "sourceUrl": "https://www.americanexpress.com/content/dam/amex/hk/ch/campaigns/explorer-credit-card/Explorer_BAUWelcomeOffer_TnC_CH.pdf?ref=jetsohk101.com",
-   "terms": "全新美國運通卡會員須經網上指定連結於2026年12月31日或之前申請，批卡後首3個月本地簽賬滿HK$8,000及累積簽賬滿HK$30,000並登記本地簽賬賞計劃，可享高達26,000里；首3個月八達通單一增值滿HK$600再送HK$50簽賬回贈。",
-   "title": "美國運通Explorer信用卡迎新高達26,000里",
-   "valueScore": 1610,
+   "sourceUrl": "https://www.moneysmart.hk/zh-hk/credit-cards?category_slug=online-shopping",
+   "terms": "全新美國運通卡會員須於2026年12月22日或之前經MoneySmart申請Explorer信用卡：發卡後首3個月完成首筆合資格簽賬（不設最低金額）享HK$500簽賬回贈，八達通單一增值滿HK$600再送HK$50；首3個月簽賬滿HK$8,000賺8,000里，累積簽賬滿HK$30,000享468,000積分（相當於26,000里）。",
+   "title": "美國運通Explorer迎新：高達26,000里＋HK$550簽賬回贈",
+   "valueScore": 2110,
    "welcome": true,
-   "enTitle": "American Express Explorer welcome offer: up to 26,000 miles",
-   "enTerms": "New American Express cardmembers must apply via the designated online link by 31 December 2026, then spend HK$8,000 locally and HK$30,000 in total within the first 3 months after approval and register for the Local Spend Rewards programme to get up to 26,000 miles; a single Octopus add-value of HK$600 or more within the first 3 months earns a further HK$50 statement credit.",
+   "enTitle": "American Express Explorer welcome offer: up to 26,000 miles plus HK$550 statement credit",
+   "enTerms": "New American Express cardmembers must apply for the Explorer Credit Card via MoneySmart by 22 December 2026: make a first eligible transaction within the first 3 months after issuance (no minimum amount) for HK$500 statement credit, plus HK$50 for a single Octopus add-value of HK$600 or more; spend HK$8,000 in the first 3 months to earn 8,000 miles, and HK$30,000 in total for 468,000 points (equivalent to 26,000 miles).",
    "welcomeCategory": "Travel"
   },
   {
@@ -32462,6 +32462,53 @@
    "distanceKm": 0,
    "enTitle": "Mastercard Trip.com HK$100 off flights/hotels over HK$3,000",
    "enTerms": "From now until 10 January 2027, book on Trip.com with a Mastercard issued in Hong Kong or Macau: HK$100 off flight bookings with a net fare of HK$3,000 or more with code MCFLIGHT (domestic flights within Mainland China excluded), and HK$100 off prepaid hotel bookings of HK$3,000 or more with code MCHOTEL; each offer can be enjoyed up to 4 times during the promotion period. Quotas refresh every Monday at 00:00, first come first served; HKD transactions only, not applicable to mobile payment tools such as Apple Pay/Google Pay or use with Trip Coins."
+  },
+  {
+   "id": "bea-winter-spending-wow-2027",
+   "title": "東亞信用卡冬日消費激賞：指定類別高達12.5X獎分（5%回贈）",
+   "merchant": "東亞銀行 BEA",
+   "category": "Shopping",
+   "eligibleCardIds": [
+    "bea-goal"
+   ],
+   "discountLabel": "高達5%回贈",
+   "valueScore": 5,
+   "expiry": "2027-02-14",
+   "terms": "須先登入BEA Mall App以合資格主卡成功登記（優惠1名額10,000個，先到先得），推廣期2026年11月2日至2027年2月14日分3階段（12月、1月至2月14日為現階段），由登記階段起計。每階段累積合資格本地及海外零售簽賬（單一簽賬須滿HK$300）滿HK$8,000／HK$18,000／HK$40,000，指定類別（機票／酒店／旅行社／海外／家電或電子產品／網上購物／網上外賣平台）簽賬可享額外7.5X（3%）／10X（4%）／12.5X（5%）獎分，每階段上限36,000／110,000／300,000獎分，全期最高900,000獎分。BEA GOAL持卡人獎賞以現金回贈發放（每250獎分等於HK$1）。",
+   "sourceUrl": "https://www.hkbea.com/pdf/Usage/Spending/2026NovDec/spend-tnc-en.pdf",
+   "lastVerified": "2026-12-13",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "BEA Credit Card Winter Spending WOW Rewards: up to 12.5X Bonus Points (5% rebate) on designated categories",
+   "enTerms": "Register first in the BEA Mall App with an eligible principal card (Offer 1 quota of 10,000, first-come first-served). The promotion runs from 2 November 2026 to 14 February 2027 in 3 phases, counting from the phase of registration. In each phase, accumulating HK$8,000 / HK$18,000 / HK$40,000 in eligible local and overseas retail spending (single transactions of HK$300 or more) earns an extra 7.5X (3%) / 10X (4%) / 12.5X (5%) Bonus Points on designated categories (flights / hotels / travel agents / overseas / home appliances or electronics / online shopping / online food delivery platforms), capped at 36,000 / 110,000 / 300,000 points per phase and 900,000 points in total. BEA GOAL cardholders receive rewards as cash rebate (HK$1 per 250 Bonus Points)."
+  },
+  {
+   "id": "dbs-cityplaza-christmas-550-2026",
+   "title": "DBS信用卡太古城中心聖誕消費賞：高達HK$550電子禮券",
+   "merchant": "太古城中心 Cityplaza",
+   "category": "Shopping",
+   "eligibleCardIds": [
+    "dbs-eminent",
+    "dbs-black"
+   ],
+   "discountLabel": "高達HK$550電子禮券",
+   "valueScore": 6.9,
+   "expiry": "2026-12-26",
+   "terms": "推廣期至2026年12月26日。LIVE+會員於太古城中心、太古城及太古坊指定商戶以DBS信用卡（不包括商務卡）同日累積消費滿HK$1,800（最多兩張HK$100或以上同日收據）可換HK$150太古城中心商場電子禮券（包括DBS額外HK$50）；滿HK$8,000可換HK$550電子禮券（包括DBS額外HK$250）及爆谷Baby Sheep毛絨袋及鎖匙扣套裝。每位會員每日每項獎賞最多換領一次，須於消費當日起計14日內（12月13日至26日收據須於12月26日晚上9時前）到太古城中心2樓LIVE+服務處登記換領，名額有限，先到先得。電子錢包付款只接受Apple Pay、Google Pay及Samsung Pay。",
+   "sourceUrl": "https://www.cityplaza.com/zh-hk/whatshot/promotions/2026/christmas-shopping-rewards",
+   "lastVerified": "2026-12-13",
+   "district": "Eastern",
+   "distanceKm": 0,
+   "enTitle": "DBS Credit Card Cityplaza Christmas Shopping Rewards: up to HK$550 e-vouchers",
+   "enTerms": "Promotion runs until 26 December 2026. LIVE+ members who spend with a DBS credit card (excluding corporate cards) at designated merchants in Cityplaza, Taikoo Shing and Taikoo Place can redeem HK$150 in Cityplaza mall e-vouchers (including an extra HK$50 for DBS) on HK$1,800 same-day cumulative spending (up to two same-day receipts of HK$100 or more), or HK$550 in e-vouchers (including an extra HK$250 for DBS) plus a Baby Sheep plush bag and keychain set on HK$8,000. Each member may redeem each reward once per day; register at the LIVE+ Concierge on 2/F Cityplaza within 14 days of spending (receipts issued from 13 to 26 December must be registered by 9pm on 26 December), while stocks last. E-wallet payments are accepted only via Apple Pay, Google Pay and Samsung Pay.",
+   "locations": [
+    {
+     "name": "太古城中心",
+     "district": "Eastern",
+     "lat": 22.286321,
+     "lng": 114.21705
+    }
+   ]
   }
  ]
 }
