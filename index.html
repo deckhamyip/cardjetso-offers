@@ -5,46 +5,168 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CardJetso 卡著數 — 香港信用卡優惠</title>
 <style>
+*{box-sizing:border-box}
 body{font-family:system-ui,-apple-system,"PingFang HK",sans-serif;margin:0;background:#f6f7f9;color:#1c2430}
-header{background:#0e7c86;color:#fff;padding:28px 20px}
+header{background:#0e7c86;color:#fff;padding:24px 20px 16px}
 header h1{margin:0;font-size:28px} header p{margin:6px 0 0;opacity:.9}
+#langBtn{margin-top:10px;padding:6px 14px;border:0;border-radius:999px;cursor:pointer;background:#fff;color:#0e7c86;font-weight:600}
+nav.tabs{position:sticky;top:0;background:#fff;display:flex;gap:4px;padding:8px 10px;box-shadow:0 1px 4px rgba(0,0,0,.08);overflow-x:auto;z-index:5}
+nav.tabs button{flex:1;min-width:92px;padding:10px 6px;border:0;border-radius:10px;background:#eef1f4;cursor:pointer;font-size:15px;font-weight:600;color:#344054}
+nav.tabs button.active{color:#fff}
 main{max-width:860px;margin:0 auto;padding:16px}
-input{width:100%;padding:12px;border:1px solid #d5dbe3;border-radius:10px;font-size:16px;box-sizing:border-box}
-.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
-.badge{display:inline-block;background:#e4572e;color:#fff;border-radius:999px;padding:2px 10px;font-size:13px}
+input[type=search]{width:100%;padding:12px;border:1px solid #d5dbe3;border-radius:10px;font-size:16px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.chips button{padding:6px 12px;border:1px solid #d5dbe3;border-radius:999px;background:#fff;cursor:pointer;font-size:14px}
+.chips button.active{background:#0e7c86;color:#fff;border-color:#0e7c86}
+.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 1px 4px rgba(0,0,0,.06);position:relative}
+.card h3{margin:8px 36px 4px 0}
+.badge{display:inline-block;background:#e4572e;color:#fff;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
+.citywide{background:#0e7c86;margin-left:6px}
 .meta{color:#667085;font-size:14px} a{color:#0e7c86}
+.saveBtn{position:absolute;top:12px;right:12px;border:0;background:none;font-size:22px;cursor:pointer;color:#b0b7c3;line-height:1}
+.saveBtn.on{color:#8e44ad}
+.elig{margin-top:8px;display:flex;gap:4px;flex-wrap:wrap}
+.elig span{font-size:12px;color:#fff;border-radius:6px;padding:2px 7px}
+h2.section{font-size:18px;margin:22px 0 4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.creditcard{border-radius:14px;padding:16px;color:#fff;cursor:pointer;opacity:.45;min-height:96px}
+.creditcard.held{opacity:1;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.creditcard .bank{font-size:13px;opacity:.9}
+.creditcard .name{font-size:17px;font-weight:700;margin-top:4px}
+.creditcard .tick{float:right;font-size:20px}
+.bigBtn{padding:12px 20px;border:0;border-radius:10px;background:#2e9e5b;color:#fff;font-size:16px;font-weight:600;cursor:pointer}
+.note{color:#667085}
+footer{text-align:center;padding:24px;font-size:14px}
 </style>
 </head>
 <body>
 <header><h1>CardJetso 卡著數</h1><p id="tagline">香港信用卡優惠，每日更新</p>
-<button id="langBtn" style="margin-top:10px;padding:6px 14px;border:0;border-radius:999px;cursor:pointer">English</button></header>
-<main>
-<input id="q" type="search" placeholder="搜尋商戶或優惠…">
-<div id="list">載入中…</div>
-</main>
+<button id="langBtn">English</button></header>
+<nav class="tabs" id="tabs"></nav>
+<main><div id="content">載入中…</div></main>
+<footer><a href="/privacy">Privacy Policy 私隱政策</a> · <a href="/support">Support 支援</a></footer>
 <script>
 const FEED='https://raw.githubusercontent.com/deckhamyip/cardjetso-offers/main/offers.json';
-let offers=[];let lang='zh';const MERCHANT_EN={"渣打銀行": "Standard Chartered", "美國運通": "American Express", "滙豐銀行": "HSBC", "恒生銀行": "Hang Seng Bank", "中銀香港": "Bank of China (Hong Kong)", "花旗銀行": "Citibank", "大新銀行": "Dah Sing Bank", "東亞銀行": "BEA", "東亞銀行 BEA": "BEA", "DBS星展銀行": "DBS Bank", "匯立銀行 WeLab Bank": "WeLab Bank", "安信信貸": "PrimeCredit", "麥當勞": "McDonald's", "必勝客 Pizza Hut": "Pizza Hut", "星巴克Starbucks": "Starbucks", "萬寧 Mannings": "Mannings", "豐澤": "Fortress", "奇華餅家": "Kee Wah Bakery", "英皇戲院": "Emperor Cinemas", "崇光百貨 SOGO": "SOGO", "百佳 / 屈臣氏": "ParknShop / Watsons", "惠康 / Market Place": "Wellcome / Market Place", "中原電器": "Chung Yuen Electrical", "百老匯 Broadway": "Broadway", "三星 Samsung": "Samsung", "Xiaomi 小米": "Xiaomi", "OK便利店": "Circle K", "置地廣場": "LANDMARK", "置地廣場指定餐廳": "LANDMARK restaurants", "太古城中心 Cityplaza": "Cityplaza", "冒險樂園 Jumping Gym": "Jumping Gym", "魚一壽司／Wooo": "Uoichi Sushi / Wooo", "龍豐集團 Lung Fung": "Lung Fung Group", "壽司郎、譚仔、Suica等指定商戶": "Sushiro, TamJai, Suica & more", "KFC肯德基": "KFC", "Adidas、松本清香港、PUMA、Fila、東京生活館": "Adidas, Matsumoto Kiyoshi, PUMA, Fila & more", "adidas香港網站": "adidas Hong Kong online", "大眾點評 Dianping": "Dianping", "JR EAST東日本旅客鐵道（SUICA）": "JR East (Suica)", "sim（亞洲聯合財務）": "sim (UA Finance)", "八達通自動增值": "Octopus Automatic Add Value", "任何商戶（手機支付）": "Any merchant (mobile payment)", "任何零售商戶": "Any retail merchant", "本地餐飲商戶": "Local dining merchants", "本地餐廳食肆": "Local restaurants", "本地及海外餐廳": "Local & overseas restaurants", "海外商戶": "Overseas merchants", "海外實體商戶": "Overseas in-store merchants", "海外簽賬": "Overseas spending", "外幣簽賬": "Foreign currency spending", "內地及海外簽賬": "Mainland & overseas spending", "本地港幣簽賬": "Local HKD spending", "網上購物": "Online shopping", "網上及海外簽賬": "Online & overseas spending", "本地餐飲 / 網上 / 旅遊": "Local dining / online / travel", "本地餐飲及網上簽賬": "Local dining & online spending", "旅遊 / 交通 / 娛樂 / 網購": "Travel / transport / entertainment / online shopping", "中國內地餐飲商戶": "Mainland China dining merchants", "國泰夥伴餐廳": "Cathay partner restaurants", "實體店合資格本地餐飲": "Eligible in-store local dining", "實體店合資格海外簽賬": "Eligible in-store overseas spending", "Chill指定商戶": "Chill designated merchants", "DiningCity指定餐廳": "DiningCity restaurants", "指定網上商戶": "Designated online merchants", "指定訂閱服務平台": "Designated subscription platforms", "指定玩樂類別商戶": "Designated entertainment merchants", "指定商戶（包括百佳、惠康、Market Place、一田、AEON、屈臣氏等）": "Designated merchants (ParknShop, Wellcome, Market Place, YATA, AEON, Watsons & more)", "指定電訊商（中國移動香港、CSL、SmarTone、3香港、1O1O等）": "Designated telecoms (CMHK, CSL, SmarTone, 3HK, 1O1O & more)", "指定本地主題公園、卡拉OK、電影院及售票網絡": "Designated theme parks, karaoke, cinemas & ticketing", "指定旅遊商戶及指定日常消費商戶": "Designated travel & everyday merchants", "指定餐飲／健身中心／運動服飾／醫療服務商戶": "Designated dining / gym / sportswear / medical merchants", "香港百佳（百佳超級市場、TASTE、FUSION、INTERNATIONAL、food le parc、GOURMET、GREAT FOOD HALL、便利佳、百佳網店）": "PARKnSHOP (TASTE, FUSION & more)", "香港美利酒店（Garden Lounge、Popinjays、The Tai Pan、Murray Lane）": "The Murray, Hong Kong", "香港賽馬會Citi貴賓廂房（跑馬地及沙田馬場）": "HKJC Citi boxes (Happy Valley & Sha Tin)", "香港黃金海岸酒店聆渢咖啡廳": "Gold Coast Hotel Café Lagoon", "運動家、C.P.U.、Runderful及旗下指定品牌專門店": "Sportshouse, C.P.U., Runderful & more", "百老匯院線、Premiere Cinemas、PALACE、MOViE MOViE、B+ cinema、My Cinema": "Broadway Circuit & partner cinemas"};
-function render(){
-  const q=document.getElementById('q').value.trim().toLowerCase();
-  const today=new Date().toISOString().slice(0,10);
-  const rows=offers.filter(o=>o.expiry>=today&&(!q||(o.title+(o.enTitle||'')+o.merchant).toLowerCase().includes(q)))
-    .sort((a,b)=>b.valueScore-a.valueScore)
-    .map(o=>`<div class="card"><span class="badge">${lang==='en'&&o.enDiscountLabel?o.enDiscountLabel:o.discountLabel}</span>
-      <h3>${lang==='en'&&o.enTitle?o.enTitle:o.title}</h3><div class="meta">${lang==='en'?(MERCHANT_EN[o.merchant]||o.merchant):o.merchant} · ${lang==='en'?'Until':'至'} ${o.expiry}</div>
-      <p>${lang==='en'&&o.enTerms?o.enTerms:o.terms}</p><a href="${o.sourceUrl}" target="_blank" rel="noopener"">${lang==='en'?'Offer source':'優惠來源'}</a></div>`).join('');
-  document.getElementById('list').innerHTML=rows||'<p>冇符合嘅優惠。</p>';
+const MERCHANT_EN={"渣打銀行": "Standard Chartered", "美國運通": "American Express", "滙豐銀行": "HSBC", "恒生銀行": "Hang Seng Bank", "中銀香港": "Bank of China (Hong Kong)", "花旗銀行": "Citibank", "大新銀行": "Dah Sing Bank", "東亞銀行": "BEA", "東亞銀行 BEA": "BEA", "DBS星展銀行": "DBS Bank", "匯立銀行 WeLab Bank": "WeLab Bank", "安信信貸": "PrimeCredit", "麥當勞": "McDonald's", "必勝客 Pizza Hut": "Pizza Hut", "星巴克Starbucks": "Starbucks", "萬寧 Mannings": "Mannings", "豐澤": "Fortress", "奇華餅家": "Kee Wah Bakery", "英皇戲院": "Emperor Cinemas", "崇光百貨 SOGO": "SOGO", "百佳 / 屈臣氏": "ParknShop / Watsons", "惠康 / Market Place": "Wellcome / Market Place", "中原電器": "Chung Yuen Electrical", "百老匯 Broadway": "Broadway", "三星 Samsung": "Samsung", "Xiaomi 小米": "Xiaomi", "OK便利店": "Circle K", "置地廣場": "LANDMARK", "置地廣場指定餐廳": "LANDMARK restaurants", "太古城中心 Cityplaza": "Cityplaza", "冒險樂園 Jumping Gym": "Jumping Gym", "魚一壽司／Wooo": "Uoichi Sushi / Wooo", "龍豐集團 Lung Fung": "Lung Fung Group", "壽司郎、譚仔、Suica等指定商戶": "Sushiro, TamJai, Suica & more", "KFC肯德基": "KFC", "Adidas、松本清香港、PUMA、Fila、東京生活館": "Adidas, Matsumoto Kiyoshi, PUMA, Fila & more", "adidas香港網站": "adidas Hong Kong online", "大眾點評 Dianping": "Dianping", "JR EAST東日本旅客鐵道（SUICA）": "JR East (Suica)", "sim（亞洲聯合財務）": "sim (UA Finance)", "八達通自動增值": "Octopus Automatic Add Value", "任何商戶（手機支付）": "Any merchant (mobile payment)", "任何零售商戶": "Any retail merchant", "本地餐飲商戶": "Local dining merchants", "本地餐廳食肆": "Local restaurants", "本地及海外餐廳": "Local & overseas restaurants", "海外商戶": "Overseas merchants", "海外實體商戶": "Overseas in-store merchants", "海外簽賬": "Overseas spending", "外幣簽賬": "Foreign currency spending", "內地及海外簽賬": "Mainland & overseas spending", "本地港幣簽賬": "Local HKD spending", "網上購物": "Online shopping", "網上及海外簽賬": "Online & overseas spending", "本地餐飲 / 網上 / 旅遊": "Local dining / online / travel", "本地餐飲及網上簽賬": "Local dining & online spending", "旅遊 / 交通 / 娛樂 / 網購": "Travel / transport / entertainment / online shopping", "中國內地餐飲商戶": "Mainland China dining merchants", "國泰夥伴餐廳": "Cathay partner restaurants", "實體店合資格本地餐飲": "Eligible in-store local dining", "實體店合資格海外簽賬": "Eligible in-store overseas spending", "Chill指定商戶": "Chill designated merchants", "DiningCity指定餐廳": "DiningCity restaurants", "指定網上商戶": "Designated online merchants", "指定訂閱服務平台": "Designated subscription platforms", "指定玩樂類別商戶": "Designated entertainment merchants", "指定商戶（包括百佳、惠康、Market Place、一田、AEON、屈臣氏等）": "Designated merchants (ParknShop, Wellcome, Market Place, YATA, AEON, Watsons & more)", "指定電訊商（中國移動香港、CSL、SmarTone、3香港、1O1O等）": "Designated telecoms (CMHK, CSL, SmarTone, 3HK, 1O1O & more)", "指定本地主題公園、卡拉OK、電影院及售票網絡": "Designated theme parks, karaoke, cinemas & ticketing", "指定旅遊商戶及指定日常消費商戶": "Designated travel & everyday merchants", "指定餐飲／健身中心／運動服飾／醫療服務商戶": "Designated dining / gym / sportswear / medical merchants", "香港百佳（百佳超級市場、TASTE、FUSION、INTERNATIONAL、food le parc、GOURMET、GREAT FOOD HALL、便利佳、百佳網店）": "PARKnSHOP (TASTE, FUSION & more)", "香港美利酒店（Garden Lounge、Popinjays、The Tai Pan、Murray Lane）": "The Murray, Hong Kong", "香港賽馬會Citi貴賓廂房（跑馬地及沙田馬場）": "HKJC Citi boxes (Happy Valley & Sha Tin)", "香港黃金海岸酒店聆渢咖啡廳": "Gold Coast Hotel Café Lagoon", "運動家、C.P.U.、Runderful及旗下指定品牌專門店": "Sportshouse, C.P.U., Runderful & more", "百老匯院線、Premiere Cinemas、PALACE、MOViE MOViE、B+ cinema、My Cinema": "Broadway Circuit & partner cinemas"};
+const CARDS=[{"id": "hsbc-red", "bank": "滙豐 HSBC", "name": "滙豐 Red 信用卡", "color": "#DB0011"}, {"id": "hsbc-everymile", "bank": "滙豐 HSBC", "name": "滙豐 EveryMile 信用卡", "color": "#DB0011"}, {"id": "hsbc-visa-signature", "bank": "滙豐 HSBC", "name": "滙豐 Visa Signature 卡", "color": "#7A0010"}, {"id": "hsbc-pulse", "bank": "滙豐 HSBC", "name": "滙豐 Pulse 銀聯雙幣鑽石卡", "color": "#DB0011"}, {"id": "hsbc-platinum", "bank": "滙豐 HSBC", "name": "滙豐白金 Visa 卡", "color": "#333333"}, {"id": "citi-cash-back", "bank": "花旗 Citi", "name": "Citi Cash Back 信用卡", "color": "#003B71"}, {"id": "citi-premiermiles", "bank": "花旗 Citi", "name": "Citi PremierMiles 信用卡", "color": "#003B71"}, {"id": "citi-prestige", "bank": "花旗 Citi", "name": "Citi Prestige 信用卡", "color": "#001E3A"}, {"id": "sc-simply-cash", "bank": "渣打 SC", "name": "渣打 Simply Cash Visa 卡", "color": "#0F6B3A"}, {"id": "sc-cathay-mastercard", "bank": "渣打 SC", "name": "渣打國泰 Mastercard", "color": "#005D63"}, {"id": "sc-smart", "bank": "渣打 SC", "name": "渣打 Smart 信用卡", "color": "#0F6B3A"}, {"id": "mox-cashback", "bank": "Mox", "name": "Mox 信用卡（CashBack）", "color": "#000000"}, {"id": "mox-asia-miles", "bank": "Mox", "name": "Mox 信用卡「亞洲萬里通」", "color": "#000000"}, {"id": "hangseng-mmpower", "bank": "恒生 Hang Seng", "name": "恒生 MMPOWER World Mastercard", "color": "#009A44"}, {"id": "hangseng-travel-plus", "bank": "恒生 Hang Seng", "name": "恒生 Travel+ Visa Signature", "color": "#005C2B"}, {"id": "hangseng-enjoy", "bank": "恒生 Hang Seng", "name": "恒生 enJoy 卡", "color": "#007A33"}, {"id": "boc-cheers", "bank": "中銀香港 BOC", "name": "中銀 Cheers Visa Signature", "color": "#A6192E"}, {"id": "boc-chill", "bank": "中銀香港 BOC", "name": "中銀 Chill Card", "color": "#A6192E"}, {"id": "boc-sogo", "bank": "中銀香港 BOC", "name": "中銀 SOGO Visa 卡", "color": "#8C1526"}, {"id": "dbs-eminent", "bank": "星展 DBS", "name": "DBS Eminent Card", "color": "#8B0000"}, {"id": "dbs-black", "bank": "星展 DBS", "name": "DBS Black World Mastercard", "color": "#E31837"}, {"id": "earnmore", "bank": "安信 EarnMORE", "name": "EarnMORE 銀聯卡", "color": "#6A1B9A"}, {"id": "wewa", "bank": "安信 WeWa", "name": "WeWa 銀聯卡", "color": "#4527A0"}, {"id": "amex-platinum", "bank": "美國運通 Amex", "name": "美國運通白金卡", "color": "#2E77BC"}, {"id": "amex-explorer", "bank": "美國運通 Amex", "name": "美國運通 Explorer 信用卡", "color": "#1A5A8A"}, {"id": "welab", "bank": "WeLab Bank", "name": "WeLab Debit / 信用卡", "color": "#FF5A00"}, {"id": "sim-world", "bank": "sim", "name": "sim World Mastercard", "color": "#111827"}, {"id": "dahsing-one", "bank": "大新 Dah Sing", "name": "大新 ONE+ 信用卡", "color": "#F26522"}, {"id": "bea-goal", "bank": "東亞 BEA", "name": "BEA GOAL 信用卡", "color": "#C8102E"}];
+const CARD_BY_ID={}; CARDS.forEach(c=>CARD_BY_ID[c.id]=c);
+const TABS=[
+ {id:'offers',zh:'優惠',en:'Offers',color:'#0e7c86'},
+ {id:'welcome',zh:'迎新',en:'Welcome',color:'#e4572e'},
+ {id:'nearby',zh:'附近',en:'Nearby',color:'#2e9e5b'},
+ {id:'cards',zh:'我的卡',en:'My Cards',color:'#3b6fd4'},
+ {id:'saved',zh:'已儲存',en:'Saved',color:'#8e44ad'}];
+const CATS={Dining:['餐飲','Dining'],Shopping:['購物','Shopping'],Travel:['旅遊','Travel'],Online:['網上','Online'],Groceries:['超市','Groceries'],Entertainment:['娛樂','Entertainment'],Transport:['交通','Transport']};
+let offers=[],lang='zh',tab='offers',cat='All',type='all',query='',pos=null,posMsg='';
+let held=new Set(JSON.parse(localStorage.getItem('cj-held')||'[]'));
+let saved=new Set(JSON.parse(localStorage.getItem('cj-saved')||'[]'));
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L=(zh,en)=>lang==='en'?en:zh;
+const today=()=>new Date().toISOString().slice(0,10);
+const live=o=>o.expiry>=today();
+const title=o=>lang==='en'&&o.enTitle?o.enTitle:o.title;
+const terms=o=>lang==='en'&&o.enTerms?o.enTerms:o.terms;
+const label=o=>lang==='en'&&o.enDiscountLabel?o.enDiscountLabel:o.discountLabel;
+const merchant=o=>lang==='en'?(MERCHANT_EN[o.merchant]||o.merchant):o.merchant;
+const hasBranches=o=>(o.locations&&o.locations.length)||(o.lat!=null&&o.lng!=null);
+const isOnline=o=>o.district==='Online'||o.category==='Online';
+const heldMatch=o=>!held.size||(o.eligibleCardIds||[]).some(id=>held.has(id));
+function distKm(a,b,c,d){const R=6371,p=Math.PI/180;const x=(c-a)*p,y=(d-b)*p;const h=Math.sin(x/2)**2+Math.cos(a*p)*Math.cos(c*p)*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h));}
+function nearest(o){
+  if(!pos)return null; let best=null;
+  const pts=(o.locations||[]).map(l=>({name:l.name,lat:l.lat,lng:l.lng}));
+  if(o.lat!=null&&o.lng!=null)pts.push({name:merchant(o),lat:o.lat,lng:o.lng});
+  pts.forEach(p=>{const d=distKm(pos.lat,pos.lng,p.lat,p.lng);if(!best||d<best.d)best={name:p.name,d};});
+  return best;
 }
-fetch(FEED+'?t='+Date.now()).then(r=>r.json()).then(d=>{offers=d.offers;render();})
-  .catch(()=>document.getElementById('list').textContent='載入失敗，請稍後再試。');
-document.getElementById('q').addEventListener('input',render);
-document.getElementById('langBtn').addEventListener('click',()=>{
-  lang=lang==='zh'?'en':'zh';
-  document.getElementById('langBtn').textContent=lang==='zh'?'English':'中文';
-  document.getElementById('tagline').textContent=lang==='zh'?'香港信用卡優惠，每日更新':'Hong Kong credit card offers, updated daily';
-  document.getElementById('q').placeholder=lang==='zh'?'搜尋商戶或優惠…':'Search merchants or offers…';
+function offerCard(o,extra){
+  const elig=(o.eligibleCardIds||[]).slice(0,4).map(id=>CARD_BY_ID[id]).filter(Boolean)
+    .map(c=>`<span style="background:${c.color}">${esc(c.name)}</span>`).join('');
+  const more=(o.eligibleCardIds||[]).length>4?`<span style="background:#667085">+${o.eligibleCardIds.length-4}</span>`:'';
+  const cw=o.district==='All districts'&&!hasBranches(o)?`<span class="badge citywide">📍 ${L('全港適用','Citywide')}</span>`:'';
+  return `<div class="card">
+    <button class="saveBtn ${saved.has(o.id)?'on':''}" data-save="${esc(o.id)}" title="${L('儲存','Save')}">${saved.has(o.id)?'★':'☆'}</button>
+    <span class="badge">${esc(label(o))}</span>${cw}
+    <h3>${esc(title(o))}</h3>
+    <div class="meta">${esc(merchant(o))} · ${L('至','Until')} ${esc(o.expiry)}${extra||''}</div>
+    <p>${esc(terms(o))}</p>
+    <div class="elig">${elig}${more}</div>
+    <p><a href="${esc(o.sourceUrl)}" target="_blank" rel="noopener">${L('優惠來源','Offer source')}</a></p>
+  </div>`;
+}
+function chips(items,current,attr){
+  return `<div class="chips">${items.map(([v,t])=>`<button data-${attr}="${esc(v)}" class="${current===v?'active':''}">${esc(t)}</button>`).join('')}</div>`;
+}
+function renderTabs(){
+  $('tabs').innerHTML=TABS.map(t=>`<button data-tab="${t.id}" class="${tab===t.id?'active':''}" style="${tab===t.id?'background:'+t.color:''}">${lang==='en'?t.en:t.zh}</button>`).join('');
+}
+function render(){
+  renderTabs();
+  $('tagline').textContent=L('香港信用卡優惠，每日更新','Hong Kong credit card offers, updated daily');
+  $('langBtn').textContent=lang==='zh'?'English':'中文';
+  let h='';
+  if(tab==='offers'){
+    const cats=['All',...Object.keys(CATS).filter(c=>offers.some(o=>!o.welcome&&o.category===c&&live(o)))];
+    h+=`<input id="q" type="search" placeholder="${L('搜尋商戶或優惠…','Search merchants or offers…')}" value="${esc(query)}">`;
+    h+=chips(cats.map(c=>[c,c==='All'?L('全部','All'):L(CATS[c][0],CATS[c][1])]),cat,'cat');
+    h+=chips([['all',L('全部類型','All types')],['citywide',L('全港優惠','Citywide')],['online',L('網上優惠','Online')],['branches',L('有分店','Has branches')]],type,'type');
+    if(held.size)h+=`<p class="note">${L('只顯示你持有嘅卡嘅優惠','Showing offers for your cards only')} (${held.size})</p>`;
+    const q=query.trim().toLowerCase();
+    const rows=offers.filter(o=>!o.welcome&&live(o)&&heldMatch(o)
+      &&(cat==='All'||o.category===cat)
+      &&(type==='all'||(type==='citywide'&&o.district==='All districts')||(type==='online'&&isOnline(o))||(type==='branches'&&hasBranches(o)))
+      &&(!q||(o.title+(o.enTitle||'')+o.merchant).toLowerCase().includes(q)))
+      .sort((a,b)=>b.valueScore-a.valueScore);
+    h+=rows.map(o=>offerCard(o)).join('')||`<p>${L('冇符合嘅優惠。','No matching offers.')}</p>`;
+  }else if(tab==='welcome'){
+    const rows=offers.filter(o=>o.welcome&&live(o)).sort((a,b)=>b.valueScore-a.valueScore);
+    h+=`<p class="note">${L('迎新優惠按價值排序，申請前請查閱銀行條款。','Welcome offers sorted by value. Check bank terms before applying.')}</p>`;
+    h+=rows.map(o=>offerCard(o)).join('')||`<p>${L('暫時冇迎新優惠。','No welcome offers right now.')}</p>`;
+  }else if(tab==='nearby'){
+    h+=`<button class="bigBtn" id="geoBtn">📍 ${L('用我嘅位置','Use my location')}</button>`;
+    if(posMsg)h+=`<p class="note">${esc(posMsg)}</p>`;
+    const base=offers.filter(o=>!o.welcome&&live(o)&&!isOnline(o)&&heldMatch(o));
+    const branch=base.filter(hasBranches).map(o=>({o,n:nearest(o)}))
+      .sort((a,b)=>pos?(a.n?a.n.d:1e9)-(b.n?b.n.d:1e9):b.o.valueScore-a.o.valueScore);
+    const city=base.filter(o=>!hasBranches(o)&&o.district==='All districts').sort((a,b)=>b.valueScore-a.valueScore);
+    h+=`<h2 class="section">${L('附近有分店','Branches nearby')}</h2>`;
+    h+=branch.map(({o,n})=>offerCard(o,n?` · ${L('最近分店','Nearest branch')}：${esc(n.name)} · ${n.d.toFixed(2)} km`:'')).join('')
+      ||`<p>${L('冇分店優惠。','No branch offers.')}</p>`;
+    h+=`<h2 class="section">${L('全港通用','Citywide')}</h2>`;
+    h+=city.map(o=>offerCard(o)).join('')||`<p>${L('冇全港通用優惠。','No citywide offers.')}</p>`;
+  }else if(tab==='cards'){
+    h+=`<p class="note">${L('撳你持有嘅卡，優惠頁會只顯示啱你嘅優惠。選擇存喺呢個瀏覽器。','Tap the cards you hold; the Offers tab will show only matching offers. Saved in this browser.')} (${held.size}/29)</p>`;
+    h+=`<div class="grid">${CARDS.map(c=>`<div class="creditcard ${held.has(c.id)?'held':''}" data-card="${c.id}" style="background:${c.color}">
+      <span class="tick">${held.has(c.id)?'✓':''}</span><div class="bank">${esc(c.bank)}</div><div class="name">${esc(c.name)}</div></div>`).join('')}</div>`;
+  }else if(tab==='saved'){
+    const rows=offers.filter(o=>saved.has(o.id)&&live(o)).sort((a,b)=>b.valueScore-a.valueScore);
+    h+=rows.map(o=>offerCard(o)).join('')||`<p>${L('未有已儲存優惠，撳優惠右上角☆儲存。','No saved offers yet. Tap ☆ on an offer to save it.')}</p>`;
+  }
+  $('content').innerHTML=h;
+  const q=$('q'); if(q){q.addEventListener('input',()=>{query=q.value;const p=q.selectionStart;render();const n=$('q');n.focus();n.setSelectionRange(p,p);});}
+  const g=$('geoBtn'); if(g)g.addEventListener('click',()=>{
+    posMsg=L('定位中…','Locating…'); render();
+    navigator.geolocation.getCurrentPosition(
+      p=>{pos={lat:p.coords.latitude,lng:p.coords.longitude};posMsg=L('已按距離排序','Sorted by distance from you')+` (${pos.lat.toFixed(4)}, ${pos.lng.toFixed(4)})`;render();},
+      ()=>{posMsg=L('定位失敗，請允許瀏覽器定位權限。','Location failed. Please allow location permission.');render();},
+      {enableHighAccuracy:true,timeout:10000});
+  });
+}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-tab],[data-cat],[data-type],[data-save],[data-card]');
+  if(!t)return;
+  if(t.dataset.tab)tab=t.dataset.tab;
+  else if(t.dataset.cat)cat=t.dataset.cat;
+  else if(t.dataset.type)type=t.dataset.type;
+  else if(t.dataset.save){const id=t.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);localStorage.setItem('cj-saved',JSON.stringify([...saved]));}
+  else if(t.dataset.card){const id=t.dataset.card;held.has(id)?held.delete(id):held.add(id);localStorage.setItem('cj-held',JSON.stringify([...held]));}
   render();
 });
+$('langBtn').addEventListener('click',()=>{lang=lang==='zh'?'en':'zh';render();});
+fetch(FEED+'?t='+Date.now()).then(r=>r.json()).then(d=>{offers=d.offers||[];render();})
+  .catch(()=>{$('content').textContent=L('載入失敗，請稍後再試。','Failed to load. Please try again later.');});
+renderTabs();
 </script>
-<footer style="text-align:center;padding:24px;font-size:14px"><a href="/privacy">Privacy Policy 私隱政策</a> · <a href="/support">Support 支援</a></footer></body>
+</body>
 </html>
