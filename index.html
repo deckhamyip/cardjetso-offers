@@ -124,6 +124,7 @@ function offerCard(o,extra){
     <p>${esc(terms(o))}</p>
     <div class="elig">${elig}${more}</div>
     ${regBtn}
+    ${o.welcome?`<p><a class="regBtn" style="background:#e4572e" href="${esc(o.applyUrl||o.sourceUrl)}" target="_blank" rel="noopener">${o.applyUrl?L('立即申請','Apply now'):L('立即申請／詳情','Apply / details')}</a></p><p class="note">${L('申請連結將來可能含推廣連結。申請前請先查閱銀行條款。','Apply links may contain affiliate links in future. Always check the bank terms before applying.')}</p>`:''}
     <p><a href="${esc(o.sourceUrl)}" target="_blank" rel="noopener">${L('優惠來源','Offer source')}</a></p>
   </div>`;
 }
