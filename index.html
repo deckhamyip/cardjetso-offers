@@ -265,7 +265,7 @@ function render(){
     h+=`<h2 class="section">${L('邊張卡最抵？','Which card is best?')}</h2>`;
     h+=`<p class="note">${L('只係按現有優惠估算，里數以每里 HK$0.10 計。上限、門檻、登記同指定商戶要求會影響實際回贈，消費前請查閱優惠條款。','Estimates only, based on live offers. Miles valued at HK$0.10 each. Caps, thresholds, registration and designated-merchant rules can change the real reward — always check the offer terms.')}</p>`;
     h+=`<div class="chips">${cats.map(c=>`<button data-calccat="${c}" class="${calcCat===c?'active':''}" style="${calcCat===c?'background:#d97706;border-color:#d97706':''}">${c==='overseas'?'✈ '+L('海外','Overseas'):L(CATS[c][0],CATS[c][1])}</button>`).join('')}</div>`;
-    h+=`<input id="calcAmt" type="number" inputmode="decimal" placeholder="${L('金額（HK$）','Amount (HK$)')}" value="${esc(calcAmt)}">`;
+    h+=`<input id="calcAmt" type="number" inputmode="decimal" placeholder="${L('請輸入消費金額，計算實際優惠價值（HK$）','Enter your spending amount to calculate the actual offer value (HK$)')}" value="${esc(calcAmt)}">`;
     h+=`<div class="chips">${[100,300,500,1000,3000].map(p=>`<button data-calcpreset="${p}" class="${parseFloat(calcAmt)===p?'active':''}" style="${parseFloat(calcAmt)===p?'background:#d97706;border-color:#d97706':''}">HK$${p}</button>`).join('')}</div>`;
     h+=`<input id="calcMerchant" type="text" placeholder="${L('商戶（可選，例如 Starbucks）','Merchant (optional, e.g. Starbucks)')}" value="${esc(calcMerchant)}">`;
     h+=`<p class="note">${held.size?L('按你持有嘅卡排名','Ranking your held cards'):L('未揀卡 — 暫按全部卡排名。喺「我的卡」揀你嘅卡就有個人排名。','No cards picked yet — ranking all cards. Pick yours in My Cards for a personal ranking.')}</p>`;
