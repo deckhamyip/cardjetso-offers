@@ -416,7 +416,8 @@
       "enTitle": "HSBC Red Hot Winter Rewards: Local Dining Offer",
       "enTerms": "From 20 November 2026 to 28 February 2027, register via Reward+ and accumulate HK$15,000 or HK$30,000 in spending to enjoy an extra 3% rebate on eligible in-store local dining. Registration is required.",
       "enDiscountLabel": "Extra 3% on local dining",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "id": "hsbc-winter-overseas",
@@ -440,7 +441,8 @@
       "enTitle": "HSBC Red Hot Winter Rewards: Overseas Spending Offer",
       "enTerms": "From 20 November 2026 to 28 February 2027, register via Reward+ and accumulate HK$15,000 or HK$30,000 in spending to enjoy an extra 3% rebate on eligible in-store overseas spending. Registration is required.",
       "enDiscountLabel": "Extra 3% on overseas spending",
-      "overseasUsable": true
+      "overseasUsable": true,
+      "registrationRequired": true
     },
     {
       "category": "Travel",
@@ -485,7 +487,8 @@
       "enTitle": "Up to 8% +FUN Dollars on Online Fashion, Online Entertainment and Designated Merchants",
       "enTerms": "You must first register for the Hang Seng MMPOWER +FUN Dollars rewards programme and accumulate HK$3,000 in eligible retail spending per month (full-time university/college students are exempt from this threshold). Online fashion, online entertainment and designated merchants earn up to 8% back, other online shopping up to 5%, with a monthly extra rebate cap of $500 +FUN Dollars.",
       "enDiscountLabel": "Up to 8% rebate",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "category": "Dining",
@@ -506,7 +509,8 @@
       "enTitle": "Up to 5% +FUN Dollars on Local Dining Spending",
       "enTerms": "You must successfully register for the +FUN Dollars rewards programme and accumulate HK$6,000 in eligible spending per month to earn up to 5% +FUN Dollars on local dining. Total monthly rebate is capped at $500 +FUN Dollars.",
       "enDiscountLabel": "Up to 5% rebate",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "category": "Entertainment",
@@ -1021,7 +1025,8 @@
         }
       ],
       "enDiscountLabel": "Up to $450 +FUN Dollars",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "category": "Dining",
@@ -1042,7 +1047,8 @@
       "enTitle": "Up to 7.4% RewardCash Rebate on Mainland Spending",
       "enTerms": "Register for the Mainland dining offer on HSBC Reward+ and accumulate HK$1,200 in eligible spending per month to earn an extra 3% RewardCash on eligible dining (capped at $80 per month). Combined with the 0.4% base rate, 2% Red Hot Rewards of Your Choice and an extra 2% for Mainland mobile payments, total rebate on dining paid by RMB mobile payment reaches up to 7.4%. Red Hot Rewards of Your Choice requires separate registration and allocation to a suitable category.",
       "enDiscountLabel": "Up to 7.4% rebate",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "category": "Dining",
@@ -1148,7 +1154,9 @@
         }
       ],
       "enDiscountLabel": "Up to 6% cashback",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true,
+      "registrationUrl": "https://www.sc.com/hk/zh/promotions/credit-cards/samsung/"
     },
     {
       "category": "Groceries",
@@ -1908,7 +1916,8 @@
         }
       ],
       "enDiscountLabel": "Up to 7% cashback",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "category": "Online",
@@ -2387,7 +2396,9 @@
         }
       ],
       "enDiscountLabel": "Up to 12% off",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true,
+      "registrationUrl": "https://www.dbs.com.hk/personal-zh/promotion/eminent-sportshouse"
     },
     {
       "category": "Travel",
@@ -2408,7 +2419,9 @@
       "enTitle": "Up to 9X Points Bonus Programme | As Low As HK$2 = 1 Mile",
       "enTerms": "You must first successfully register your American Express Platinum Card; those who registered by 30 June 2026 must re-register from 1 July 2026. Foreign currency spending, designated travel merchants and designated everyday spending merchants earn extra points on the first HK$15,000 of eligible spending per calendar quarter in each category, up to 9 American Express points in total.",
       "enDiscountLabel": "From HK$2 = 1 mile",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true,
+      "registrationUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/shopping/platinum-membership-rewards-accelerator/"
     },
     {
       "category": "Travel",
@@ -7026,7 +7039,8 @@
       "enTitle": "DBS Black Overseas Spending Miles",
       "enTerms": "You must register once via DBS Card+. With eligible retail spending of HK$20,000 in the same month, overseas foreign currency spending earns as low as HK$2 = 1 mile; the extra reward is capped at DBS$240 per month. E-wallet spending counts only for the first HK$5,000.",
       "enDiscountLabel": "From HK$2 = 1 mile",
-      "overseasUsable": true
+      "overseasUsable": true,
+      "registrationRequired": true
     },
     {
       "id": "amex-explorer-fx-points",
@@ -7047,7 +7061,8 @@
       "enTitle": "Amex Explorer Foreign Currency Spending Points",
       "enTerms": "You must register once before spending. The first HK$10,000 of eligible foreign currency spending each quarter earns up to 10.75 points per HK$1 (about HK$1.68 = 1 mile). Transactions must be settled in foreign currency; HKD-converted/DCC transactions are excluded and currency conversion fees apply.",
       "enDiscountLabel": "Up to 10.75 points/HK$1",
-      "overseasUsable": true
+      "overseasUsable": true,
+      "registrationRequired": true
     },
     {
       "id": "welab-overseas-2pct",
@@ -7068,7 +7083,8 @@
       "enTitle": "WeLab Mainland and Overseas Rebate",
       "enTerms": "WeLab Global Wallet debit card: Mainland and overseas spending earns 1% year-round rebate plus 1% extra rebate (until 28 February 2027), capped at HK$200 per transaction; you must register for the year-round rebate in the WeLab App.",
       "enDiscountLabel": "Up to 2% cashback",
-      "overseasUsable": true
+      "overseasUsable": true,
+      "registrationRequired": true
     },
     {
       "id": "sim-world-online-overseas-8pct",
@@ -7110,7 +7126,8 @@
       "enTitle": "Dah Sing Winter Rewards",
       "enTerms": "You must register via the Dah Sing App or website, limited to the first 8,000 registrants. Local dining earns 5%, and online/travel/overseas earns 3%; each phase requires a single spend of HK$300 or more and accumulated eligible spending of HK$6,000, with a cap of HK$300 per phase and HK$900 in total.",
       "enDiscountLabel": "Dining 5% · Online travel 3%",
-      "overseasUsable": true
+      "overseasUsable": true,
+      "registrationRequired": true
     },
     {
       "id": "bea-goal-extra-6pct",
@@ -7169,7 +7186,8 @@
         }
       ],
       "enDiscountLabel": "Extra 6% RewardCash",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "category": "Dining",
@@ -8800,7 +8818,8 @@
         }
       ],
       "enDiscountLabel": "Extra $15 RewardCash with 4 stamps",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "category": "Transport",
@@ -8824,7 +8843,9 @@
       "enTitle": "Octopus Automatic Add Value Spending Rebate of Up to HK$200",
       "enTerms": "Existing HSBC HKD personal primary cardholders must register via HSBC Reward+, successfully apply for Octopus Automatic Add Value and complete the first automatic add value. Each HK$250 add value earns HK$25 spending rebate and HK$500 earns HK$50, up to 4 times and HK$200 in total for the whole period. Octopus cards that already had HSBC credit card automatic add value set up by 31 January 2026 are not eligible, and the first add value must be completed by 28 February 2027.",
       "enDiscountLabel": "HK$25 back on HK$250 auto top-up / HK$50 on HK$500",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true,
+      "registrationUrl": "https://retailbank.hsbc.com.hk/promo/octopus-aavs/zh-hk/home/"
     },
     {
       "category": "Travel",
@@ -8867,7 +8888,8 @@
       "enTitle": "Hang Seng Winter Spending Rewards 2026/27",
       "enTerms": "You must first register online or via \"+FUN Centre\" in the Hang Seng Mobile App; only transactions of HK$500 or more in single net spend from the registration date count, across three phases in December 2026, January 2027 and February 2027. In each phase, accumulating HK$6,000 in local dining or online spending on a Hang Seng Visa card, together with the base phase reward, earns $300 +FUN Dollars (yuu points for enJoy cards); the maximum for the whole period is $2,600, and spending must be posted by 15 March 2027.",
       "enDiscountLabel": "Up to $2,600 +FUN Dollars / 520,000 yuu points",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "category": "Dining",
@@ -22229,7 +22251,9 @@
         }
       ],
       "enDiscountLabel": "Up to 8 points/HK$1 (from HK$2.25 = 1 mile)",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true,
+      "registrationUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/shopping/5x-offer/"
     },
     {
       "category": "Groceries",
@@ -22484,7 +22508,8 @@
       "enTitle": "DBS Eminent Card: up to 5% cashback on dining, fitness, sportswear and medical spending",
       "enTerms": "Register first for the 2026 cashback programme on DBS Card+, with eligibility starting the day after successful registration; a single net transaction in a designated category must be HK$300 or more. Monthly spending eligible for the 5% cashback is capped at the first HK$8,000 for Visa Signature and HK$4,000 for Visa Platinum, and restaurants inside hotels, department stores or clubs do not count as dining.",
       "enDiscountLabel": "Up to 5% in designated categories",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "category": "Dining",
@@ -22664,7 +22689,8 @@
       "enTitle": "Standard Chartered credit cards: extra rewards on iPhone purchases with 36-month interest-free instalments at designated telecoms",
       "enTerms": "Register first on the Standard Chartered website (limited to the first 3,500 successful registrants, one card per person), then pay with a physical card in a single HK$8,000 or more transaction at a designated telecom store to buy an iPhone on a 36-month merchant interest-free instalment plan, with the statement merchant description starting with \"APPLE IPHONE\" or \"APPLE PRODUCT\". Cathay Mastercard holders earn 2,500 miles and other eligible cardholders earn HK$250 cashback, once per person, and online store and e-wallet transactions do not qualify.",
       "enDiscountLabel": "Extra HK$250 rebate / 2,500 miles on Cathay card",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "category": "Travel",
@@ -22925,7 +22951,9 @@
         }
       ],
       "enDiscountLabel": "Up to 7% rebate",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true,
+      "registrationUrl": "https://mox.com/promotions/2026-xiaomi/"
     },
     {
       "category": "Dining",
@@ -24376,7 +24404,9 @@
       "enTitle": "EarnMORE: up to 8% cashback on Mainland China or overseas spending",
       "enTerms": "Register in the OmyCard App; each phase, accumulate HK$1,800 or more in foreign-currency in-store spending in Mainland China, Taiwan or Macau for 6% extra cashback, up to 8% including up to 2% base cashback, while other overseas regions earn 3% extra for up to 5% in total. Extra cashback per offer per phase is capped at HK$1,000, and online transactions do not qualify.",
       "enDiscountLabel": "Up to 8% rebate",
-      "overseasUsable": true
+      "overseasUsable": true,
+      "registrationRequired": true,
+      "registrationUrl": "https://www.primecredit.com/credit-card/latest-offer/overseas-cash-rebate/"
     },
     {
       "category": "Dining",
@@ -24397,7 +24427,8 @@
       "enTitle": "WeLab Dine Rewards: up to HK$1,000 in rewards on dining spending",
       "enTerms": "Register first for \"Meal Rewards\" (「餐餐賞」) in the WeLab Bank App, then accumulate eligible local and overseas dining spending with a WeLab Global Wallet debit card: HK$150 for HK$3,000, HK$400 in total for HK$8,000, and up to HK$1,000 in total for HK$15,000. This is the existing-cardholder version and cannot be used together with the new-customer welcome version.",
       "enDiscountLabel": "HK$1,000 reward on HK$15,000 cumulative dining",
-      "overseasUsable": true
+      "overseasUsable": true,
+      "registrationRequired": true
     },
     {
       "category": "Dining",
@@ -26852,7 +26883,9 @@
         }
       ],
       "enDiscountLabel": "Up to extra 10% RewardCash",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true,
+      "registrationUrl": "https://www.redhotoffers.hsbc.com.hk/tc/latest-offers/red-hot-winter/mannings/"
     },
     {
       "category": "Shopping",
@@ -26969,7 +27002,9 @@
         }
       ],
       "enDiscountLabel": "Up to extra 6% RewardCash",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true,
+      "registrationUrl": "https://www.redhotoffers.hsbc.com.hk/tc/latest-offers/red-hot-winter/broadway/offers/"
     },
     {
       "category": "Shopping",
@@ -27559,7 +27594,8 @@
       "enTitle": "Hang Seng Travel+: 7% back on foreign-currency spending in designated regions",
       "enTerms": "Register first; with monthly cumulative eligible spending of HK$6,000 or more, foreign-currency spending in Japan, South Korea, Thailand, Mainland China, Macau and Taiwan earns up to 7% +FUN Dollars, and other foreign-currency spending earns 5%. Extra cashback is capped at $500 +FUN Dollars per month.",
       "enDiscountLabel": "Up to 7% on foreign currency spending",
-      "overseasUsable": true
+      "overseasUsable": true,
+      "registrationRequired": true
     },
     {
       "category": "Online",
@@ -30080,7 +30116,8 @@
       "enTitle": "Amex Explorer: as low as HK$3 = 1 mile on local spending",
       "enTerms": "Register for the Local Spend Rewards programme first; eligible HKD spending earns 6 points per HK$1 in total, i.e. as low as HK$3 = 1 mile. Bonus points apply only to the first HK$15,000 of local spending per quarter.",
       "enDiscountLabel": "HK$3 = 1 mile",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "category": "Dining",
@@ -30209,7 +30246,9 @@
         }
       ],
       "enDiscountLabel": "Up to HK$480 rebate",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true,
+      "registrationUrl": "https://www.primecredit.com/credit-card/latest-offer/chung-yuen-promotion/"
     },
     {
       "category": "Groceries",
@@ -30293,7 +30332,9 @@
         }
       ],
       "enDiscountLabel": "HK$30 cashback",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true,
+      "registrationUrl": "https://www.primecredit.com/credit-card/latest-offer/donki-promotion/"
     },
     {
       "category": "Travel",
@@ -30863,7 +30904,8 @@
         }
       ],
       "enDiscountLabel": "HK$50 cashback",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "category": "Dining",
@@ -31984,7 +32026,8 @@
         }
       ],
       "enDiscountLabel": "Up to 50% cashback",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "category": "Welcome",
@@ -32699,7 +32742,8 @@
       "enTitle": "BEA Credit Card Winter Spending WOW Rewards: up to 12.5X Bonus Points (5% rebate) on designated categories",
       "enTerms": "Register first in the BEA Mall App with an eligible principal card (Offer 1 quota of 10,000, first-come first-served). The promotion runs from 2 November 2026 to 14 February 2027 in 3 phases, counting from the phase of registration. In each phase, accumulating HK$8,000 / HK$18,000 / HK$40,000 in eligible local and overseas retail spending (single transactions of HK$300 or more) earns an extra 7.5X (3%) / 10X (4%) / 12.5X (5%) Bonus Points on designated categories (flights / hotels / travel agents / overseas / home appliances or electronics / online shopping / online food delivery platforms), capped at 36,000 / 110,000 / 300,000 points per phase and 900,000 points in total. BEA GOAL cardholders receive rewards as cash rebate (HK$1 per 250 Bonus Points).",
       "enDiscountLabel": "Up to 5% rebate",
-      "overseasUsable": true
+      "overseasUsable": true,
+      "registrationRequired": true
     },
     {
       "id": "dbs-cityplaza-christmas-550-2026",
@@ -32729,7 +32773,8 @@
         }
       ],
       "enDiscountLabel": "Up to HK$550 e-voucher",
-      "overseasUsable": false
+      "overseasUsable": false,
+      "registrationRequired": true
     },
     {
       "id": "sc-tax-payment-3400-2027",
@@ -32752,7 +32797,9 @@
       "overseasUsable": false,
       "enTitle": "Standard Chartered tax payment offer: up to HK$3,400 cashback or 34,000 miles",
       "enTerms": "Promotion period 17 November 2026 to 2 February 2027. Register an eligible card on the Standard Chartered website first (first 90,000 registrations; card must have been approved on or before 16 November 2026), accumulate HK$5,000 of eligible retail spending on the last successfully registered card, then pay tax via online banking or the SC Mobile App: cumulative tax of HK$20,000 or more earns HK$50 to HK$1,800 cashback by tier (higher tiers for instalment customers; the SC Cathay Mastercard earns miles instead); putting the tax on a statement instalment plan (minimum HK$20,000, 12 months or more) earns up to a further HK$1,600 or 16,000 miles, for up to HK$3,400 or 34,000 miles in total. Instalments involve interest and fees, counted separately.",
-      "enDiscountLabel": "Up to HK$3,400 tax cashback"
+      "enDiscountLabel": "Up to HK$3,400 tax cashback",
+      "registrationRequired": true,
+      "registrationUrl": "https://www.sc.com/hk/campaign/taxpayment/apply/"
     },
     {
       "id": "hsbc-tax-payment-700-2027",
@@ -32777,7 +32824,9 @@
       "overseasUsable": false,
       "enTitle": "HSBC Red Hot online tax payment rewards: up to $700 RewardCash",
       "enTerms": "Promotion period 20 November 2026 to 28 February 2027. Register on HSBC Reward+ first (spending and tax payments before registration do not count), accumulate HK$15,000 of eligible spending in the period and pay tax of HK$30,000 or more via HSBC Mobile Banking or Online Banking to earn $50 to $400 RewardCash by tier (lower tiers for EveryMile, up to $320); paying cumulative tax of HK$300,000 or more with an HSBC Visa credit card earns up to a further $300 (EveryMile: a further $240), for up to $700 in total (EveryMile maximum $560). RewardCash is credited by 31 May 2027.",
-      "enDiscountLabel": "Up to $700 RewardCash on tax"
+      "enDiscountLabel": "Up to $700 RewardCash on tax",
+      "registrationRequired": true,
+      "registrationUrl": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-winter/winter-delight/tax-payment/"
     },
     {
       "id": "dbs-eminent-tax-instaredeem-400-2027",
@@ -32798,7 +32847,8 @@
       "overseasUsable": false,
       "enTitle": "DBS Eminent tax payment InstaRedeem: up to HK$400",
       "enTerms": "Promotion period 16 November 2026 to 31 January 2027. DBS Eminent Card principal cardholders must register for DBS Card+ and switch on InstaRedeem push notifications first, then pay tax via DBS Card+ Payments & Transfers, DBS iBanking or DBS digibank HK: the first single tax payment of HK$10,000 / HK$50,000 / HK$75,000 / HK$100,000 / HK$200,000 earns HK$50 / HK$150 / HK$200 / HK$250 / HK$400 InstaRedeem respectively; no retail spending required, once per DBS Card+ account for the whole period, limited quota. After the transaction posts, tap the InstaRedeem button in DBS Card+ by 23:59 on 15 February 2027 to redeem.",
-      "enDiscountLabel": "Up to HK$400 on first tax payment"
+      "enDiscountLabel": "Up to HK$400 on first tax payment",
+      "registrationRequired": true
     },
     {
       "id": "sim-world-tax-1800-2027",
@@ -32819,7 +32869,8 @@
       "overseasUsable": false,
       "enTitle": "sim World Mastercard tax double rewards: up to HK$1,800 cash",
       "enTerms": "Promotion period 28 October 2026 to 26 February 2027. Register on the official campaign website first, accumulate HK$2,000 of eligible retail spending (tax payments do not count towards the threshold) and pay tax via the sim Credit Card app bill payment / tax service: cumulative tax from HK$5,000 earns HK$50 to HK$1,000 cash by tier (HK$800 on HK$100,000 of tax, HK$1,000 on HK$200,000 or more); putting the paid tax on a spending instalment plan of 6 months or more earns up to a further HK$800 by instalment amount, for up to HK$1,800 in total. Instalments involve fees and interest, counted separately.",
-      "enDiscountLabel": "Up to HK$1,800 tax rewards"
+      "enDiscountLabel": "Up to HK$1,800 tax rewards",
+      "registrationRequired": true
     }
   ]
 }
