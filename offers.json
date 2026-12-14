@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "source": "CardJetso curated feed, approved by Kenneth 2026-12-08. Always re-verify an offer at its source before relying on it.",
   "offers": [
     {
@@ -32730,6 +32730,96 @@
       ],
       "enDiscountLabel": "Up to HK$550 e-voucher",
       "overseasUsable": false
+    },
+    {
+      "id": "sc-tax-payment-3400-2027",
+      "title": "渣打信用卡交稅賞：高達HK$3,400現金回贈或34,000里數",
+      "merchant": "渣打銀行 SC",
+      "category": "Online",
+      "eligibleCardIds": [
+        "sc-simply-cash",
+        "sc-cathay-mastercard",
+        "sc-smart"
+      ],
+      "discountLabel": "交稅高達HK$3,400回贈",
+      "valueScore": 1,
+      "expiry": "2027-02-02",
+      "terms": "推廣期2026年11月17日至2027年2月2日。須先於渣打網頁登記合資格信用卡（限首90,000名；卡須於2026年11月16日或之前獲批），以最後成功登記的信用卡累積合資格零售簽賬滿HK$5,000，再經網上理財或SC Mobile App交稅：累積稅款HK$20,000起按級享HK$50至HK$1,800現金回贈（分期客戶級別較高，渣打國泰Mastercard回贈為里數）；將稅款申請月結單分期（最少HK$20,000、12個月或以上）再享高達HK$1,600或16,000里，合共高達HK$3,400或34,000里。分期涉及利息及手續費，須另行計算。",
+      "sourceUrl": "https://www.sc.com/hk/campaign/taxpayment/apply/",
+      "lastVerified": "2026-12-14",
+      "district": "Online",
+      "distanceKm": 0,
+      "overseasUsable": false,
+      "enTitle": "Standard Chartered tax payment offer: up to HK$3,400 cashback or 34,000 miles",
+      "enTerms": "Promotion period 17 November 2026 to 2 February 2027. Register an eligible card on the Standard Chartered website first (first 90,000 registrations; card must have been approved on or before 16 November 2026), accumulate HK$5,000 of eligible retail spending on the last successfully registered card, then pay tax via online banking or the SC Mobile App: cumulative tax of HK$20,000 or more earns HK$50 to HK$1,800 cashback by tier (higher tiers for instalment customers; the SC Cathay Mastercard earns miles instead); putting the tax on a statement instalment plan (minimum HK$20,000, 12 months or more) earns up to a further HK$1,600 or 16,000 miles, for up to HK$3,400 or 34,000 miles in total. Instalments involve interest and fees, counted separately.",
+      "enDiscountLabel": "Up to HK$3,400 tax cashback"
+    },
+    {
+      "id": "hsbc-tax-payment-700-2027",
+      "title": "滙豐最紅網上交稅獎賞：高達$700「獎賞錢」",
+      "merchant": "滙豐 HSBC",
+      "category": "Online",
+      "eligibleCardIds": [
+        "hsbc-red",
+        "hsbc-everymile",
+        "hsbc-visa-signature",
+        "hsbc-pulse",
+        "hsbc-platinum"
+      ],
+      "discountLabel": "交稅高達$700獎賞錢",
+      "valueScore": 1,
+      "expiry": "2027-02-28",
+      "terms": "推廣期2026年11月20日至2027年2月28日。須先於滙豐Reward+登記（登記前簽賬及交稅不計），期內累積合資格簽賬滿HK$15,000，並經滙豐流動理財或網上理財交稅滿HK$30,000起，按級享$50至$400「獎賞錢」（EveryMile級距較低，最高$320）；以滙豐Visa信用卡累積交稅滿HK$300,000再享額外高達$300（EveryMile額外$240），合共高達$700（EveryMile最高$560）。獎賞錢於2027年5月31日或之前誌入賬戶。",
+      "sourceUrl": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-winter/winter-delight/tax-payment/",
+      "lastVerified": "2026-12-14",
+      "district": "Online",
+      "distanceKm": 0,
+      "overseasUsable": false,
+      "enTitle": "HSBC Red Hot online tax payment rewards: up to $700 RewardCash",
+      "enTerms": "Promotion period 20 November 2026 to 28 February 2027. Register on HSBC Reward+ first (spending and tax payments before registration do not count), accumulate HK$15,000 of eligible spending in the period and pay tax of HK$30,000 or more via HSBC Mobile Banking or Online Banking to earn $50 to $400 RewardCash by tier (lower tiers for EveryMile, up to $320); paying cumulative tax of HK$300,000 or more with an HSBC Visa credit card earns up to a further $300 (EveryMile: a further $240), for up to $700 in total (EveryMile maximum $560). RewardCash is credited by 31 May 2027.",
+      "enDiscountLabel": "Up to $700 RewardCash on tax"
+    },
+    {
+      "id": "dbs-eminent-tax-instaredeem-400-2027",
+      "title": "DBS Eminent交稅「一扣即享」高達HK$400",
+      "merchant": "DBS星展銀行",
+      "category": "Online",
+      "eligibleCardIds": [
+        "dbs-eminent"
+      ],
+      "discountLabel": "首筆交稅高達HK$400",
+      "valueScore": 1,
+      "expiry": "2027-01-31",
+      "terms": "推廣期2026年11月16日至2027年1月31日。DBS Eminent Card主要持卡人須先登記DBS Card+並開啟「一扣即享」推送通知，經DBS Card+「繳款及轉賬」、星展iBanking或DBS digibank HK繳付稅款，首筆單一交稅滿HK$10,000／HK$50,000／HK$75,000／HK$100,000／HK$200,000，分別享HK$50／HK$150／HK$200／HK$250／HK$400「一扣即享」；毋須零售簽賬，每個DBS Card+賬戶全期只限一次，名額有限。交易誌賬後須於2027年2月15日23:59前於DBS Card+點按「一扣即享」按鈕兌換。",
+      "sourceUrl": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/DBS-Visa-Taxpayment-TnC-202611-zh.pdf",
+      "lastVerified": "2026-12-14",
+      "district": "Online",
+      "distanceKm": 0,
+      "overseasUsable": false,
+      "enTitle": "DBS Eminent tax payment InstaRedeem: up to HK$400",
+      "enTerms": "Promotion period 16 November 2026 to 31 January 2027. DBS Eminent Card principal cardholders must register for DBS Card+ and switch on InstaRedeem push notifications first, then pay tax via DBS Card+ Payments & Transfers, DBS iBanking or DBS digibank HK: the first single tax payment of HK$10,000 / HK$50,000 / HK$75,000 / HK$100,000 / HK$200,000 earns HK$50 / HK$150 / HK$200 / HK$250 / HK$400 InstaRedeem respectively; no retail spending required, once per DBS Card+ account for the whole period, limited quota. After the transaction posts, tap the InstaRedeem button in DBS Card+ by 23:59 on 15 February 2027 to redeem.",
+      "enDiscountLabel": "Up to HK$400 on first tax payment"
+    },
+    {
+      "id": "sim-world-tax-1800-2027",
+      "title": "sim World Mastercard交稅雙重激賞：高達HK$1,800現金獎賞",
+      "merchant": "sim",
+      "category": "Online",
+      "eligibleCardIds": [
+        "sim-world"
+      ],
+      "discountLabel": "交稅高達HK$1,800獎賞",
+      "valueScore": 1,
+      "expiry": "2027-02-26",
+      "terms": "推廣期2026年10月28日至2027年2月26日。須先於官方活動網頁登記，累積合資格零售簽賬滿HK$2,000（稅款不計入門檻），並經sim Credit Card app「繳費/交稅」服務交稅：累積稅款HK$5,000起按級享HK$50至HK$1,000現金獎賞（交稅HK$100,000享HK$800，HK$200,000或以上享HK$1,000）；將已繳稅款申請6個月或以上簽賬分期，再按分期金額享高達HK$800，合共高達HK$1,800。分期涉及費用及利息，須另行計算。",
+      "sourceUrl": "https://www.moneysmart.hk/en/credit-cards/sim-world-mastercard",
+      "lastVerified": "2026-12-14",
+      "district": "Online",
+      "distanceKm": 0,
+      "overseasUsable": false,
+      "enTitle": "sim World Mastercard tax double rewards: up to HK$1,800 cash",
+      "enTerms": "Promotion period 28 October 2026 to 26 February 2027. Register on the official campaign website first, accumulate HK$2,000 of eligible retail spending (tax payments do not count towards the threshold) and pay tax via the sim Credit Card app bill payment / tax service: cumulative tax from HK$5,000 earns HK$50 to HK$1,000 cash by tier (HK$800 on HK$100,000 of tax, HK$1,000 on HK$200,000 or more); putting the paid tax on a spending instalment plan of 6 months or more earns up to a further HK$800 by instalment amount, for up to HK$1,800 in total. Instalments involve fees and interest, counted separately.",
+      "enDiscountLabel": "Up to HK$1,800 tax rewards"
     }
   ]
 }
