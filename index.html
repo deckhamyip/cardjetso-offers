@@ -29,6 +29,9 @@ input[type=search]{width:100%;padding:12px;border:1px solid #d5dbe3;border-radiu
 .card h3{margin:8px 36px 4px 0}
 .badge{display:inline-block;background:#e4572e;color:#fff;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
 .citywide{background:#0e7c86;margin-left:6px}
+.regBadge{background:#c0392b;margin-left:6px}
+.regBtn{display:inline-block;background:#c0392b;color:#fff!important;border-radius:10px;padding:10px 18px;font-weight:700;text-decoration:none}
+.regNote{color:#c0392b;font-weight:700}
 .meta{color:#667085;font-size:14px} a{color:#0e7c86}
 .saveBtn{position:absolute;top:12px;right:12px;border:0;background:none;font-size:22px;cursor:pointer;color:#b0b7c3;line-height:1}
 .saveBtn.on{color:#8e44ad}
@@ -105,18 +108,22 @@ function nearest(o){
   pts.forEach(p=>{const d=distKm(pos.lat,pos.lng,p.lat,p.lng);if(!best||d<best.d)best={name:p.name,d};});
   return best;
 }
+function needsReg(o){if(typeof o.registrationRequired==='boolean')return o.registrationRequired;if(/無需登記|毋須登記|毋須預先登記|no registration/i.test(o.terms||''))return false;return /登記|register/i.test(o.terms||'');}
 function offerCard(o,extra){
   const elig=(o.eligibleCardIds||[]).slice(0,4).map(id=>CARD_BY_ID[id]).filter(Boolean)
     .map(c=>`<span style="background:${c.color}">${esc(c.name)}</span>`).join('');
   const more=(o.eligibleCardIds||[]).length>4?`<span style="background:#667085">+${o.eligibleCardIds.length-4}</span>`:'';
   const cw=o.district==='All districts'&&!hasBranches(o)?`<span class="badge citywide">📍 ${L('全港適用','Citywide')}</span>`:'';
+  const reg=needsReg(o)?`<span class="badge regBadge">⚠ ${L('需要登記','Registration required')}</span>`:'';
+  const regBtn=needsReg(o)?`<p class="regNote">${L('消費前記得先登記，唔登記可能冇回贈。','Register before spending, or the reward may not count.')}</p><p><a class="regBtn" href="${esc(o.registrationUrl||o.sourceUrl)}" target="_blank" rel="noopener">${o.registrationUrl?L('前往登記','Register now'):L('前往登記／詳情','Register / details')}</a></p>`:'';
   return `<div class="card">
     <button class="saveBtn ${saved.has(o.id)?'on':''}" data-save="${esc(o.id)}" title="${L('儲存','Save')}">${saved.has(o.id)?'★':'☆'}</button>
-    <span class="badge">${esc(label(o))}</span>${cw}
+    <span class="badge">${esc(label(o))}</span>${cw}${reg}
     <h3>${esc(title(o))}</h3>
     <div class="meta">${esc(merchant(o))} · ${L('至','Until')} ${esc(o.expiry)}${extra||''}</div>
     <p>${esc(terms(o))}</p>
     <div class="elig">${elig}${more}</div>
+    ${regBtn}
     <p><a href="${esc(o.sourceUrl)}" target="_blank" rel="noopener">${L('優惠來源','Offer source')}</a></p>
   </div>`;
 }
@@ -150,7 +157,7 @@ function thresholdTiers(terms){
 function estimateOffer(o,amount,category){
   const label=(o.enDiscountLabel||'')+' '+o.discountLabel, terms=o.terms||'';
   const caveats=[];
-  if(/登記|register/i.test(terms))caveats.push(L('需要登記','Registration required'));
+  if(needsReg(o))caveats.push(L('需要登記','Registration required'));
   if(/上限|最高|名額|先到先得|cap|quota/i.test(terms))caveats.push(L('有上限／名額','Cap / quota applies'));
   if(/指定|designated/i.test(o.merchant+terms))caveats.push(L('只限指定商戶／貨品','Designated merchants/items only'));
   if(/累積/.test(terms))caveats.push(L('有累積簽賬門檻','Cumulative-spend threshold applies'));
