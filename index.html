@@ -44,6 +44,13 @@ h2.section{font-size:18px;margin:22px 0 4px}
 .bigBtn{padding:12px 20px;border:0;border-radius:10px;background:#2e9e5b;color:#fff;font-size:16px;font-weight:600;cursor:pointer}
 .note{color:#667085}
 footer{text-align:center;padding:24px;font-size:14px}
+.calcRow{display:flex;gap:10px;align-items:center}
+.calcRank{width:28px;height:28px;border-radius:50%;background:#fef3c7;color:#92400e;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}
+.calcBest{border:2px solid #d97706}
+.calcVal{margin-left:auto;text-align:right;flex:none}
+.calcVal b{color:#b45309;font-size:17px}
+.calcCaveat{color:#b45309;font-size:13px}
+input[type=number],input[type=text]{width:100%;padding:12px;border:1px solid #d5dbe3;border-radius:10px;font-size:16px;margin:6px 0}
 </style>
 </head>
 <body>
@@ -66,12 +73,14 @@ const CARDS=[{"id": "hsbc-red", "bank": "滙豐 HSBC", "name": "滙豐 Red 信�
 const CARD_BY_ID={}; CARDS.forEach(c=>CARD_BY_ID[c.id]=c);
 const TABS=[
  {id:'offers',zh:'優惠',en:'Offers',color:'#0e7c86'},
+ {id:'calc',zh:'計數',en:'Best card',color:'#d97706'},
  {id:'welcome',zh:'迎新',en:'Welcome',color:'#e4572e'},
  {id:'nearby',zh:'附近',en:'Nearby',color:'#2e9e5b'},
  {id:'cards',zh:'我的卡',en:'My Cards',color:'#3b6fd4'},
  {id:'saved',zh:'已儲存',en:'Saved',color:'#8e44ad'}];
 const CATS={Dining:['餐飲','Dining'],Shopping:['購物','Shopping'],Travel:['旅遊','Travel'],Online:['網上','Online'],Groceries:['超市','Groceries'],Entertainment:['娛樂','Entertainment'],Transport:['交通','Transport']};
 let offers=[],lang='zh',tab='offers',cat='All',type='all',query='',pos=null,posMsg='';
+let calcCat='Dining',calcAmt='500',calcMerchant='';
 let held=new Set(JSON.parse(localStorage.getItem('cj-held')||'[]'));
 let saved=new Set(JSON.parse(localStorage.getItem('cj-saved')||'[]'));
 const $=id=>document.getElementById(id);
@@ -115,6 +124,114 @@ function chips(items,current,attr){
 function renderTabs(){
   $('tabs').innerHTML=TABS.map(t=>`<button data-tab="${t.id}" class="${tab===t.id?'active':''}" style="${tab===t.id?'background:'+t.color:''}">${lang==='en'?t.en:t.zh}</button>`).join('');
 }
+
+// ---- Best-card calculator (same heuristics as the app) ----
+function parseNum(x){return parseFloat(String(x).replace(/,/g,''));}
+function thresholdTiers(terms){
+  const pairs=[];
+  const tl=terms.match(/滿((?:HK\$|\$)[\d,]+(?:／(?:HK\$|\$)?[\d,]+)+)[^。；]{0,20}?分別[^。；]{0,20}?((?:HK\$|\$)[\d,]+(?:／(?:HK\$|\$)?[\d,]+)+)/);
+  if(tl){
+    const th=[...tl[1].matchAll(/[\d,]+/g)].map(m=>parseNum(m[0]));
+    const rw=[...tl[2].matchAll(/[\d,]+/g)].map(m=>parseNum(m[0]));
+    th.forEach((t,i)=>{if(rw[i])pairs.push([t,rw[i]]);});
+  }
+  const patterns=[
+    /滿(?:HK\$|\$)([\d,]+)[^。；]{0,40}?(?:即減|減|送|享|獲|回贈|獎|可換|換)(?:HK\$|\$)?([\d,]+)/g,
+    /滿(?:HK\$|\$)([\d,]+)[^。；]{0,30}?價值(?:HK\$|\$)([\d,]+)/g,
+    /(?:增值|簽賬|消費|交稅)(?:HK\$|\$)([\d,]+)(?:回贈|減|送)(?:HK\$|\$)([\d,]+)/g,
+    /(?:達|簽賬|消費|累積[^。；]{0,14}?)(?:HK\$|\$)([\d,]+)(?:或以上|起)?[^。；]{0,90}?(?:享|獲|減|送|換|回贈)(?:HK\$|\$)([\d,]+)/g];
+  patterns.forEach(re=>{for(const m of terms.matchAll(re))pairs.push([parseNum(m[1]),parseNum(m[2])]);});
+  const best={};
+  pairs.forEach(([t,r])=>{if(t>0&&r>0)best[t]=Math.max(best[t]||0,r);});
+  return Object.entries(best).map(([t,r])=>[parseFloat(t),r]).sort((a,b)=>a[0]-b[0]);
+}
+function estimateOffer(o,amount,category){
+  const label=(o.enDiscountLabel||'')+' '+o.discountLabel, terms=o.terms||'';
+  const caveats=[];
+  if(/登記|register/i.test(terms))caveats.push(L('需要登記','Registration required'));
+  if(/上限|最高|名額|先到先得|cap|quota/i.test(terms))caveats.push(L('有上限／名額','Cap / quota applies'));
+  if(/指定|designated/i.test(o.merchant+terms))caveats.push(L('只限指定商戶／貨品','Designated merchants/items only'));
+  if(/累積/.test(terms))caveats.push(L('有累積簽賬門檻','Cumulative-spend threshold applies'));
+  if(/買[12]送[12]|buy [12] get [12]/i.test(label))
+    return {value:amount*0.5,how:'BOGO ~50%',caveats:[...caveats,L('只限指定貨品／日子','Specific items/days only')]};
+  const jpy=[...o.discountLabel.matchAll(/JPY([\d,]+)/g)].map(m=>parseNum(m[1]));
+  if(jpy.length>=2)
+    return {value:Math.min(amount*Math.min(...jpy)/Math.max(...jpy),30),how:'JPY600 back (~HK$30)',caveats};
+  const mr=label.match(/HK\$([\d.]+)\s*=\s*([\d.]+)\s*(?:里|miles)/i);
+  if(mr){const miles=amount/parseNum(mr[1])*parseNum(mr[2]);
+    return {value:miles*0.1,how:Math.round(miles)+' miles @HK$0.10',caveats};}
+  const me=terms.match(/約HK\$([\d.]+)=1里/);
+  if(me&&o.discountLabel.includes('分')){const miles=amount/parseNum(me[1]);
+    return {value:miles*0.1,how:Math.round(miles)+' miles equiv.',caveats};}
+  const pp=terms.match(/約([\d.]+)%回贈/);
+  if(pp&&o.discountLabel.includes('分'))
+    return {value:amount*parseNum(pp[1])/100,how:'points ~'+pp[1]+'%',caveats};
+  if(/0%.*(外幣|foreign)/i.test(label))
+    return {value:amount*0.0195,how:'~1.95% FX fee saved',caveats:[...caveats,L('假設慳返約 1.95% 外幣手續費','Assumes ~1.95% typical FX fee saved')]};
+  let pcts=[...label.matchAll(/([\d.]+)%/g)].map(m=>parseFloat(m[1]));
+  label.split(/[·／/]/).forEach(seg=>{
+    const p=seg.match(/([\d.]+)%/); if(!p)return;
+    if(category==='Dining'&&/餐飲|dining/i.test(seg))pcts=[parseFloat(p[1])];
+    if((category==='Online'||category==='Travel'||category==='overseas')&&/網上|旅遊|海外|online|travel|overseas/i.test(seg))pcts=[parseFloat(p[1])];
+  });
+  if(pcts.length&&Math.max(...pcts)>0){
+    const pct=Math.max(...pcts);
+    const single=terms.match(/(?:單一|單筆|單次)[^。；]{0,16}?滿(?:HK\$|\$)([\d,]+)[^。；]{0,30}?[\d.]+%/);
+    if(single&&amount<parseNum(single[1]))
+      return {value:0,how:pct+'% — needs HK$'+single[1]+'+ single spend',caveats};
+    let value=amount*pct/100;
+    const cap=label.match(/(?:最高減|最高|每週最高減|每月高達|max(?:imum)?)\s*(?:HK\$|\$)([\d,]+)/i)
+      ||terms.match(/(?:回贈上限|上限|最高回贈|每月最多|每日最多)[^。；]{0,24}?(?:HK\$|\$)([\d,]+)/);
+    if(cap)value=Math.min(value,parseNum(cap[1]));
+    return {value,how:pct+'%',caveats};
+  }
+  const tiers=thresholdTiers(terms);
+  if(tiers.length){
+    const ok=tiers.filter(([t])=>amount>=t);
+    if(ok.length){const [t,r]=ok[ok.length-1];
+      return {value:Math.min(r,amount),how:'HK$'+r+' on HK$'+t+'+',caveats};}
+    return {value:0,how:'Needs HK$'+tiers[0][0]+'+ spend',caveats};
+  }
+  const fixed=label.match(/(?:HK\$|\$)([\d,]+)/);
+  if(fixed){
+    const reward=parseNum(fixed[1]);
+    const ths=[...terms.matchAll(/(?:滿|達|簽賬|累積[^。；]{0,14}?)(?:HK\$|\$)([\d,]+)/g)]
+      .map(m=>parseNum(m[1])).filter(x=>x>reward);
+    if(ths.length&&amount<Math.min(...ths))
+      return {value:0,how:'Needs HK$'+Math.min(...ths)+'+ spend',caveats};
+    return {value:Math.min(reward,amount),how:'HK$'+reward+' fixed',caveats};
+  }
+  const rough=Math.min(o.valueScore,50);
+  return {value:amount*rough/100,how:'~'+rough+'%',caveats:[...caveats,L('粗略估算','Rough estimate')]};
+}
+const GENERIC_MERCHANT=/任何|本地餐飲|本地餐廳|本地及海外|海外|外幣|實體店|網上購物|內地及海外|本地港幣簽賬|任何零售/;
+function calcRanking(){
+  const amount=parseFloat(String(calcAmt).replace(/[^0-9.]/g,''))||0;
+  if(amount<=0)return {amount,rows:[]};
+  const q=calcMerchant.trim().toLowerCase();
+  const matching=offers.filter(o=>{
+    if(o.welcome||!live(o))return false;
+    if(calcCat==='overseas'){if(!isOverseas(o))return false;}
+    else if(o.category!==calcCat)return false;
+    if(q){
+      const hit=(o.merchant+o.title+(o.enTitle||'')).toLowerCase().includes(q);
+      if(!hit&&!GENERIC_MERCHANT.test(o.merchant))return false;
+    }
+    return true;
+  });
+  const cards=held.size?CARDS.filter(c=>held.has(c.id)):CARDS;
+  const rows=cards.map(card=>{
+    let best=null;
+    matching.forEach(o=>{
+      if(!(o.eligibleCardIds||[]).includes(card.id))return;
+      const est=estimateOffer(o,amount,calcCat);
+      if(!best||est.value>best.est.value)best={card,o,est};
+    });
+    return best;
+  }).filter(Boolean).sort((a,b)=>b.est.value-a.est.value).slice(0,12);
+  return {amount,rows};
+}
+
 function render(){
   renderTabs();
   $('tagline').textContent=L('香港信用卡優惠，每日更新','Hong Kong credit card offers, updated daily');
@@ -134,6 +251,29 @@ function render(){
       &&(!q||(o.title+(o.enTitle||'')+o.merchant).toLowerCase().includes(q)))
       .sort((a,b)=>b.valueScore-a.valueScore);
     h+=rows.map(o=>offerCard(o)).join('')||`<p>${L('冇符合嘅優惠。','No matching offers.')}</p>`;
+  }else if(tab==='calc'){
+    const cats=[...Object.keys(CATS),'overseas'];
+    h+=`<h2 class="section">${L('邊張卡最抵？','Which card is best?')}</h2>`;
+    h+=`<p class="note">${L('只係按現有優惠估算，里數以每里 HK$0.10 計。上限、門檻、登記同指定商戶要求會影響實際回贈，消費前請查閱優惠條款。','Estimates only, based on live offers. Miles valued at HK$0.10 each. Caps, thresholds, registration and designated-merchant rules can change the real reward — always check the offer terms.')}</p>`;
+    h+=`<div class="chips">${cats.map(c=>`<button data-calccat="${c}" class="${calcCat===c?'active':''}" style="${calcCat===c?'background:#d97706;border-color:#d97706':''}">${c==='overseas'?'✈ '+L('海外','Overseas'):L(CATS[c][0],CATS[c][1])}</button>`).join('')}</div>`;
+    h+=`<input id="calcAmt" type="number" inputmode="decimal" placeholder="${L('金額（HK$）','Amount (HK$)')}" value="${esc(calcAmt)}">`;
+    h+=`<div class="chips">${[100,300,500,1000,3000].map(p=>`<button data-calcpreset="${p}" class="${parseFloat(calcAmt)===p?'active':''}" style="${parseFloat(calcAmt)===p?'background:#d97706;border-color:#d97706':''}">HK$${p}</button>`).join('')}</div>`;
+    h+=`<input id="calcMerchant" type="text" placeholder="${L('商戶（可選，例如 Starbucks）','Merchant (optional, e.g. Starbucks)')}" value="${esc(calcMerchant)}">`;
+    h+=`<p class="note">${held.size?L('按你持有嘅卡排名','Ranking your held cards'):L('未揀卡 — 暫按全部卡排名。喺「我的卡」揀你嘅卡就有個人排名。','No cards picked yet — ranking all cards. Pick yours in My Cards for a personal ranking.')}</p>`;
+    const {amount,rows}=calcRanking();
+    if(amount<=0)h+=`<p>${L('入消費金額就會出排名。','Enter an amount to see the ranking.')}</p>`;
+    else if(!rows.length)h+=`<p>${L('呢個類別/商戶暫時冇配對優惠，試下其他類別或清除商戶。','No matching offers for this category/merchant yet. Try another category or clear the merchant.')}</p>`;
+    else h+=rows.map((r,i)=>`<div class="card ${i===0?'calcBest':''}"><div class="calcRow">
+      <div class="calcRank">${i+1}</div>
+      <div><span class="badge" style="background:${r.card.color}">${esc(r.card.name)}</span>${i===0?' 🏆 '+L('最抵','BEST'):''}
+      <h3>${esc(label(r.o))} · ${esc(merchant(r.o))}</h3>
+      <div class="meta">${esc(title(r.o))} · ${L('至','Until')} ${esc(r.o.expiry)}</div>
+      ${r.est.caveats.length?`<div class="calcCaveat">⚠ ${esc([...new Set(r.est.caveats)].join(' · '))}</div>`:''}
+      <div><a href="${esc(r.o.sourceUrl)}" target="_blank" rel="noopener">${L('優惠條款／來源','Offer terms / source')}</a></div></div>
+      <div class="calcVal"><b>${L('估計價值','Est. value')} HK$${r.est.value.toFixed(r.est.value>=100?0:1)}</b>
+      <div>${(r.est.value/amount*100).toFixed(1)}% ${L('實際回贈率','effective')}</div>
+      <div class="meta">${esc(r.est.how)}</div></div>
+      </div></div>`).join('');
   }else if(tab==='welcome'){
     const rows=offers.filter(o=>o.welcome&&live(o)).sort((a,b)=>b.valueScore-a.valueScore);
     h+=`<p class="note">${L('迎新優惠按價值排序，申請前請查閱銀行條款。','Welcome offers sorted by value. Check bank terms before applying.')}</p>`;
@@ -167,14 +307,18 @@ function render(){
       ()=>{posMsg=L('定位失敗，請允許瀏覽器定位權限。','Location failed. Please allow location permission.');render();},
       {enableHighAccuracy:true,timeout:10000});
   });
+  const ca=$('calcAmt'); if(ca)ca.addEventListener('input',()=>{calcAmt=ca.value;const p=ca.selectionStart;render();const n=$('calcAmt');n.focus();try{n.setSelectionRange(p,p);}catch(e){}});
+  const cm=$('calcMerchant'); if(cm)cm.addEventListener('input',()=>{calcMerchant=cm.value;const p=cm.selectionStart;render();const n=$('calcMerchant');n.focus();n.setSelectionRange(p,p);});
 }
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-tab],[data-cat],[data-type],[data-save],[data-card]');
+  const t=e.target.closest('[data-tab],[data-cat],[data-type],[data-save],[data-card],[data-calccat],[data-calcpreset]');
   if(!t)return;
   if(t.dataset.tab)tab=t.dataset.tab;
   else if(t.dataset.cat)cat=t.dataset.cat;
   else if(t.dataset.type)type=t.dataset.type;
   else if(t.dataset.save){const id=t.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);localStorage.setItem('cj-saved',JSON.stringify([...saved]));queueSync();}
+  else if(t.dataset.calccat)calcCat=t.dataset.calccat;
+  else if(t.dataset.calcpreset)calcAmt=t.dataset.calcpreset;
   else if(t.dataset.card){const id=t.dataset.card;held.has(id)?held.delete(id):held.add(id);localStorage.setItem('cj-held',JSON.stringify([...held]));queueSync();}
   render();
 });
