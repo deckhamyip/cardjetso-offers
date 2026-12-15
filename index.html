@@ -54,6 +54,9 @@ footer{text-align:center;padding:24px;font-size:14px}
 .calcVal b{color:#b45309;font-size:17px}
 .calcCaveat{color:#b45309;font-size:13px}
 input[type=number],input[type=text]{width:100%;padding:12px;border:1px solid #d5dbe3;border-radius:10px;font-size:16px;margin:6px 0}
+.guestGate{background:#fff;border:1px solid #d5dbe3;border-radius:14px;padding:20px;margin:16px 0;text-align:center}
+.guestGate h3{margin:4px 0}
+.guestGate button{padding:12px 22px;border:0;border-radius:10px;background:#e4572e;color:#fff;font-size:16px;font-weight:700;cursor:pointer}
 </style>
 </head>
 <body>
@@ -100,6 +103,8 @@ const merchant=o=>lang==='en'?(MERCHANT_EN[o.merchant]||o.merchant):o.merchant;
 const hasBranches=o=>(o.locations&&o.locations.length)||(o.lat!=null&&o.lng!=null);
 const isOnline=o=>o.district==='Online'||o.category==='Online';
 const heldMatch=o=>!held.size||(o.eligibleCardIds||[]).some(id=>held.has(id));
+const isGuest=()=>!authUser;
+function guestGate(){return `<div class="guestGate"><div style="font-size:24px">🔒</div><h3>${L('登入睇全部','Sign in to see all')}</h3><p class="note">${L('未登記會員可以睇晒優惠頁。登入後可以睇全部迎新、附近、優惠計算、我的卡同已儲存。','Guests can browse the full Offers tab. Sign in to unlock Welcome, Nearby, Calculator, My Cards and Saved in full.')}</p><button data-guest-signin="1">${L('登入睇全部','Sign in to see all')} · Sign in to see all</button></div>`;}
 function distKm(a,b,c,d){const R=6371,p=Math.PI/180;const x=(c-a)*p,y=(d-b)*p;const h=Math.sin(x/2)**2+Math.cos(a*p)*Math.cos(c*p)*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h));}
 function nearest(o){
   if(!pos)return null; let best=null;
@@ -238,7 +243,7 @@ function calcRanking(){
       if(!best||est.value>best.est.value)best={card,o,est};
     });
     return best;
-  }).filter(Boolean).sort((a,b)=>b.est.value-a.est.value).slice(0,12);
+  }).filter(Boolean).sort((a,b)=>b.est.value-a.est.value).slice(0,isGuest()?1:12);
   return {amount,rows};
 }
 
@@ -253,9 +258,10 @@ function render(){
     h+=`<input id="q" type="search" placeholder="${L('搜尋商戶或優惠…','Search merchants or offers…')}" value="${esc(query)}">`;
     h+=chips(cats.map(c=>[c,c==='All'?L('全部','All'):L(CATS[c][0],CATS[c][1])]),cat,'cat');
     h+=chips([['all',L('全部類型','All types')],['citywide',L('全港優惠','Citywide')],['online',L('網上優惠','Online')],['branches',L('有分店','Has branches')],['overseas',L('海外可用','Usable overseas')]],type,'type');
-    if(held.size)h+=`<p class="note">${L('只顯示你持有嘅卡嘅優惠','Showing offers for your cards only')} (${held.size})</p>`;
+    if(isGuest())h+=guestGate();
+    else if(held.size)h+=`<p class="note">${L('只顯示你持有嘅卡嘅優惠','Showing offers for your cards only')} (${held.size})</p>`;
     const q=query.trim().toLowerCase();
-    const rows=offers.filter(o=>!o.welcome&&live(o)&&heldMatch(o)
+    const rows=offers.filter(o=>!o.welcome&&live(o)&&(isGuest()||heldMatch(o))
       &&(cat==='All'||o.category===cat)
       &&(type==='all'||(type==='citywide'&&o.district==='All districts')||(type==='online'&&isOnline(o))||(type==='branches'&&hasBranches(o))||(type==='overseas'&&isOverseas(o)))
       &&(!q||(o.title+(o.enTitle||'')+o.merchant).toLowerCase().includes(q)))
@@ -284,10 +290,19 @@ function render(){
       <div>${(r.est.value/amount*100).toFixed(1)}% ${L('實際回贈率','effective')}</div>
       <div class="meta">${esc(r.est.how)}</div></div>
       </div></div>`).join('');
+    if(isGuest())h+=`<p class="note">${L('例子','Example')}</p>`+guestGate();
   }else if(tab==='welcome'){
-    const rows=offers.filter(o=>o.welcome&&live(o)).sort((a,b)=>b.valueScore-a.valueScore);
-    h+=`<p class="note">${L('迎新優惠按價值排序，申請前請查閱銀行條款。','Welcome offers sorted by value. Check bank terms before applying.')}</p>`;
+    let rows=offers.filter(o=>o.welcome&&live(o)).sort((a,b)=>b.valueScore-a.valueScore);
+    if(isGuest())rows=rows.slice(0,1);
+    h+=`<p class="note">${isGuest()?L('例子','Example')+' · ':''}${L('迎新優惠按價值排序，申請前請查閱銀行條款。','Welcome offers sorted by value. Check bank terms before applying.')}</p>`;
     h+=rows.map(o=>offerCard(o)).join('')||`<p>${L('暫時冇迎新優惠。','No welcome offers right now.')}</p>`;
+    if(isGuest())h+=guestGate();
+  }else if(tab==='nearby'&&isGuest()){
+    const base=offers.filter(o=>!o.welcome&&live(o)&&!isOnline(o));
+    const ex=base.filter(hasBranches).sort((a,b)=>b.valueScore-a.valueScore)[0]
+      ||base.filter(o=>o.district==='All districts').sort((a,b)=>b.valueScore-a.valueScore)[0];
+    h+=`<h2 class="section">${L('附近優惠','Nearby offers')}</h2><p class="note">${L('例子','Example')}</p>`;
+    h+=(ex?offerCard(ex):`<p>${L('冇附近優惠。','No nearby offers.')}</p>`)+guestGate();
   }else if(tab==='nearby'){
     h+=`<button class="bigBtn" id="geoBtn">📍 ${L('用我嘅位置','Use my location')}</button>`;
     if(posMsg)h+=`<p class="note">${esc(posMsg)}</p>`;
@@ -300,14 +315,24 @@ function render(){
       ||`<p>${L('冇分店優惠。','No branch offers.')}</p>`;
     h+=`<h2 class="section">${L('全港通用','Citywide')}</h2>`;
     h+=city.map(o=>offerCard(o)).join('')||`<p>${L('冇全港通用優惠。','No citywide offers.')}</p>`;
+  }else if(tab==='cards'&&isGuest()){
+    const c=CARDS[0];
+    h+=`<p class="note">${L('例子','Example')} · ${L('撳你持有嘅卡，優惠頁會只顯示啱你嘅優惠。登入後會同步到你帳戶。','Tap the cards you hold; the Offers tab will show only matching offers. Sign in to sync with your account.')}</p>`;
+    h+=`<div class="grid"><div class="creditcard held" data-guest-signin="1" style="background:${c.color}"><div class="bank">${esc(c.bank)}</div><div class="name">${esc(c.name)}</div><div class="bank">${L(CARD_TYPES[c.type][0],CARD_TYPES[c.type][1])}</div></div></div>`+guestGate();
   }else if(tab==='cards'){
     h+=`<p class="note">${L('撳你持有嘅卡，優惠頁會只顯示啱你嘅優惠。登入後會同步到你帳戶。','Tap the cards you hold; the Offers tab will show only matching offers. Sign in to sync with your account.')} (${held.size}/29)</p>`;
     h+=`<div class="chips"><button data-cardtype="all" class="${cardType==='all'?'active':''}" style="${cardType==='all'?'background:#3b6fd4;border-color:#3b6fd4':''}">${L('全部','All')}</button>${Object.entries(CARD_TYPES).map(([k,v])=>`<button data-cardtype="${k}" class="${cardType===k?'active':''}" style="${cardType===k?'background:#3b6fd4;border-color:#3b6fd4':''}">${L(v[0],v[1])}</button>`).join('')}</div>`;
     h+=`<div class="grid">${CARDS.filter(c=>cardType==='all'||c.type===cardType).map(c=>`<div class="creditcard ${held.has(c.id)?'held':''}" data-card="${c.id}" style="background:${c.color}">
       <span class="tick">${held.has(c.id)?'✓':''}</span><div class="bank">${esc(c.bank)}</div><div class="name">${esc(c.name)}</div><div class="bank">${c.type?L(CARD_TYPES[c.type][0],CARD_TYPES[c.type][1]):''}</div></div>`).join('')}</div>`;
   }else if(tab==='saved'){
-    const rows=offers.filter(o=>saved.has(o.id)&&live(o)).sort((a,b)=>b.valueScore-a.valueScore);
+    let rows=offers.filter(o=>saved.has(o.id)&&live(o)).sort((a,b)=>b.valueScore-a.valueScore);
+    if(isGuest()){
+      if(!rows.length)rows=offers.filter(o=>!o.welcome&&live(o)).sort((a,b)=>b.valueScore-a.valueScore);
+      rows=rows.slice(0,1);
+      h+=`<p class="note">${L('例子','Example')}</p>`;
+    }
     h+=rows.map(o=>offerCard(o)).join('')||`<p>${L('未有已儲存優惠，撳優惠右上角☆儲存。','No saved offers yet. Tap ☆ on an offer to save it.')}</p>`;
+    if(isGuest())h+=guestGate();
   }
   $('content').innerHTML=h;
   const q=$('q'); if(q){q.addEventListener('input',()=>{query=q.value;const p=q.selectionStart;render();const n=$('q');n.focus();n.setSelectionRange(p,p);});}
@@ -322,8 +347,9 @@ function render(){
   const cm=$('calcMerchant'); if(cm)cm.addEventListener('input',()=>{calcMerchant=cm.value;const p=cm.selectionStart;render();const n=$('calcMerchant');n.focus();n.setSelectionRange(p,p);});
 }
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-tab],[data-cat],[data-type],[data-save],[data-card],[data-calccat],[data-calcpreset],[data-cardtype]');
+  const t=e.target.closest('[data-tab],[data-cat],[data-type],[data-save],[data-card],[data-calccat],[data-calcpreset],[data-cardtype],[data-guest-signin]');
   if(!t)return;
+  if(t.dataset.guestSignin){openAuthPanel();return;}
   if(t.dataset.tab)tab=t.dataset.tab;
   else if(t.dataset.cat)cat=t.dataset.cat;
   else if(t.dataset.type)type=t.dataset.type;
@@ -379,19 +405,23 @@ async function initAuth(){
   if(!sb)return;
   const {data}=await sb.auth.getSession();
   authUser=data&&data.session?data.session.user:null;
-  renderAuth();
+  renderAuth();render();
   if(authUser)loadAccountData();
   sb.auth.onAuthStateChange((event,session)=>{
     const was=authUser&&authUser.id;
     authUser=session?session.user:null;
-    renderAuth();
+    renderAuth();render();
     if(authUser&&authUser.id!==was)loadAccountData();
   });
 }
+function openAuthPanel(){
+  $('authPanel').style.display='';
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(!sb)authMsg(L('登入服務載入失敗，請稍後再試。','Sign-in service failed to load. Please try again later.'));
+}
 $('authBtn').addEventListener('click',()=>{
   const panel=$('authPanel');
-  panel.style.display=panel.style.display==='none'?'':'none';
-  if(!sb)authMsg(L('登入服務載入失敗，請稍後再試。','Sign-in service failed to load. Please try again later.'));
+  if(panel.style.display==='none')openAuthPanel();else panel.style.display='none';
 });
 $('sendCodeBtn').addEventListener('click',async()=>{
   if(!sb)return;
@@ -415,7 +445,7 @@ $('verifyBtn').addEventListener('click',async()=>{
   authMsg('');
   $('authStep2').style.display='none';$('authStep1').style.display='';
 });
-$('signOutBtn').addEventListener('click',async()=>{if(sb)await sb.auth.signOut();authUser=null;renderAuth();});
+$('signOutBtn').addEventListener('click',async()=>{if(sb)await sb.auth.signOut();authUser=null;renderAuth();render();});
 initAuth();
 
 fetch(FEED+'?t='+Date.now()).then(r=>r.json()).then(d=>{offers=d.offers||[];render();})
