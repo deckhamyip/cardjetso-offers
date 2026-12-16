@@ -120,7 +120,7 @@ function offerCard(o,extra){
   const more=(o.eligibleCardIds||[]).length>4?`<span style="background:#667085">+${o.eligibleCardIds.length-4}</span>`:'';
   const cw=o.district==='All districts'&&!hasBranches(o)?`<span class="badge citywide">📍 ${L('全港適用','Citywide')}</span>`:'';
   const reg=needsReg(o)?`<span class="badge regBadge">⚠ ${L('需要登記','Registration required')}</span>`:'';
-  const regBtn=needsReg(o)?`<p class="regNote">${L('消費前記得先登記，唔登記可能冇回贈。','Register before spending, or the reward may not count.')}</p><p><a class="regBtn" href="${esc(o.registrationUrl||o.sourceUrl)}" target="_blank" rel="noopener">${o.registrationUrl?L('前往登記','Register now'):L('前往登記／詳情','Register / details')}</a></p>`:'';
+  const regBtn=needsReg(o)?`<p class="regNote">${L('消費前記得先登記，唔登記可能冇回贈。','Register before spending, or the reward may not count.')}</p>${o.registrationUrl?`<p><a class="regBtn" href="${esc(o.registrationUrl)}" target="_blank" rel="noopener">${L('去發卡機構官網登記','Register on issuer official site')}</a></p>`:`<p class="regNote">${L('請喺發卡機構 App／官網登記（睇條款）。','Register in the issuer app / official site (see terms).')}</p>`}`:'';
   return `<div class="card">
     <button class="saveBtn ${saved.has(o.id)?'on':''}" data-save="${esc(o.id)}" title="${L('儲存','Save')}">${saved.has(o.id)?'★':'☆'}</button>
     <span class="badge">${esc(label(o))}</span>${cw}${reg}
@@ -129,7 +129,7 @@ function offerCard(o,extra){
     <p>${esc(terms(o))}</p>
     <div class="elig">${elig}${more}</div>
     ${regBtn}
-    ${o.welcome?`<p><a class="regBtn" style="background:#e4572e" href="${esc(o.applyUrl||o.sourceUrl)}" target="_blank" rel="noopener">${o.applyUrl?L('立即申請','Apply now'):L('立即申請／詳情','Apply / details')}</a></p><p class="note">${L('申請連結將來可能含推廣連結。申請前請先查閱銀行條款。','Apply links may contain affiliate links in future. Always check the bank terms before applying.')}</p>`:''}
+    ${o.welcome?`<p><a class="regBtn" style="background:#e4572e" href="${esc(o.applyUrl||o.sourceUrl)}" target="_blank" rel="noopener">${o.applyVia?L('經'+o.applyVia+'申請（指定渠道先有迎新禮品）','Apply via '+(o.enApplyVia||o.applyVia)+' (required channel for this welcome gift)'):o.applyUrl?L('去發卡機構官網申請','Apply on issuer official site'):L('迎新詳情（來源）','Welcome offer details (source)')}</a></p><p class="note">${L('申請連結將來可能含推廣連結。申請前請先查閱銀行條款。','Apply links may contain affiliate links in future. Always check the bank terms before applying.')}</p>`:''}
     <p><a href="${esc(o.sourceUrl)}" target="_blank" rel="noopener">${L('優惠來源','Offer source')}</a></p>
   </div>`;
 }
