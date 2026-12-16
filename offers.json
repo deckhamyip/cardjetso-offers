@@ -488,7 +488,8 @@
       "enTerms": "You must first register for the Hang Seng MMPOWER +FUN Dollars rewards programme and accumulate HK$3,000 in eligible retail spending per month (full-time university/college students are exempt from this threshold). Online fashion, online entertainment and designated merchants earn up to 8% back, other online shopping up to 5%, with a monthly extra rebate cap of $500 +FUN Dollars.",
       "enDiscountLabel": "Up to 8% rebate",
       "overseasUsable": false,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.hangseng.com/zh-hk/personal/cards/products/mmpower-card/"
     },
     {
       "category": "Dining",
@@ -510,7 +511,8 @@
       "enTerms": "You must successfully register for the +FUN Dollars rewards programme and accumulate HK$6,000 in eligible spending per month to earn up to 5% +FUN Dollars on local dining. Total monthly rebate is capped at $500 +FUN Dollars.",
       "enDiscountLabel": "Up to 5% rebate",
       "overseasUsable": false,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.hangseng.com/zh-hk/personal/cards/products/travel-plus-card/?dclid=CLaCiuCM74kDFX9fDwIdwmkMfA"
     },
     {
       "category": "Entertainment",
@@ -7040,7 +7042,8 @@
       "enTerms": "You must register once via DBS Card+. With eligible retail spending of HK$20,000 in the same month, overseas foreign currency spending earns as low as HK$2 = 1 mile; the extra reward is capped at DBS$240 per month. E-wallet spending counts only for the first HK$5,000.",
       "enDiscountLabel": "From HK$2 = 1 mile",
       "overseasUsable": true,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/BlackMC_CVP_2026_TnC_EN.pdf"
     },
     {
       "id": "amex-explorer-fx-points",
@@ -7062,7 +7065,8 @@
       "enTerms": "You must register once before spending. The first HK$10,000 of eligible foreign currency spending each quarter earns up to 10.75 points per HK$1 (about HK$1.68 = 1 mile). Transactions must be settled in foreign currency; HKD-converted/DCC transactions are excluded and currency conversion fees apply.",
       "enDiscountLabel": "Up to 10.75 points/HK$1",
       "overseasUsable": true,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.americanexpress.com/content/dam/amex/hk/en/staticassets/pdf/cards/explorer-credit-card/MRTnC_ENG.pdf?extlink=HO-Email-null-explorer-mrtnc_eng"
     },
     {
       "id": "welab-overseas-2pct",
@@ -7084,7 +7088,8 @@
       "enTerms": "WeLab Global Wallet debit card: Mainland and overseas spending earns 1% year-round rebate plus 1% extra rebate (until 28 February 2027), capped at HK$200 per transaction; you must register for the year-round rebate in the WeLab App.",
       "enDiscountLabel": "Up to 2% cashback",
       "overseasUsable": true,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.welab.bank/en/feature/fly-n-dine/"
     },
     {
       "id": "sim-world-online-overseas-8pct",
@@ -7127,7 +7132,8 @@
       "enTerms": "You must register via the Dah Sing App or website, limited to the first 8,000 registrants. Local dining earns 5%, and online/travel/overseas earns 3%; each phase requires a single spend of HK$300 or more and accumulated eligible spending of HK$6,000, with a cap of HK$300 per phase and HK$900 in total.",
       "enDiscountLabel": "Dining 5% · Online travel 3%",
       "overseasUsable": true,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.dahsing.com/pdf/credit_card/cc_wmm_tnc_tc.pdf"
     },
     {
       "id": "bea-goal-extra-6pct",
@@ -7187,7 +7193,8 @@
       ],
       "enDiscountLabel": "Extra 6% RewardCash",
       "overseasUsable": false,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.redhotoffers.hsbc.com.hk/media/116229445/2026-Red-Hot-Shopping-Special-Sogo_Tnc_TC.pdf"
     },
     {
       "category": "Dining",
@@ -8819,7 +8826,8 @@
       ],
       "enDiscountLabel": "Extra $15 RewardCash with 4 stamps",
       "overseasUsable": false,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://forms.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/red/terms-and-conditions-mcdonald.pdf"
     },
     {
       "category": "Transport",
@@ -22509,7 +22517,8 @@
       "enTerms": "Register first for the 2026 cashback programme on DBS Card+, with eligibility starting the day after successful registration; a single net transaction in a designated category must be HK$300 or more. Monthly spending eligible for the 5% cashback is capped at the first HK$8,000 for Visa Signature and HK$4,000 for Visa Platinum, and restaurants inside hotels, department stores or clubs do not count as dining.",
       "enDiscountLabel": "Up to 5% in designated categories",
       "overseasUsable": false,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.dbs.com.hk/personal/support/card-new-dbs-dollar-reward-scheme.html"
     },
     {
       "category": "Dining",
@@ -22690,7 +22699,8 @@
       "enTerms": "Register first on the Standard Chartered website (limited to the first 3,500 successful registrants, one card per person), then pay with a physical card in a single HK$8,000 or more transaction at a designated telecom store to buy an iPhone on a 36-month merchant interest-free instalment plan, with the statement merchant description starting with \"APPLE IPHONE\" or \"APPLE PRODUCT\". Cathay Mastercard holders earn 2,500 miles and other eligible cardholders earn HK$250 cashback, once per person, and online store and e-wallet transactions do not qualify.",
       "enDiscountLabel": "Extra HK$250 rebate / 2,500 miles on Cathay card",
       "overseasUsable": false,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://av.sc.com/hk/content/docs/hk-smartphone-limited-time-offer-tnc.pdf"
     },
     {
       "category": "Travel",
@@ -24428,7 +24438,8 @@
       "enTerms": "Register first for \"Meal Rewards\" (「餐餐賞」) in the WeLab Bank App, then accumulate eligible local and overseas dining spending with a WeLab Global Wallet debit card: HK$150 for HK$3,000, HK$400 in total for HK$8,000, and up to HK$1,000 in total for HK$15,000. This is the existing-cardholder version and cannot be used together with the new-customer welcome version.",
       "enDiscountLabel": "HK$1,000 reward on HK$15,000 cumulative dining",
       "overseasUsable": true,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.welab.bank/zh/feature/fly-n-dine/"
     },
     {
       "category": "Dining",
@@ -32160,7 +32171,9 @@
       "enTerms": "New Citi credit card customers must apply via MoneySmart and be approved by 31 January 2027, then accumulate HK$4,000 in recognised spending within 30 days of card approval to choose a HK$2,000 PARKnSHOP e-voucher or one of eight reward options. The MoneySmart reward redemption form must be submitted by 10 January 2027.",
       "welcomeCategory": "Travel",
       "enDiscountLabel": "HK$2,000 voucher",
-      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/citi-cash-back-card?affiliate_id=31"
+      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/citi-cash-back-card?affiliate_id=31",
+      "applyVia": "MoneySmart",
+      "enApplyVia": "MoneySmart"
     },
     {
       "category": "Welcome",
@@ -32183,7 +32196,9 @@
       "enTerms": "New Citi credit card customers must apply via MoneySmart and be approved by 31 January 2027, then accumulate HK$4,000 in recognised spending within 30 days of card approval to choose a HK$2,000 PARKnSHOP e-voucher or one of eight reward options. The MoneySmart reward redemption form must be submitted by 10 January 2027.",
       "welcomeCategory": "Travel",
       "enDiscountLabel": "HK$2,000 voucher",
-      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/ctp-hk-cc-hotpick-ms"
+      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/ctp-hk-cc-hotpick-ms",
+      "applyVia": "MoneySmart",
+      "enApplyVia": "MoneySmart"
     },
     {
       "category": "Welcome",
@@ -32294,7 +32309,9 @@
       "enTerms": "New Mox customers must open an account via MoneySmart with a designated invitation code (MOXFLASHMS3 / MOXPHONEMS / MOXTAXMS) and get their card approved between 15 and 21 December 2026: HK$500 cash or a HK$500 Apple Store gift card on approval with no spending required; a further HK$1,200 cash or other rewards on HK$2,000 spending within 30 days of approval with MOXFLASHMS3, or HK$2,000 cash or other rewards on HK$9,000 spending with MOXPHONEMS; plus HK$500 cashback for depositing HK$50,000 within 7 days of account opening and keeping it for 30 days. The MoneySmart reward redemption form must be submitted by 31 March 2027.",
       "welcomeCategory": "Shopping",
       "enDiscountLabel": "Up to HK$3,100 cash",
-      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/ctp-hk-cc-hotpick-ms"
+      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/ctp-hk-cc-hotpick-ms",
+      "applyVia": "MoneySmart",
+      "enApplyVia": "MoneySmart"
     },
     {
       "category": "Welcome",
@@ -32317,7 +32334,9 @@
       "enTerms": "New Mox customers must open an account via MoneySmart with a designated invitation code (MOXFLASHMS3 / MOXPHONEMS / MOXTAXMS) and get their card approved between 15 and 21 December 2026: HK$500 cash or a HK$500 Apple Store gift card on approval with no spending required; a further HK$1,200 cash or other rewards on HK$2,000 spending within 30 days of approval with MOXFLASHMS3, or HK$2,000 cash or other rewards on HK$9,000 spending with MOXPHONEMS; plus HK$500 cashback for depositing HK$50,000 within 7 days of account opening and keeping it for 30 days. The MoneySmart reward redemption form must be submitted by 31 March 2027.",
       "welcomeCategory": "Online",
       "enDiscountLabel": "Up to HK$3,100 cash",
-      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/mox-credit-card?affiliate_id=31"
+      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/mox-credit-card?affiliate_id=31",
+      "applyVia": "MoneySmart",
+      "enApplyVia": "MoneySmart"
     },
     {
       "category": "Welcome",
@@ -32340,7 +32359,7 @@
       "enTerms": "New credit card customers who accumulate HK$5,000 in eligible spending within 60 days of card issuance get $700 +FUN Dollars (existing customers get $300).",
       "welcomeCategory": "Dining",
       "enDiscountLabel": "HK$700 +FUN Dollars",
-      "applyUrl": "https://www.moneyhero.com.hk/en/cards/products/hang-seng-mmpower-world-mastercard"
+      "applyUrl": "https://www.hangseng.com/zh-hk/personal/cards/products/mmpower-card/"
     },
     {
       "category": "Welcome",
@@ -32473,7 +32492,9 @@
       "enTerms": "New customers applying for the DBS Eminent Card via MoneyHero get a HK$800 Apple Store gift card with no spending required (submit the MoneyHero reward redemption form within 7 days; offer period as shown on the MoneyHero page); plus the bank welcome offer: up to HK$600 cashback on the specified cumulative retail spending within 3 months of new card issuance, a further HK$240 subscription-service welcome offer, and HK$50 InstaRedeem for downloading DBS Card+ via the designated MoneyHero link and applying through it. Download and register DBS Card+ and confirm the physical card.",
       "welcomeCategory": "Shopping",
       "enDiscountLabel": "HK$800 gift card + HK$890",
-      "applyUrl": "https://www.moneyhero.com.hk/zh/credit-card/provider/DBS"
+      "applyUrl": "https://www.moneyhero.com.hk/zh/credit-card/provider/DBS",
+      "applyVia": "MoneyHero",
+      "enApplyVia": "MoneyHero"
     },
     {
       "category": "Welcome",
@@ -32496,7 +32517,9 @@
       "enTerms": "New customers must apply for the DBS Black World Mastercard via MoneyHero by 21 December 2026 to get a HK$2,000 Wellcome shopping voucher with no spending required (submit the MoneyHero reward redemption form within 7 days); plus the bank welcome offer, choose one: up to HK$600 cashback on HK$5,000 cumulative retail spending within 3 months of new card issuance plus one successful Flexi Shopping instalment, or up to 32,000 miles on HK$60,000 spending plus one successful Flexi Shopping instalment; a further HK$240 subscription-service welcome offer, and HK$50 InstaRedeem for downloading DBS Card+ via the designated MoneyHero link and applying through it. Download and register DBS Card+ and confirm the physical card.",
       "welcomeCategory": "Travel",
       "enDiscountLabel": "HK$2,000 voucher + HK$890",
-      "applyUrl": "https://www.moneyhero.com.hk/zh/credit-card/provider/DBS"
+      "applyUrl": "https://www.moneyhero.com.hk/zh/credit-card/provider/DBS",
+      "applyVia": "MoneyHero",
+      "enApplyVia": "MoneyHero"
     },
     {
       "category": "Welcome",
@@ -32519,7 +32542,9 @@
       "enTerms": "New PrimeCredit customers must apply via MoneySmart: 3,000 SmartPoints (worth HK$300) and HK$300 cashback with no spending required, plus HK$1,800 cashback on HK$30,000 spending within the first 90 days after issuance (including up to an extra 2% cashback).",
       "welcomeCategory": "Travel",
       "enDiscountLabel": "HK$2,100 cash reward",
-      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/earnmore-unionpay-card?provider_slugs%5B%5D=-1&category_slug=annual-fee-waiver&sort_by=recommended"
+      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/earnmore-unionpay-card?provider_slugs%5B%5D=-1&category_slug=annual-fee-waiver&sort_by=recommended",
+      "applyVia": "MoneySmart",
+      "enApplyVia": "MoneySmart"
     },
     {
       "category": "Welcome",
@@ -32542,7 +32567,9 @@
       "enTerms": "New PrimeCredit customers must apply via MoneySmart by 31 December 2026: 3,000 SmartPoints (worth HK$300) on approval with no spending required; or choose the \"Earn HK$1,000 cashback\" option, with HK$1,000 cashback on HK$12,000 spending within the first 90 days after issuance.",
       "welcomeCategory": "Entertainment",
       "enDiscountLabel": "HK$1,300 cash reward",
-      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/primecredit/welcome-offer"
+      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/primecredit/welcome-offer",
+      "applyVia": "MoneySmart",
+      "enApplyVia": "MoneySmart"
     },
     {
       "category": "Welcome",
@@ -32565,7 +32592,9 @@
       "enTerms": "New American Express cardmembers must apply via MoneySmart between 1 and 20 December 2026: HK$3,000 statement credit on HK$60,000 spending within the first 6 months after approval, plus HK$50 for a single Octopus add-value of HK$600 or more within the first 3 months; a further 660,000 points (worth HK$2,200 in statement credit or 36,666 miles) for any eligible transaction in months 15–17.",
       "welcomeCategory": "Travel",
       "enDiscountLabel": "Up to HK$5,250 in equivalent rewards",
-      "applyUrl": "https://www.moneysmart.hk/en/credit-cards/platinum-card?provider_slugs%5B%5D=american-express&category_slug=entertainment&sort_by=recommended"
+      "applyUrl": "https://www.moneysmart.hk/en/credit-cards/platinum-card?provider_slugs%5B%5D=american-express&category_slug=entertainment&sort_by=recommended",
+      "applyVia": "MoneySmart",
+      "enApplyVia": "MoneySmart"
     },
     {
       "category": "Welcome",
@@ -32588,7 +32617,9 @@
       "enTerms": "New American Express customers (not currently holding, and not having cancelled in the past 12 months, any American Express Hong Kong basic card) must apply for the Explorer Credit Card via MrMiles between 14 and 18 December 2026, 23:59: spend HK$8,000 in HKD in the first 3 months for HK$1,000 statement credit plus 96,000 points (equivalent to 5,333 miles, or 8,000 miles in total with the registered local spending 6X points programme); cumulative spending of HK$30,000 in the first 3 months earns 378,000 welcome points in total (equivalent to 21,000 miles), or up to 590,500 points in total (equivalent to 32,805 miles) together with the registered local 6X/basic 3X and foreign-currency 10.75X points programmes; a further HK$50 statement credit for a single mobile Octopus top-up of HK$600 or above; plus 88 MrMiles credits for submitting the MrMiles form after applying. First-year annual fee waived, thereafter HK$2,200.",
       "welcomeCategory": "Travel",
       "enDiscountLabel": "HK$1,000 + up to 32,805 miles",
-      "applyUrl": "https://www.mrmiles.hk/ae-explorer-application"
+      "applyUrl": "https://www.mrmiles.hk/ae-explorer-application",
+      "applyVia": "里先生",
+      "enApplyVia": "MrMiles"
     },
     {
       "category": "Welcome",
@@ -32611,7 +32642,9 @@
       "enTerms": "New customers must open a WeLab Bank core account by 31 December 2026 using MoneySmart referral code \"MSTEAT\": after activating the Global Wallet debit card, HK$300 cash on HK$500 dining spend within 30 days, plus up to HK$1,600 total cashback on cumulative eligible dining spend of HK$15,000.",
       "welcomeCategory": "Dining",
       "enDiscountLabel": "Up to HK$1,900 cash reward",
-      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/welcome-offer"
+      "applyUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/welcome-offer",
+      "applyVia": "MoneySmart",
+      "enApplyVia": "MoneySmart"
     },
     {
       "category": "Welcome",
@@ -32634,7 +32667,9 @@
       "enTerms": "New customers must apply via MoneySmart by 20 December 2026: HK$1,000 cash on HK$100 spending within 30 days of approval, plus HK$50 for completing electronic identity verification within 3 hours of application; a further HK$700 cashback or Apple Store gift card on HK$8,000 spending within 90 days of issuance.",
       "welcomeCategory": "Shopping",
       "enDiscountLabel": "HK$1,750 cash reward",
-      "applyUrl": "https://www.moneysmart.hk/en/credit-cards/hot-picks-credit-cards"
+      "applyUrl": "https://www.moneysmart.hk/en/credit-cards/hot-picks-credit-cards",
+      "applyVia": "MoneySmart",
+      "enApplyVia": "MoneySmart"
     },
     {
       "category": "Welcome",
@@ -32757,7 +32792,8 @@
       "enTerms": "Register first in the BEA Mall App with an eligible principal card (Offer 1 quota of 10,000, first-come first-served). The promotion runs from 2 November 2026 to 14 February 2027 in 3 phases, counting from the phase of registration. In each phase, accumulating HK$8,000 / HK$18,000 / HK$40,000 in eligible local and overseas retail spending (single transactions of HK$300 or more) earns an extra 7.5X (3%) / 10X (4%) / 12.5X (5%) Bonus Points on designated categories (flights / hotels / travel agents / overseas / home appliances or electronics / online shopping / online food delivery platforms), capped at 36,000 / 110,000 / 300,000 points per phase and 900,000 points in total. BEA GOAL cardholders receive rewards as cash rebate (HK$1 per 250 Bonus Points).",
       "enDiscountLabel": "Up to 5% rebate",
       "overseasUsable": true,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.hkbea.com/pdf/Usage/Spending/2026NovDec/spend-tnc-en.pdf"
     },
     {
       "id": "dbs-cityplaza-christmas-550-2026",
@@ -32862,7 +32898,8 @@
       "enTitle": "DBS Eminent tax payment InstaRedeem: up to HK$400",
       "enTerms": "Promotion period 16 November 2026 to 31 January 2027. DBS Eminent Card principal cardholders must register for DBS Card+ and switch on InstaRedeem push notifications first, then pay tax via DBS Card+ Payments & Transfers, DBS iBanking or DBS digibank HK: the first single tax payment of HK$10,000 / HK$50,000 / HK$75,000 / HK$100,000 / HK$200,000 earns HK$50 / HK$150 / HK$200 / HK$250 / HK$400 InstaRedeem respectively; no retail spending required, once per DBS Card+ account for the whole period, limited quota. After the transaction posts, tap the InstaRedeem button in DBS Card+ by 23:59 on 15 February 2027 to redeem.",
       "enDiscountLabel": "Up to HK$400 on first tax payment",
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/DBS-Visa-Taxpayment-TnC-202611-zh.pdf"
     },
     {
       "id": "sim-world-tax-1800-2027",
@@ -33023,7 +33060,8 @@
       "enTerms": "From 1 December 2026 to 28 February 2027, activate your Citi Mastercard virtual credit card and register for the promotion on the Get More page of the Citi Mobile App (limited quota), then subscribe to designated services with the virtual card (including Google Gemini, Netflix, Spotify, Disney+, YouTube Premium, PlayStation Plus, Steam, iCloud, Google One, Apple App Store, ExpressVPN, Coursera and Patreon across AI, streaming, gaming, cloud storage, VPN and learning platforms) to earn 10% cash rebate, up to HK$50 per month and HK$150 in total during the promotion period.",
       "enDiscountLabel": "10% cash rebate",
       "overseasUsable": false,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.citibank.com.hk/chinese/credit-cards/subscriptions/"
     },
     {
       "id": "dahsing-tax-bill-500-2026",
@@ -33045,7 +33083,8 @@
       "enTerms": "From 1 to 29 December 2026, register via Dah Sing Bank's WhatsApp Business account 2808 5533 using the principal cardholder's registered mobile number (first 5,000 customers); pay tax or other merchant bills (including insurance premiums, utilities and tuition) via online or mobile banking with a Dah Sing credit card totalling HK$10,000 or above, plus HK$3,000 cumulative retail/online spending, to earn cash rebate: HK$50 for cumulative tax/bill payments of HK$10,000–50,000, HK$100 for HK$50,001–100,000, HK$200 for HK$100,001–150,000, HK$300 for HK$150,001–200,000 and HK$500 above HK$200,000. Online bill payment is capped at HK$200,000 per day; AlipayHK/WeChat Pay HK, transfers and top-ups do not count towards retail spending. Rebate is credited as free spending credit by April 2027.",
       "enDiscountLabel": "Up to HK$500 tax rebate",
       "overseasUsable": false,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.dahsing.com/html/tc/credit_card/other/online_bill_payment_sms.html"
     },
     {
       "id": "hangseng-tax-payment-850-2027",
@@ -33091,7 +33130,8 @@
       "enTerms": "From 2 November to 31 December 2026, register in the BEA Mall App (enter 0000000000 in the Cathay membership number field); accumulate designated retail spending of HK$20,000 or above and pay tax, utilities, tuition, insurance premiums etc. via BEA online or mobile banking Bill Payment to earn Visa-exclusive miles: 800 miles for cumulative online bill payments of HK$5,000 to below HK$50,000, 4,000 miles for HK$50,000 to below HK$100,000, 8,000 miles for HK$100,000 to below HK$200,000, 16,000 miles for HK$200,000 to below HK$500,000 and 40,000 miles for HK$500,000 or above. Holders of cash-rebate cards such as BEA GOAL only have miles automatically converted to cash rebate at 25 miles = HK$1 (up to HK$1,600). Eligible retail spending excludes supermarkets, e-wallets, Octopus top-ups and online bill payments. Limited quota, first-come, first-served.",
       "enDiscountLabel": "Up to HK$1,600 bill-payment rebate",
       "overseasUsable": false,
-      "registrationRequired": true
+      "registrationRequired": true,
+      "registrationUrl": "https://www.hkbea.com/html/tc/bea-credit-card-rewards-and-spending-offer-onlinebillpayment.html"
     }
   ]
 }
