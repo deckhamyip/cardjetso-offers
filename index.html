@@ -105,7 +105,7 @@ const hasBranches=o=>(o.locations&&o.locations.length)||(o.lat!=null&&o.lng!=nul
 const isOnline=o=>o.district==='Online'||o.category==='Online';
 const heldMatch=o=>!held.size||(o.eligibleCardIds||[]).some(id=>held.has(id));
 const isGuest=()=>!authUser;
-function guestGate(){return `<div class="guestGate"><div style="font-size:24px">🔒</div><button data-guest-signin="1">${L('登入睇晒所有優惠','Sign in to see all offers')} · Sign in to see all offers</button><p class="note">${L('未登記會員可以睇晒優惠頁。登入後可以睇全部迎新、附近、優惠計算、我的卡同已儲存。','Guests can browse the full Offers tab. Sign in to unlock Welcome, Nearby, Calculator, My Cards and Saved in full.')}</p></div>`;}
+function guestGate(){return `<div class="guestGate"><div style="font-size:24px">🔒</div><button data-guest-signin="1">${L('登入睇晒所有優惠','Sign in to see all offers')} · Sign in to see all offers</button><p class="note">${L('未登入可睇頭20個優惠。登入後可以睇晒所有優惠、迎新、附近、優惠計算、我的卡同已儲存。','Guests can see the first 20 offers. Sign in to see all offers, plus Welcome, Nearby, Calculator, My Cards and Saved in full.')}</p></div>`;}
 function distKm(a,b,c,d){const R=6371,p=Math.PI/180;const x=(c-a)*p,y=(d-b)*p;const h=Math.sin(x/2)**2+Math.cos(a*p)*Math.cos(c*p)*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h));}
 function nearest(o){
   if(!pos)return null; let best=null;
@@ -259,15 +259,16 @@ function render(){
     h+=`<input id="q" type="search" placeholder="${L('搜尋商戶或優惠…','Search merchants or offers…')}" value="${esc(query)}">`;
     h+=chips(cats.map(c=>[c,c==='All'?L('全部','All'):L(CATS[c][0],CATS[c][1])]),cat,'cat');
     h+=chips([['all',L('全部類型','All types')],['citywide',L('全港優惠','Citywide')],['online',L('網上優惠','Online')],['branches',L('有分店','Has branches')],['overseas',L('海外可用','Usable overseas')]],type,'type');
-    if(isGuest())h+=guestGate();
-    else if(held.size)h+=`<p class="note">${L('只顯示你持有嘅卡嘅優惠','Showing offers for your cards only')} (${held.size})</p>`;
+    if(!isGuest()&&held.size)h+=`<p class="note">${L('只顯示你持有嘅卡嘅優惠','Showing offers for your cards only')} (${held.size})</p>`;
     const q=query.trim().toLowerCase();
     const rows=offers.filter(o=>!o.welcome&&live(o)&&(isGuest()||heldMatch(o))
       &&(cat==='All'||o.category===cat)
       &&(type==='all'||(type==='citywide'&&o.district==='All districts')||(type==='online'&&isOnline(o))||(type==='branches'&&hasBranches(o))||(type==='overseas'&&isOverseas(o)))
       &&(!q||(o.title+(o.enTitle||'')+o.merchant).toLowerCase().includes(q)))
       .sort((a,b)=>b.valueScore-a.valueScore);
-    h+=rows.map(o=>offerCard(o)).join('')||`<p>${L('冇符合嘅優惠。','No matching offers.')}</p>`;
+    const visibleRows=isGuest()?rows.slice(0,20):rows;
+    h+=visibleRows.map(o=>offerCard(o)).join('')||`<p>${L('冇符合嘅優惠。','No matching offers.')}</p>`;
+    if(isGuest())h+=guestGate();
   }else if(tab==='calc'){
     const cats=[...Object.keys(CATS),'overseas'];
     h+=`<h2 class="section">${L('邊張卡最抵？','Which card is best?')}</h2>`;
