@@ -285,7 +285,7 @@ function render(){
       <h3>${esc(label(r.o))} · ${esc(merchant(r.o))}</h3>
       <div class="meta">${esc(title(r.o))} · ${L('至','Until')} ${esc(r.o.expiry)}</div>
       ${r.est.caveats.length?`<div class="calcCaveat">⚠ ${esc([...new Set(r.est.caveats)].join(' · '))}</div>`:''}
-      ${r.o.sourceUrl?`<div><a href="${esc(r.o.sourceUrl)}" target="_blank" rel="noopener">${L('官方條款／來源','Official terms / source')}</a></div>`:''}</div>
+      ${r.o.sourceUrl?`<div><a href="${esc(r.o.sourceUrl)}" target="_blank" rel="noopener">${L('官方來源','Official source')}</a></div>`:''}</div>
       <div class="calcVal"><b>${L('估計價值','Est. value')} HK$${r.est.value.toFixed(r.est.value>=100?0:1)}</b>
       <div>${(r.est.value/amount*100).toFixed(1)}% ${L('實際回贈率','effective')}</div>
       <div class="meta">${esc(r.est.how)}</div></div>
