@@ -86,7 +86,8 @@ const TABS=[
  {id:'saved',zh:'已儲存',en:'Saved',color:'#8e44ad'}];
 const CATS={Dining:['餐飲','Dining'],Shopping:['購物','Shopping'],Travel:['旅遊','Travel'],Online:['網上','Online'],Groceries:['超市','Groceries'],Entertainment:['娛樂','Entertainment'],Transport:['交通','Transport']};
 let offers=[],lang='zh',tab='offers',cat='All',type='all',query='',pos=null,posMsg='';
-let calcCat='Dining',calcAmt='500',calcMerchant='';
+let calcCat='Dining',calcAmt='0',calcMerchant='';
+let welcomeQuery='',cardQuery='',nearbyArea='current';
 let cardType='all';
 const CARD_TYPES={miles:['里數卡','Miles'],cashback:['現金回贈','Cashback'],online:['網上購物','Online'],dining:['餐飲','Dining'],travel:['旅遊','Travel'],everyday:['日常消費','Everyday']};
 let held=new Set(JSON.parse(localStorage.getItem('cj-held')||'[]'));
@@ -272,9 +273,9 @@ function render(){
     h+=`<h2 class="section">${L('邊張卡最抵？','Which card is best?')}</h2>`;
     h+=`<p class="note">${L('只係按現有優惠估算，里數以每里 HK$0.10 計。上限、門檻、登記同指定商戶要求會影響實際回贈，消費前請查閱優惠條款。','Estimates only, based on live offers. Miles valued at HK$0.10 each. Caps, thresholds, registration and designated-merchant rules can change the real reward — always check the offer terms.')}</p>`;
     h+=`<div class="chips">${cats.map(c=>`<button data-calccat="${c}" class="${calcCat===c?'active':''}" style="${calcCat===c?'background:#d97706;border-color:#d97706':''}">${c==='overseas'?'✈ '+L('海外','Overseas'):L(CATS[c][0],CATS[c][1])}</button>`).join('')}</div>`;
+    h+=`<input id="calcMerchant" type="text" placeholder="${L('商戶（可選，例如 Starbucks）','Merchant (optional, e.g. Starbucks)')}" value="${esc(calcMerchant)}">`;
     h+=`<input id="calcAmt" type="number" inputmode="decimal" placeholder="${L('請輸入消費金額，計算實際優惠價值（HK$）','Enter your spending amount to calculate the actual offer value (HK$)')}" value="${esc(calcAmt)}">`;
     h+=`<div class="chips">${[100,300,500,1000,3000].map(p=>`<button data-calcpreset="${p}" class="${parseFloat(calcAmt)===p?'active':''}" style="${parseFloat(calcAmt)===p?'background:#d97706;border-color:#d97706':''}">HK$${p}</button>`).join('')}</div>`;
-    h+=`<input id="calcMerchant" type="text" placeholder="${L('商戶（可選，例如 Starbucks）','Merchant (optional, e.g. Starbucks)')}" value="${esc(calcMerchant)}">`;
     h+=`<p class="note">${held.size?L('按你持有嘅卡排名','Ranking your held cards'):L('未揀卡 — 暫按全部卡排名。喺「我的卡」揀你嘅卡就有個人排名。','No cards picked yet — ranking all cards. Pick yours in My Cards for a personal ranking.')}</p>`;
     const {amount,rows}=calcRanking();
     if(amount<=0)h+=`<p>${L('入消費金額就會出排名。','Enter an amount to see the ranking.')}</p>`;
@@ -294,6 +295,14 @@ function render(){
   }else if(tab==='welcome'){
     let rows=offers.filter(o=>o.welcome&&live(o)).sort((a,b)=>b.valueScore-a.valueScore);
     if(isGuest())rows=rows.slice(0,1);
+    else{
+      const wq=welcomeQuery.trim().toLowerCase();
+      if(wq)rows=rows.filter(o=>{
+        const cards=(o.eligibleCardIds||[]).map(id=>CARD_BY_ID[id]).filter(Boolean).map(c=>c.bank+' '+c.name).join(' ');
+        return (o.title+(o.enTitle||'')+o.merchant+cards).toLowerCase().includes(wq);
+      });
+      h+=`<input id="welcomeQ" type="search" placeholder="${L('搜尋商戶、卡名或銀行','Search merchant, card name or bank')}" value="${esc(welcomeQuery)}">`;
+    }
     h+=`<p class="note">${isGuest()?L('例子','Example')+' · ':''}${L('迎新優惠按價值排序，申請前請查閱銀行條款。','Welcome offers sorted by value. Check bank terms before applying.')}</p>`;
     h+=rows.map(o=>offerCard(o)).join('')||`<p>${L('暫時冇迎新優惠。','No welcome offers right now.')}</p>`;
     if(isGuest())h+=guestGate();
@@ -304,7 +313,7 @@ function render(){
     h+=`<h2 class="section">${L('附近優惠','Nearby offers')}</h2><p class="note">${L('例子','Example')}</p>`;
     h+=(ex?offerCard(ex):`<p>${L('冇附近優惠。','No nearby offers.')}</p>`)+guestGate();
   }else if(tab==='nearby'){
-    h+=`<button class="bigBtn" id="geoBtn">📍 ${L('用我嘅位置','Use my location')}</button>`;
+    h+=`<div class="chips"><button id="geoBtn" class="${nearbyArea==='current'?'active':''}" style="${nearbyArea==='current'?'background:#2e9e5b;border-color:#2e9e5b':''}">📍 ${L('現在位置','Current location')}</button><button data-nearbyall="1" class="${nearbyArea==='all'?'active':''}" style="${nearbyArea==='all'?'background:#2e9e5b;border-color:#2e9e5b':''}">${L('全部地區','All districts')}</button></div>`;
     if(posMsg)h+=`<p class="note">${esc(posMsg)}</p>`;
     const base=offers.filter(o=>!o.welcome&&live(o)&&!isOnline(o)&&heldMatch(o));
     const branch=base.filter(hasBranches).map(o=>({o,n:nearest(o)}))
@@ -321,8 +330,9 @@ function render(){
     h+=`<div class="grid"><div class="creditcard held" data-guest-signin="1" style="background:${c.color}"><div class="bank">${esc(c.bank)}</div><div class="name">${esc(c.name)}</div><div class="bank">${L(CARD_TYPES[c.type][0],CARD_TYPES[c.type][1])}</div></div></div>`+guestGate();
   }else if(tab==='cards'){
     h+=`<p class="note">${L('撳你持有嘅卡，優惠頁會只顯示啱你嘅優惠。登入後會同步到你帳戶。','Tap the cards you hold; the Offers tab will show only matching offers. Sign in to sync with your account.')} (${held.size}/29)</p>`;
+    h+=`<input id="cardQ" type="search" placeholder="${L('搜尋卡名或銀行','Search card name or bank')}" value="${esc(cardQuery)}">`;
     h+=`<div class="chips"><button data-cardtype="all" class="${cardType==='all'?'active':''}" style="${cardType==='all'?'background:#3b6fd4;border-color:#3b6fd4':''}">${L('全部','All')}</button>${Object.entries(CARD_TYPES).map(([k,v])=>`<button data-cardtype="${k}" class="${cardType===k?'active':''}" style="${cardType===k?'background:#3b6fd4;border-color:#3b6fd4':''}">${L(v[0],v[1])}</button>`).join('')}</div>`;
-    h+=`<div class="grid">${CARDS.filter(c=>cardType==='all'||c.type===cardType).map(c=>`<div class="creditcard ${held.has(c.id)?'held':''}" data-card="${c.id}" style="background:${c.color}">
+    h+=`<div class="grid">${CARDS.filter(c=>(cardType==='all'||c.type===cardType)&&(!cardQuery.trim()||(c.bank+' '+c.name).toLowerCase().includes(cardQuery.trim().toLowerCase()))).map(c=>`<div class="creditcard ${held.has(c.id)?'held':''}" data-card="${c.id}" style="background:${c.color}">
       <span class="tick">${held.has(c.id)?'✓':''}</span><div class="bank">${esc(c.bank)}</div><div class="name">${esc(c.name)}</div><div class="bank">${c.type?L(CARD_TYPES[c.type][0],CARD_TYPES[c.type][1]):''}</div></div>`).join('')}</div>`;
   }else if(tab==='saved'){
     let rows=offers.filter(o=>saved.has(o.id)&&live(o)).sort((a,b)=>b.valueScore-a.valueScore);
@@ -337,17 +347,19 @@ function render(){
   $('content').innerHTML=h;
   const q=$('q'); if(q){q.addEventListener('input',()=>{query=q.value;const p=q.selectionStart;render();const n=$('q');n.focus();n.setSelectionRange(p,p);});}
   const g=$('geoBtn'); if(g)g.addEventListener('click',()=>{
-    posMsg=L('定位中…','Locating…'); render();
+    nearbyArea='current'; posMsg=L('定位中…','Locating…'); render();
     navigator.geolocation.getCurrentPosition(
       p=>{pos={lat:p.coords.latitude,lng:p.coords.longitude};posMsg=L('已按距離排序','Sorted by distance from you')+` (${pos.lat.toFixed(4)}, ${pos.lng.toFixed(4)})`;render();},
       ()=>{posMsg=L('定位失敗，請允許瀏覽器定位權限。','Location failed. Please allow location permission.');render();},
       {enableHighAccuracy:true,timeout:10000});
   });
+  const wq=$('welcomeQ'); if(wq)wq.addEventListener('input',()=>{welcomeQuery=wq.value;const p=wq.selectionStart;render();const n=$('welcomeQ');n.focus();n.setSelectionRange(p,p);});
+  const cq=$('cardQ'); if(cq)cq.addEventListener('input',()=>{cardQuery=cq.value;const p=cq.selectionStart;render();const n=$('cardQ');n.focus();n.setSelectionRange(p,p);});
   const ca=$('calcAmt'); if(ca)ca.addEventListener('input',()=>{calcAmt=ca.value;const p=ca.selectionStart;render();const n=$('calcAmt');n.focus();try{n.setSelectionRange(p,p);}catch(e){}});
   const cm=$('calcMerchant'); if(cm)cm.addEventListener('input',()=>{calcMerchant=cm.value;const p=cm.selectionStart;render();const n=$('calcMerchant');n.focus();n.setSelectionRange(p,p);});
 }
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-tab],[data-cat],[data-type],[data-save],[data-card],[data-calccat],[data-calcpreset],[data-cardtype],[data-guest-signin]');
+  const t=e.target.closest('[data-tab],[data-cat],[data-type],[data-save],[data-card],[data-calccat],[data-calcpreset],[data-cardtype],[data-guest-signin],[data-nearbyall]');
   if(!t)return;
   if(t.dataset.guestSignin){openAuthPanel();return;}
   if(t.dataset.tab)tab=t.dataset.tab;
@@ -357,6 +369,7 @@ document.addEventListener('click',e=>{
   else if(t.dataset.calccat)calcCat=t.dataset.calccat;
   else if(t.dataset.calcpreset)calcAmt=t.dataset.calcpreset;
   else if(t.dataset.cardtype)cardType=t.dataset.cardtype;
+  else if(t.dataset.nearbyall){nearbyArea='all';pos=null;posMsg='';}
   else if(t.dataset.card){const id=t.dataset.card;held.has(id)?held.delete(id):held.add(id);localStorage.setItem('cj-held',JSON.stringify([...held]));queueSync();}
   render();
 });
