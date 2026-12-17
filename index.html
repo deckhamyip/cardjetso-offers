@@ -129,8 +129,8 @@ function offerCard(o,extra){
     <p>${esc(terms(o))}</p>
     <div class="elig">${elig}${more}</div>
     ${regBtn}
-    ${o.welcome?`<p><a class="regBtn" style="background:#e4572e" href="${esc(o.applyUrl||o.sourceUrl)}" target="_blank" rel="noopener">${o.applyVia?L('經'+o.applyVia+'申請（指定渠道先有迎新禮品）','Apply via '+(o.enApplyVia||o.applyVia)+' (required channel for this welcome gift)'):o.applyUrl?L('去發卡機構官網申請','Apply on issuer official site'):L('迎新詳情（來源）','Welcome offer details (source)')}</a></p><p class="note">${L('申請連結將來可能含推廣連結。申請前請先查閱銀行條款。','Apply links may contain affiliate links in future. Always check the bank terms before applying.')}</p>`:''}
-    <p><a href="${esc(o.sourceUrl)}" target="_blank" rel="noopener">${L('優惠來源','Offer source')}</a></p>
+    ${o.welcome&&o.applyUrl?`<p><a class="regBtn" style="background:#e4572e" href="${esc(o.applyUrl)}" target="_blank" rel="noopener">${L('去發卡機構官網申請','Apply on issuer official site')}</a></p><p class="note">${L('所有連結只去發卡機構官網。申請前請先查閱銀行條款。','All links go to the issuer official site only. Always check the bank terms before applying.')}</p>`:''}
+    ${o.sourceUrl?`<p><a href="${esc(o.sourceUrl)}" target="_blank" rel="noopener">${L('官方來源','Official source')}</a></p>`:''}
   </div>`;
 }
 function chips(items,current,attr){
@@ -285,7 +285,7 @@ function render(){
       <h3>${esc(label(r.o))} · ${esc(merchant(r.o))}</h3>
       <div class="meta">${esc(title(r.o))} · ${L('至','Until')} ${esc(r.o.expiry)}</div>
       ${r.est.caveats.length?`<div class="calcCaveat">⚠ ${esc([...new Set(r.est.caveats)].join(' · '))}</div>`:''}
-      <div><a href="${esc(r.o.sourceUrl)}" target="_blank" rel="noopener">${L('優惠條款／來源','Offer terms / source')}</a></div></div>
+      ${r.o.sourceUrl?`<div><a href="${esc(r.o.sourceUrl)}" target="_blank" rel="noopener">${L('官方條款／來源','Official terms / source')}</a></div>`:''}</div>
       <div class="calcVal"><b>${L('估計價值','Est. value')} HK$${r.est.value.toFixed(r.est.value>=100?0:1)}</b>
       <div>${(r.est.value/amount*100).toFixed(1)}% ${L('實際回贈率','effective')}</div>
       <div class="meta">${esc(r.est.how)}</div></div>
