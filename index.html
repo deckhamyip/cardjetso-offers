@@ -188,10 +188,10 @@ function estimateOffer(o,amount,category){
     return {value:Math.min(amount*Math.min(...jpy)/Math.max(...jpy),30),how:'JPY600 back (~HK$30)',caveats};
   const mr=label.match(/HK\$([\d.]+)\s*=\s*([\d.]+)\s*(?:里|miles)/i);
   if(mr){const miles=amount/parseNum(mr[1])*parseNum(mr[2]);
-    return {value:miles*0.1,how:Math.round(miles)+' miles @HK$0.10',caveats};}
+    return {value:miles*0.1,how:'HK$'+mr[1]+' = '+mr[2]+'里',caveats,miles};}
   const me=terms.match(/約HK\$([\d.]+)=1里/);
   if(me&&o.discountLabel.includes('分')){const miles=amount/parseNum(me[1]);
-    return {value:miles*0.1,how:Math.round(miles)+' miles equiv.',caveats};}
+    return {value:miles*0.1,how:'約HK$'+me[1]+'=1里',caveats,miles};}
   const pp=terms.match(/約([\d.]+)%回贈/);
   if(pp&&o.discountLabel.includes('分'))
     return {value:amount*parseNum(pp[1])/100,how:'points ~'+pp[1]+'%',caveats};
@@ -234,6 +234,14 @@ function estimateOffer(o,amount,category){
   return {value:amount*rough/100,how:'~'+rough+'%',caveats:[...caveats,L('粗略估算','Rough estimate')]};
 }
 const GENERIC_MERCHANT=/任何|本地餐飲|本地餐廳|本地及海外|海外|外幣|實體店|網上購物|內地及海外|本地港幣簽賬|任何零售/;
+function calcMilesText(r){
+  const exact=r.est.miles;
+  const approx=(exact==null&&r.card.type!=='cashback'&&r.est.value>0&&(r.card.type==='miles'||/里|miles/i.test(r.o.discountLabel+' '+(r.o.enDiscountLabel||'')+' '+r.o.title)))?r.est.value/0.1:null;
+  const miles=exact!=null?exact:approx;
+  if(miles==null||miles<=0)return '';
+  const rounded=Math.round(miles).toLocaleString('en-US');
+  return ' · '+L((approx!=null?'約':'')+rounded+'里',(approx!=null?'~':'')+rounded+' miles');
+}
 function calcRanking(){
   const amount=parseFloat(String(calcAmt).replace(/[^0-9.]/g,''))||0;
   if(amount<=0)return {amount,rows:[]};
@@ -302,7 +310,7 @@ function render(){
       <div class="meta">${esc(title(r.o))} · ${L('至','Until')} ${esc(r.o.expiry)}</div>
       ${r.est.caveats.length?`<div class="calcCaveat">⚠ ${esc([...new Set(r.est.caveats)].join(' · '))}</div>`:''}
       ${r.o.sourceUrl?`<div><a href="${esc(r.o.sourceUrl)}" target="_blank" rel="noopener">${L('官方來源','Official source')}</a></div>`:''}</div>
-      <div class="calcVal"><b>${L('估計價值','Est. value')} HK$${r.est.value.toFixed(r.est.value>=100?0:1)}</b>
+      <div class="calcVal"><b>${L('估計價值','Est. value')} HK$${r.est.value.toFixed(r.est.value>=100?0:1)}${calcMilesText(r)}</b>
       <div>${(r.est.value/amount*100).toFixed(1)}% ${L('實際回贈率','effective')}</div>
       <div class="meta">${esc(r.est.how)}</div></div>
       </div></div>`).join('');
