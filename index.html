@@ -56,7 +56,7 @@ footer{text-align:center;padding:24px;font-size:14px}
 input[type=number],input[type=text]{width:100%;padding:12px;border:1px solid #d5dbe3;border-radius:10px;font-size:16px;margin:6px 0}
 .guestGate{background:#fff;border:1px solid #d5dbe3;border-radius:14px;padding:20px;margin:16px 0;text-align:center}
 .guestGate h3{margin:4px 0}
-.guestGate button{padding:16px 38px;min-width:240px;border:0;border-radius:12px;background:#e4572e;color:#fff;font-size:16px;font-weight:800;cursor:pointer}
+.guestGate button{margin:12px 0 4px;padding:16px 38px;min-width:240px;border:0;border-radius:12px;background:#e4572e;color:#fff;font-size:16px;font-weight:800;cursor:pointer}
 </style>
 </head>
 <body>
@@ -105,7 +105,7 @@ const hasBranches=o=>(o.locations&&o.locations.length)||(o.lat!=null&&o.lng!=nul
 const isOnline=o=>o.district==='Online'||o.category==='Online';
 const heldMatch=o=>!held.size||(o.eligibleCardIds||[]).some(id=>held.has(id));
 const isGuest=()=>!authUser;
-function guestGate(){return `<div class="guestGate"><div style="font-size:24px">🔒</div><h3>${L('登入睇晒所有優惠','Sign in to see all offers')}</h3><p class="note">${L('未登記會員可以睇晒優惠頁。登入後可以睇全部迎新、附近、優惠計算、我的卡同已儲存。','Guests can browse the full Offers tab. Sign in to unlock Welcome, Nearby, Calculator, My Cards and Saved in full.')}</p><button data-guest-signin="1">${L('登入睇晒所有優惠','Sign in to see all offers')} · Sign in to see all offers</button></div>`;}
+function guestGate(){return `<div class="guestGate"><div style="font-size:24px">🔒</div><button data-guest-signin="1">${L('登入睇晒所有優惠','Sign in to see all offers')} · Sign in to see all offers</button><p class="note">${L('未登記會員可以睇晒優惠頁。登入後可以睇全部迎新、附近、優惠計算、我的卡同已儲存。','Guests can browse the full Offers tab. Sign in to unlock Welcome, Nearby, Calculator, My Cards and Saved in full.')}</p></div>`;}
 function distKm(a,b,c,d){const R=6371,p=Math.PI/180;const x=(c-a)*p,y=(d-b)*p;const h=Math.sin(x/2)**2+Math.cos(a*p)*Math.cos(c*p)*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h));}
 function nearest(o){
   if(!pos)return null; let best=null;
