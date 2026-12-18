@@ -30,6 +30,13 @@ input[type=search]{width:100%;padding:12px;border:1px solid #d5dbe3;border-radiu
 .badge{display:inline-block;background:#e4572e;color:#fff;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
 .citywide{background:#0e7c86;margin-left:6px}
 .regBadge{background:#c0392b;margin-left:6px}
+.heldBadge{background:#0e7c86;margin-left:6px}
+.notHeldBadge{background:#fdece2;color:#b44a1f;border:1px solid #e4572e;margin-left:6px}
+.card.heldOffer{border-left:5px solid #0e7c86}
+.card.notHeldOffer{border-left:5px solid #e4572e}
+h2.section .count{display:inline-block;background:#eef1f4;color:#344054;border-radius:999px;padding:1px 9px;font-size:13px;margin-left:6px;vertical-align:2px}
+h2.section.heldSection{color:#0b5f67}
+h2.section.notHeldSection{color:#b44a1f}
 .regBtn{display:inline-block;background:#c0392b;color:#fff!important;border-radius:10px;padding:10px 18px;font-weight:700;text-decoration:none}
 .regNote{color:#c0392b;font-weight:700}
 .meta{color:#667085;font-size:14px} a{color:#0e7c86}
@@ -143,16 +150,17 @@ function nearest(o){
   return best;
 }
 function needsReg(o){if(typeof o.registrationRequired==='boolean')return o.registrationRequired;if(/無需登記|毋須登記|毋須預先登記|no registration/i.test(o.terms||''))return false;return /登記|register/i.test(o.terms||'');}
-function offerCard(o,extra){
+function offerCard(o,extra,ownership){
   const elig=(o.eligibleCardIds||[]).slice(0,4).map(id=>CARD_BY_ID[id]).filter(Boolean)
     .map(c=>`<span style="background:${c.color};color:${cardFg(c.color)}">${esc(c.name)}</span>`).join('');
   const more=(o.eligibleCardIds||[]).length>4?`<span style="background:#667085">+${o.eligibleCardIds.length-4}</span>`:'';
   const cw=o.district==='All districts'&&!hasBranches(o)?`<span class="badge citywide">📍 ${L('全港適用','Citywide')}</span>`:'';
   const reg=needsReg(o)?`<span class="badge regBadge">⚠ ${L('需要登記','Registration required')}</span>`:'';
   const regBtn=needsReg(o)?`<p class="regNote">${L('消費前記得先登記，唔登記可能冇回贈。','Register before spending, or the reward may not count.')}</p>${o.registrationUrl?`<p><a class="regBtn" href="${esc(o.registrationUrl)}" target="_blank" rel="noopener">${L('去發卡機構官網登記','Register on issuer official site')}</a></p>`:`<p class="regNote">${L('請喺發卡機構 App／官網登記（睇條款）。','Register in the issuer app / official site (see terms).')}</p>`}`:'';
-  return `<div class="card">
+  const own=ownership==='held'?`<span class="badge heldBadge">${L('✓我有呢張卡','✓ I have this card')}</span>`:ownership==='notHeld'?`<span class="badge notHeldBadge">${L('未持有','Card not held')}</span>`:'';
+  return `<div class="card${ownership==='held'?' heldOffer':ownership==='notHeld'?' notHeldOffer':''}">
     <button class="saveBtn ${saved.has(o.id)?'on':''}" data-save="${esc(o.id)}" title="${L('儲存','Save')}">${saved.has(o.id)?'★':'☆'}</button>
-    <span class="badge">${esc(label(o))}</span>${cw}${reg}
+    <span class="badge">${esc(label(o))}</span>${own}${cw}${reg}
     <h3>${esc(title(o))}</h3>
     <div class="meta">${esc(merchant(o))} · ${L('至','Until')} ${esc(o.expiry)}${extra||''}</div>
     <p>${esc(terms(o))}</p>
@@ -296,15 +304,25 @@ function render(){
     h+=`<input id="q" type="search" placeholder="${L('搜尋商戶或優惠…','Search merchants or offers…')}" value="${esc(query)}">`;
     h+=chips(cats.map(c=>[c,c==='All'?L('全部','All'):L(CATS[c][0],CATS[c][1])]),cat,'cat');
     h+=chips([['all',L('全部類型','All types')],['citywide',L('全港優惠','Citywide')],['online',L('網上優惠','Online')],['branches',L('有分店','Has branches')],['overseas',L('海外可用','Usable overseas')]],type,'type');
-    if(!isGuest()&&held.size)h+=`<p class="note">${L('只顯示你持有嘅卡嘅優惠','Showing offers for your cards only')} (${held.size})</p>`;
     const q=query.trim().toLowerCase();
-    const rows=offers.filter(o=>!o.welcome&&live(o)&&(isGuest()||heldMatch(o))
+    // Offers page searches ALL offers; held vs not-held is a display split, not a filter.
+    const rows=offers.filter(o=>!o.welcome&&live(o)
       &&(cat==='All'||o.category===cat)
       &&(type==='all'||(type==='citywide'&&o.district==='All districts')||(type==='online'&&isOnline(o))||(type==='branches'&&hasBranches(o))||(type==='overseas'&&isOverseas(o)))
-      &&(!q||(o.title+(o.enTitle||'')+o.merchant).toLowerCase().includes(q)))
+      &&(!q||(o.title+' '+(o.enTitle||'')+' '+o.merchant+' '+(MERCHANT_EN[o.merchant]||'')+' '+(o.eligibleCardIds||[]).map(id=>CARD_BY_ID[id]?CARD_BY_ID[id].bank+' '+CARD_BY_ID[id].name:'').join(' ')).toLowerCase().includes(q)))
       .sort((a,b)=>b.valueScore-a.valueScore);
-    const visibleRows=isGuest()?rows.slice(0,20):rows;
-    h+=visibleRows.map(o=>offerCard(o)).join('')||`<p>${heldNoRegularOffers()?emptyHeldNoOffers():L('冇符合嘅優惠。','No matching offers.')}</p>`;
+    if(isGuest()||!held.size){
+      const visibleRows=isGuest()?rows.slice(0,20):rows;
+      h+=`<h2 class="section">${L('全部優惠','All offers')}<span class="count">${visibleRows.length}</span></h2>`;
+      h+=visibleRows.map(o=>offerCard(o)).join('')||`<p>${L('冇符合嘅優惠。','No matching offers.')}</p>`;
+    }else{
+      const isHeldOffer=o=>(o.eligibleCardIds||[]).some(id=>held.has(id));
+      const heldRows=rows.filter(isHeldOffer),notHeldRows=rows.filter(o=>!isHeldOffer(o));
+      h+=`<h2 class="section heldSection">${L('我持有卡嘅優惠','Offers for cards I hold')}<span class="count">${heldRows.length}</span></h2>`;
+      h+=heldRows.map(o=>offerCard(o,'','held')).join('')||`<p>${L('冇符合搜尋或篩選嘅持有卡優惠。','No offers for cards you hold match this search or filter.')}</p>`;
+      h+=`<h2 class="section notHeldSection">${L('我未持有卡嘅優惠',"Offers for cards I don't hold")}<span class="count">${notHeldRows.length}</span></h2>`;
+      h+=notHeldRows.map(o=>offerCard(o,'','notHeld')).join('')||`<p>${L('冇符合搜尋或篩選嘅未持有卡優惠。',"No offers for cards you don't hold match this search or filter.")}</p>`;
+    }
   }else if(tab==='calc'){
     if(isGuest())h+=guestGate('calc');
     const cats=[...Object.keys(CATS),'overseas'];
@@ -370,10 +388,10 @@ function render(){
   }else if(tab==='cards'&&isGuest()){
     h+=guestGate('cards');
     const c=CARDS[0];
-    h+=`<p class="note">${L('例子','Example')} · ${L('撳你持有嘅卡，優惠頁會只顯示啱你嘅優惠。登入後會同步到你帳戶。','Tap the cards you hold; the Offers tab will show only matching offers. Sign in to sync with your account.')}</p>`;
+    h+=`<p class="note">${L('例子','Example')} · ${L('撳你持有嘅卡，優惠頁會將你持有卡嘅優惠排先，未持有卡嘅優惠喺下面。登入後會同步到你帳戶。','Tap the cards you hold; the Offers tab puts offers for your cards first, with other offers below. Sign in to sync with your account.')}</p>`;
     h+=`<div class="grid"><div class="creditcard held" data-guest-signin="1" style="background:${c.color}">${cardFace(c,false,offerCountByCardId())}</div></div>`;
   }else if(tab==='cards'){
-    h+=`<p class="note">${L('撳你持有嘅卡，優惠頁會只顯示啱你嘅優惠。登入後會同步到你帳戶。','Tap the cards you hold; the Offers tab will show only matching offers. Sign in to sync with your account.')} (${held.size}/${allCards().length})</p>`;
+    h+=`<p class="note">${L('撳你持有嘅卡，優惠頁會將你持有卡嘅優惠排先，未持有卡嘅優惠喺下面。登入後會同步到你帳戶。','Tap the cards you hold; the Offers tab puts offers for your cards first, with other offers below. Sign in to sync with your account.')} (${held.size}/${allCards().length})</p>`;
     h+=`<input id="cardQ" type="search" placeholder="${L('搜尋卡名或銀行','Search card name or bank')}" value="${esc(cardQuery)}">`;
     h+=`<div class="chips"><button data-cardtype="all" class="${cardType==='all'?'active':''}" style="${cardType==='all'?'background:#3b6fd4;border-color:#3b6fd4':''}">${L('全部','All')}</button>${Object.entries(CARD_TYPES).map(([k,v])=>`<button data-cardtype="${k}" class="${cardType===k?'active':''}" style="${cardType===k?'background:#3b6fd4;border-color:#3b6fd4':''}">${L(v[0],v[1])}</button>`).join('')}</div>`;
     const counts=offerCountByCardId();
