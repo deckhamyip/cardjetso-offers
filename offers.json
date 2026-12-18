@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17",
+ "updatedAt": "2026-12-18",
  "source": "CardJetso curated feed, approved by Kenneth 2026-12-08. Always re-verify an offer at its source before relying on it.",
  "offers": [
   {
@@ -1077,7 +1077,7 @@
   },
   {
    "category": "Shopping",
-   "discountLabel": "高達6%現金回贈",
+   "discountLabel": "高達6%回贈＋即減HK$200",
    "distanceKm": 0,
    "district": "All districts",
    "eligibleCardIds": [
@@ -1087,14 +1087,14 @@
    ],
    "expiry": "2027-01-31",
    "id": "sc-samsung-up-to-6pct",
-   "lastVerified": "2026-12-08",
+   "lastVerified": "2026-12-18",
    "merchant": "三星 Samsung",
    "sourceUrl": "https://www.sc.com/hk/zh/promotions/credit-cards/samsung/",
-   "terms": "於Samsung網上商店、Shop App或指定專門店單一淨額簽賬滿HK$3,000／HK$6,000／HK$10,000可享高達4%／5%／6%回贈，每位持卡人整個推廣期上限HK$2,000、限首2,000單；專門店須登記，網店及App毋須登記。",
-   "title": "優惠1：高達6%現金回贈",
+   "terms": "2026年12月1日至2027年1月31日，於Samsung網上商店、Shop App或指定專門店單一淨額簽賬滿HK$3,000／HK$6,000／HK$10,000可享4%／5%／6%現金回贈（Simply Cash Visa另加1.5%），每位持卡人整個推廣期上限HK$2,000、名額有限先到先得；專門店須於渣打官網登記，網店及App毋須登記。另綁定渣打信用卡至Samsung Wallet並以Samsung Pay付款，輸入優惠碼「SCBSPAY」，單一淨簽賬滿HK$3,000／HK$6,000／HK$10,000即減HK$50／HK$100／HK$200（不可與免息分期同時享用）。",
+   "title": "渣打信用卡三星高達6%現金回贈＋Samsung Pay即減高達HK$200",
    "valueScore": 6,
-   "enTitle": "Offer 1: Up to 6% Cashback",
-   "enTerms": "A single net spend of HK$3,000 / HK$6,000 / HK$10,000 at the Samsung online store, Shop App or designated specialty stores earns up to 4% / 5% / 6% back, capped at HK$2,000 per cardholder for the whole promotion period and limited to the first 2,000 transactions. Registration is required at specialty stores but not for the online store or app.",
+   "enTitle": "Standard Chartered Credit Cards: Up to 6% cashback at Samsung + up to HK$200 Samsung Pay instant discount",
+   "enTerms": "From 1 December 2026 to 31 January 2027, a single net spend of HK$3,000 / HK$6,000 / HK$10,000 at the Samsung online store, Shop App or designated specialty stores earns 4% / 5% / 6% cashback (Simply Cash Visa earns an extra 1.5%), capped at HK$2,000 per cardholder for the whole promotion period, first come first served; registration on the Standard Chartered website is required for specialty stores but not for the online store or app. Also, link your Standard Chartered credit card to Samsung Wallet and pay with Samsung Pay using promo code \"SCBSPAY\" for HK$50 / HK$100 / HK$200 instant discount on a single net spend of HK$3,000 / HK$6,000 / HK$10,000 (cannot be combined with interest-free instalments).",
    "locations": [
     {
      "district": "Central and Western",
@@ -1157,7 +1157,7 @@
      "name": "太古城中心"
     }
    ],
-   "enDiscountLabel": "Up to 6% cashback",
+   "enDiscountLabel": "Up to 6% back + HK$200 instant discount",
    "overseasUsable": false,
    "registrationRequired": true,
    "registrationUrl": "https://www.sc.com/hk/zh/promotions/credit-cards/samsung/"
@@ -32449,7 +32449,7 @@
    "expiry": "2026-12-26",
    "terms": "推廣期至2026年12月26日。LIVE+會員於太古城中心、太古城及太古坊指定商戶以DBS信用卡（不包括商務卡）同日累積消費滿HK$1,800（最多兩張HK$100或以上同日收據）可換HK$150太古城中心商場電子禮券（包括DBS額外HK$50）；滿HK$8,000可換HK$550電子禮券（包括DBS額外HK$250）及爆谷Baby Sheep毛絨袋及鎖匙扣套裝。每位會員每日每項獎賞最多換領一次，須於消費當日起計14日內（12月13日至26日收據須於12月26日晚上9時前）到太古城中心2樓LIVE+服務處登記換領，名額有限，先到先得。電子錢包付款只接受Apple Pay、Google Pay及Samsung Pay。",
    "sourceUrl": "https://www.cityplaza.com/zh-hk/whatshot/promotions/2026/christmas-shopping-rewards",
-   "lastVerified": "2026-12-13",
+   "lastVerified": "2026-12-18",
    "district": "Eastern",
    "distanceKm": 0,
    "enTitle": "DBS Credit Card Cityplaza Christmas Shopping Rewards: up to HK$550 e-vouchers",
@@ -34892,7 +34892,7 @@
    "expiry": "2026-12-20",
    "terms": "全新Mox客戶於2026年12月20日或之前以邀請碼「MOXCASH」於Mox官網／App開戶，15日內完成開戶、開戶後30日內獲批Mox信用卡，批卡後30日內合資格簽賬滿HK$2,000，可享HK$1,000現金（支付寶／微信支付及電子錢包增值不計）。另有存款及投資獎賞，詳情見Mox官網。",
    "sourceUrl": "https://mox.com/promotions/moxcash/",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "district": "Online",
    "distanceKm": 0,
    "welcome": true,
@@ -34915,7 +34915,7 @@
    "expiry": "2026-12-20",
    "terms": "全新Mox客戶於2026年12月20日或之前以邀請碼「MOXCASH」於Mox官網／App開戶，15日內完成開戶、開戶後30日內獲批Mox信用卡，批卡後30日內合資格簽賬滿HK$2,000，可享HK$1,000現金（支付寶／微信支付及電子錢包增值不計）。同一張卡可切換CashBack／亞洲萬里通模式。另有存款及投資獎賞，詳情見Mox官網。",
    "sourceUrl": "https://mox.com/promotions/moxcash/",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "district": "Online",
    "distanceKm": 0,
    "welcome": true,
@@ -35029,7 +35029,7 @@
    "expiry": "2026-12-22",
    "terms": "全新美國運通卡會員（過去12個月內未曾持有／取消任何美國運通香港基本卡）於2026年12月22日或之前經美國運通官網申請：批卡後首6個月簽賬滿HK$60,000享660,000積分，第15至17個月作任何合資格簽賬再享660,000積分，合共1,320,000積分（相等於73,333里或HK$4,400簽賬回贈）；首3個月單一八達通增值滿HK$600另享HK$50回贈。年費HK$9,500。",
    "sourceUrl": "https://www.americanexpress.com/en-hk/campaigns/platinum-card/",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "district": "Online",
    "distanceKm": 0,
    "welcome": true,
@@ -35084,6 +35084,94 @@
    "welcomeCategory": "Dining",
    "enDiscountLabel": "Up to HK$1,600 rebate",
    "applyUrl": "https://www.welab.bank/en/feature/welcome-rewards-dec26/"
+  },
+  {
+   "id": "sc-tripcom-hotels-flights-2026",
+   "title": "渣打信用卡Trip.com酒店高達92折／機票減高達HK$200",
+   "merchant": "Trip.com",
+   "category": "Travel",
+   "eligibleCardIds": [
+    "sc-simply-cash",
+    "sc-cathay-mastercard",
+    "sc-smart"
+   ],
+   "discountLabel": "酒店高達92折",
+   "valueScore": 8,
+   "expiry": "2026-12-31",
+   "terms": "即日起至2026年12月31日，於Trip.com預訂並輸入推廣碼，以渣打信用卡付款：酒店無最低消費享94折、滿HK$2,500享93折、滿HK$3,500享92折（SCB26H）；機票滿HK$2,000／HK$4,000／HK$6,000／HK$8,000分別減HK$50／HK$100／HK$150／HK$200（SCB26F），新用戶機票97折（SCB26FN）；租車95折、新用戶92折（SCB26CR／SCB26CRN）。出發／入住日期須於2027年1月15日或之前。",
+   "sourceUrl": "https://hk.trip.com/guide/en/trip.com-credit-card-promotion.html",
+   "lastVerified": "2026-12-18",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Standard Chartered Credit Cards: Up to 8% off Trip.com hotels / up to HK$200 off flights",
+   "enTerms": "From now until 31 December 2026, book on Trip.com, enter the promo code and pay with a Standard Chartered credit card: 6% off hotels with no minimum spend, 7% off over HK$2,500 and 8% off over HK$3,500 (SCB26H); HK$50 / HK$100 / HK$150 / HK$200 off flights over HK$2,000 / HK$4,000 / HK$6,000 / HK$8,000 (SCB26F), 3% off flights for new users (SCB26FN); 5% off car hire, 8% off for new users (SCB26CR / SCB26CRN). Departure/check-in dates must be on or before 15 January 2027.",
+   "enDiscountLabel": "Up to 8% off hotels",
+   "overseasUsable": false
+  },
+  {
+   "id": "amex-tripcom-hotels-flights-2026",
+   "title": "美國運通卡Trip.com酒店高達92折／機票減高達HK$200",
+   "merchant": "Trip.com",
+   "category": "Travel",
+   "eligibleCardIds": [
+    "amex-platinum",
+    "amex-explorer"
+   ],
+   "discountLabel": "酒店高達92折",
+   "valueScore": 8,
+   "expiry": "2026-12-31",
+   "terms": "即日起至2026年12月31日，於Trip.com預訂並輸入推廣碼，以美國運通卡付款：全球參與酒店高達92折（AMEX26H）；機票（基本票價）減高達HK$200（AMEX26F）；租車95折（AMEX26CR）。出行日期須於2027年1月15日或之前。",
+   "sourceUrl": "https://hk.trip.com/guide/en/trip.com-credit-card-promotion.html",
+   "lastVerified": "2026-12-18",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "American Express Cards: Up to 8% off Trip.com hotels / up to HK$200 off flights",
+   "enTerms": "From now until 31 December 2026, book on Trip.com, enter the promo code and pay with an American Express card: up to 8% off participating hotels worldwide (AMEX26H); up to HK$200 off flights (base fare) (AMEX26F); 5% off car hire (AMEX26CR). Travel dates must be on or before 15 January 2027.",
+   "enDiscountLabel": "Up to 8% off hotels",
+   "overseasUsable": false
+  },
+  {
+   "id": "bea-tripcom-hotels-flights-2026",
+   "title": "東亞信用卡Trip.com酒店高達92折／機票減高達HK$200",
+   "merchant": "Trip.com",
+   "category": "Travel",
+   "eligibleCardIds": [
+    "bea-goal"
+   ],
+   "discountLabel": "酒店高達92折",
+   "valueScore": 8,
+   "expiry": "2026-12-31",
+   "terms": "即日起至2026年12月31日，於Trip.com預訂並輸入推廣碼，以東亞信用卡付款：酒店高達92折（BEA26H）；機票減高達HK$200（BEA26F），新用戶機票97折（BEA26FN）；租車95折、新用戶92折（BEA26CR／BEA26CRN）。出行日期須於2027年1月15日或之前。",
+   "sourceUrl": "https://hk.trip.com/guide/en/trip.com-credit-card-promotion.html",
+   "lastVerified": "2026-12-18",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "BEA Credit Cards: Up to 8% off Trip.com hotels / up to HK$200 off flights",
+   "enTerms": "From now until 31 December 2026, book on Trip.com, enter the promo code and pay with a BEA credit card: up to 8% off hotels (BEA26H); up to HK$200 off flights (BEA26F), 3% off flights for new users (BEA26FN); 5% off car hire, 8% off for new users (BEA26CR / BEA26CRN). Travel dates must be on or before 15 January 2027.",
+   "enDiscountLabel": "Up to 8% off hotels",
+   "overseasUsable": false
+  },
+  {
+   "id": "primecredit-tripcom-hotels-flights-2026",
+   "title": "安信EarnMORE／WeWa Trip.com酒店高達92折／機票減高達HK$200",
+   "merchant": "Trip.com",
+   "category": "Travel",
+   "eligibleCardIds": [
+    "earnmore",
+    "wewa"
+   ],
+   "discountLabel": "酒店高達92折",
+   "valueScore": 8,
+   "expiry": "2026-12-31",
+   "terms": "即日起至2026年12月31日，於Trip.com預訂並輸入推廣碼，以安信EarnMORE／WeWa信用卡付款：酒店高達92折（PCL26H）；機票減高達HK$200（PCL26F），新用戶機票97折（PCL26FN）；租車95折、新用戶92折（PCL26CR／PCL26CRN）。出行日期須於2027年1月15日或之前。",
+   "sourceUrl": "https://hk.trip.com/guide/en/trip.com-credit-card-promotion.html",
+   "lastVerified": "2026-12-18",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "PrimeCredit EarnMORE / WeWa: Up to 8% off Trip.com hotels / up to HK$200 off flights",
+   "enTerms": "From now until 31 December 2026, book on Trip.com, enter the promo code and pay with a PrimeCredit EarnMORE / WeWa credit card: up to 8% off hotels (PCL26H); up to HK$200 off flights (PCL26F), 3% off flights for new users (PCL26FN); 5% off car hire, 8% off for new users (PCL26CR / PCL26CRN). Travel dates must be on or before 15 January 2027.",
+   "enDiscountLabel": "Up to 8% off hotels",
+   "overseasUsable": false
   }
  ]
 }
