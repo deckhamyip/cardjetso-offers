@@ -7,7 +7,11 @@
 <style>
 *{box-sizing:border-box}
 body{font-family:system-ui,-apple-system,"PingFang HK",sans-serif;margin:0;background:#f6f7f9;color:#1c2430}
-header{background:#0e7c86;color:#fff;padding:24px 20px 16px}
+header{background:#0e7c86;color:#fff;padding:24px 76px 16px 20px;position:relative}
+#settingsBtn{position:absolute;top:18px;right:18px;width:46px;height:46px;border:0;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#settingsBtn.active{background:#5d6d7e}
+.settingsBtn{display:inline-block;margin-top:10px;padding:12px 22px;border:0;border-radius:10px;background:#0e7c86;color:#fff;font-size:15px;font-weight:700;cursor:pointer;text-decoration:none}
+.settingsBtn.orange{background:#e4572e}.settingsBtn.danger{background:#fff;color:#c0392b;border:1px solid #c0392b}
 header h1{margin:0;font-size:28px} header p{margin:6px 0 0;opacity:.9}
 #langBtn,#authBtn,#signOutBtn{margin-top:10px;padding:6px 14px;border:0;border-radius:999px;cursor:pointer;background:#fff;color:#0e7c86;font-weight:600}
 #authBtn{margin-left:8px;background:#e4572e;color:#fff;padding:11px 30px;min-width:112px;font-size:15px}
@@ -90,7 +94,7 @@ input[type=number],input[type=text]{width:100%;padding:12px;border:1px solid #d5
 </style>
 </head>
 <body>
-<header><h1>CardJetso 卡著數</h1><p id="tagline">香港信用卡優惠，每日更新</p>
+<header><button id="settingsBtn" aria-label="設定 Settings" title="設定 Settings">⚙</button><h1>CardJetso 卡著數</h1><p id="tagline">香港信用卡優惠，每日更新</p>
 <button id="langBtn">English</button><button id="authBtn">登入</button><span id="authUser"></span><button id="signOutBtn" style="display:none">登出</button>
 <div id="authPanel" style="display:none">
 <div id="authStep1"><input id="authEmail" type="email" placeholder="電郵地址 Email"><button id="sendCodeBtn">寄驗證碼</button></div>
@@ -308,6 +312,7 @@ function render(){
   renderTabs();
   $('tagline').textContent=L('香港信用卡優惠，每日更新','Hong Kong credit card offers, updated daily');
   $('langBtn').textContent=lang==='zh'?'English':'中文';
+  const sb2=$('settingsBtn'); if(sb2){sb2.classList.toggle('active',tab==='settings');sb2.setAttribute('aria-label',L('設定','Settings'));sb2.title=L('設定','Settings');}
   if(typeof renderAuth==='function')renderAuth();
   let h='';
   if(tab==='offers'){
@@ -427,6 +432,14 @@ function render(){
       h+=`<p class="note">${L('例子','Example')}</p>`;
     }
     h+=rows.map(o=>offerCard(o)).join('')||`<p>${L('未有已儲存優惠，撳優惠右上角☆儲存。','No saved offers yet. Tap ☆ on an offer to save it.')}</p>`;
+  }else if(tab==='settings'){
+    h+=`<h2 class="section">⚙ ${L('設定','Settings')}</h2>`;
+    h+=`<div class="card"><h3>${isGuest()?L('訪客','Guest'):esc(authUser.email||'')}</h3><p class="note">${isGuest()?L('你而家以訪客身份瀏覽。登入後，你嘅卡同已儲存優惠會同步到帳戶。','You are browsing as a guest. Sign in to sync your cards and saved offers.'):L('你嘅卡同已儲存優惠會同步到帳戶，App 同網站通用。','Your cards and saved offers sync to your account across the app and website.')}</p>${isGuest()?`<button class="settingsBtn orange" data-guest-signin="1">${L('登入睇晒所有優惠','Sign in to see all offers')}</button>`:`<button class="settingsBtn" data-settings-signout="1">${L('登出','Sign out')}</button>`}</div>`;
+    h+=`<div class="card"><h3>${L('你嘅卡包','Your wallet')}</h3><p class="note">${L('持有 '+held.size+' 張卡 · 已儲存 '+saved.size+' 個優惠',held.size+' card(s) held · '+saved.size+' saved offer(s)')}</p></div>`;
+    h+=`<div class="card"><h3>${L('語言','Language')}</h3><div class="chips"><button data-setlang="zh" class="${lang==='zh'?'active':''}">繁體中文</button><button data-setlang="en" class="${lang==='en'?'active':''}">English</button></div></div>`;
+    h+=`<div class="card"><h3>${L('優惠資料','Offers feed')}</h3><p class="note">${L('現有 '+offers.length+' 個優惠，每日自動更新。',offers.length+' offers, updated daily.')}</p><button class="settingsBtn" data-refresh-offers="1">${L('重新載入優惠','Refresh offers')}</button></div>`;
+    h+=`<div class="card"><h3>${L('廣告查詢','Advertise with us')}</h3><p class="note">${L('想喺 CardJetso 宣傳你嘅優惠？電郵我哋傾下。','Want to promote your offers on CardJetso? Email us.')}</p><a class="settingsBtn" href="mailto:support@cardjetso.com?subject=${encodeURIComponent(lang==='zh'?'廣告查詢':'Advertising enquiry')}">${L('廣告查詢','Advertise with us')}</a> <a class="settingsBtn" href="/advertise">${L('了解更多','Learn more')}</a></div>`;
+    h+=`<div class="card"><h3>${L('資料','Data')}</h3><p class="note">${L('刪除呢部裝置儲存嘅卡同已儲存優惠。','Delete the cards and saved offers stored on this device.')}</p><button class="settingsBtn danger" data-delete-local="1">${L('刪除本機資料','Delete local data')}</button></div>`;
   }
   $('content').innerHTML=h;
   const q=$('q'); if(q){q.addEventListener('input',()=>{query=q.value;const p=q.selectionStart;render();const n=$('q');n.focus();n.setSelectionRange(p,p);});}
@@ -443,9 +456,13 @@ function render(){
   const cm=$('calcMerchant'); if(cm)cm.addEventListener('input',()=>{calcMerchant=cm.value;const p=cm.selectionStart;render();const n=$('calcMerchant');n.focus();n.setSelectionRange(p,p);});
 }
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-tab],[data-cat],[data-type],[data-save],[data-card],[data-calccat],[data-calcpreset],[data-cardtype],[data-guest-signin],[data-nearbyall],[data-addcustom]');
+  const t=e.target.closest('[data-tab],[data-cat],[data-type],[data-save],[data-card],[data-calccat],[data-calcpreset],[data-cardtype],[data-guest-signin],[data-nearbyall],[data-addcustom],[data-setlang],[data-refresh-offers],[data-settings-signout],[data-delete-local]');
   if(!t)return;
   if(t.dataset.guestSignin){openAuthPanel();return;}
+  if(t.dataset.setlang){lang=t.dataset.setlang;render();queueSync();return;}
+  if(t.dataset.refreshOffers){loadOffers();return;}
+  if(t.dataset.settingsSignout){if(sb)sb.auth.signOut();authUser=null;renderAuth();render();return;}
+  if(t.dataset.deleteLocal){held=new Set();saved=new Set();customCards=[];localStorage.removeItem('cj-held');localStorage.removeItem('cj-saved');render();return;}
   if(t.dataset.addcustom){const bank=($('customBank')||{}).value||'',name=($('customName')||{}).value||'';if(bank.trim()&&name.trim()){const id='custom-'+Date.now();customCards=[...customCards,{id,bank:bank.trim(),name:name.trim(),color:'#3b6fd4'}];held.add(id);persistLocal();}render();return;}
   if(t.dataset.tab)tab=t.dataset.tab;
   else if(t.dataset.cat)cat=t.dataset.cat;
@@ -459,6 +476,7 @@ document.addEventListener('click',e=>{
   render();
 });
 $('langBtn').addEventListener('click',()=>{lang=lang==='zh'?'en':'zh';render();queueSync();});
+$('settingsBtn').addEventListener('click',()=>{tab='settings';render();window.scrollTo({top:0,behavior:'smooth'});});
 
 // ---- Email sign-in + account sync (same Supabase project as the app) ----
 const SUPABASE_URL='https://kdngxzkarergdshwxcvd.supabase.co';
@@ -546,8 +564,9 @@ $('verifyBtn').addEventListener('click',async()=>{
 $('signOutBtn').addEventListener('click',async()=>{if(sb)await sb.auth.signOut();authUser=null;renderAuth();render();});
 initAuth();
 
-fetch(FEED+'?t='+Date.now()).then(r=>r.json()).then(d=>{offers=d.offers||[];render();})
-  .catch(()=>{$('content').textContent=L('載入失敗，請稍後再試。','Failed to load. Please try again later.');});
+function loadOffers(){fetch(FEED+'?t='+Date.now()).then(r=>r.json()).then(d=>{offers=d.offers||[];render();})
+  .catch(()=>{$('content').textContent=L('載入失敗，請稍後再試。','Failed to load. Please try again later.');});}
+loadOffers();
 renderTabs();
 </script>
 </body>
