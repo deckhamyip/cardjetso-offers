@@ -84,10 +84,10 @@
    ],
    "discountLabel": "指定商戶8%獎賞錢回贈",
    "valueScore": 8,
-   "expiry": "2027-02-28",
+   "expiry": "2026-12-31",
    "terms": "壽司郎、譚仔、Suica等指定商戶享8%獎賞錢回贈；2027年2月28日或之前可經網上申請此卡。",
    "sourceUrl": "https://www.hsbc.com.hk/credit-cards/products/red/",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-20",
    "district": "All districts",
    "distanceKm": 0,
    "enTitle": "HSBC Red Credit Card Designated Merchant Rebate",
@@ -383,7 +383,7 @@
    ],
    "discountLabel": "網購4%獎賞錢回贈",
    "valueScore": 4,
-   "expiry": "2027-02-28",
+   "expiry": "2026-12-31",
    "terms": "網上購物（包括Amazon等網上商戶）每月首HK$10,000簽賬享4%「獎賞錢」回贈，其後0.4%，每月回贈上限$400「獎賞錢」，簽賬獎賞無需登記；外幣簽賬另收外幣交易費。",
    "sourceUrl": "https://www.hsbc.com.hk/credit-cards/products/red/",
    "lastVerified": "2026-12-20",
@@ -1062,7 +1062,7 @@
    "id": "sc-smart-foodpanda-5pct",
    "lastVerified": "2026-12-08",
    "merchant": "foodpanda",
-   "sourceUrl": "https://www.sc.com/hk/credit-cards/smart/?intcid=cardcategory_Feb21-hk-smartcard_en",
+   "sourceUrl": "https://www.sc.com/hk/credit-cards/smart/",
    "terms": "毋須登記；每月合資格簽賬須達HK$4,000或以上，未達標該月不獲回贈，5%回贈已包括基本回贈，特約商戶額外回贈的合資格簽賬上限為每結單週期HK$5,000。",
    "title": "Smart Card 餐餐同你慳！ foodpanda落單尊享高達5%現金回贈",
    "valueScore": 5,
@@ -1083,7 +1083,7 @@
    ],
    "expiry": "2027-01-31",
    "id": "sc-samsung-up-to-6pct",
-   "lastVerified": "2026-12-18",
+   "lastVerified": "2026-12-20",
    "merchant": "三星 Samsung",
    "sourceUrl": "https://www.sc.com/hk/zh/promotions/credit-cards/samsung/",
    "terms": "2026年12月1日至2027年1月31日，於Samsung網上商店、Shop App或指定專門店單一淨額簽賬滿HK$3,000／HK$6,000／HK$10,000可享4%／5%／6%現金回贈（Simply Cash Visa另加1.5%），每位持卡人整個推廣期上限HK$2,000、名額有限先到先得；專門店須於渣打官網登記，網店及App毋須登記。另綁定渣打信用卡至Samsung Wallet並以Samsung Pay付款，輸入優惠碼「SCBSPAY」，單一淨簽賬滿HK$3,000／HK$6,000／HK$10,000即減HK$50／HK$100／HK$200（不可與免息分期同時享用）。",
@@ -1156,7 +1156,7 @@
    "enDiscountLabel": "Up to 6% back + HK$200 instant discount",
    "overseasUsable": false,
    "registrationRequired": true,
-   "registrationUrl": "https://www.sc.com/hk/campaign/samsung/apply/"
+   "registrationUrl": "https://www.sc.com/hk/zh/promotions/credit-cards/samsung/"
   },
   {
    "category": "Groceries",
@@ -7119,14 +7119,20 @@
    "merchant": "本地餐飲 / 網上 / 旅遊",
    "category": "Dining",
    "eligibleCardIds": [
-    "dahsing-one"
+    "dahsing-ana",
+    "dahsing-ba",
+    "dahsing-distinction",
+    "dahsing-hello-kitty",
+    "dahsing-myauto",
+    "dahsing-one",
+    "dahsing-united"
    ],
    "discountLabel": "餐飲5% · 網上旅遊3%",
    "valueScore": 5,
    "expiry": "2027-02-28",
    "terms": "須經大新App或網站登記，首8,000名。本地餐飲5%，網上/旅遊/海外3%；每階段單一簽賬滿HK$300及累積合資格簽賬滿HK$6,000，每階段上限HK$300，合共上限HK$900。",
    "sourceUrl": "https://www.dahsing.com/pdf/credit_card/cc_wmm_tnc_tc.pdf",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-20",
    "district": "All districts",
    "distanceKm": 0,
    "enTitle": "Dah Sing Winter Rewards",
@@ -7134,7 +7140,10 @@
    "enDiscountLabel": "Dining 5% · Online travel 3%",
    "overseasUsable": true,
    "registrationRequired": true,
-   "registrationUrl": "https://www.dahsing.com/card/wmm"
+   "registrationUrl": "https://www.dahsing.com/card/wmm",
+   "trapFlags": [
+    "ewallet_excluded"
+   ]
   },
   {
    "id": "bea-goal-extra-6pct",
@@ -17665,13 +17674,13 @@
    "expiry": "2026-12-31",
    "id": "amex-explorer-designated-merchants-8x",
    "lastVerified": "2026-12-20",
-   "merchant": "指定商戶（包括Amazon.com、百佳、惠康、Market Place、一田、AEON、屈臣氏等）",
+   "merchant": "指定商戶（AEON、DON DON DONKI、豐澤、萬寧、百佳、屈臣氏、惠康、Market Place、一田等）",
    "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/shopping/5x-offer/",
-   "terms": "須分別登記「指定商戶5X優惠」及「本地簽賬賞計劃」後以港幣直接向指定商戶簽賬（指定商戶包括Amazon.com），基本3分加額外5分合共高達8分，以Pay with Points計約2.7%回贈。5X額外分每曆季上限為首HK$45,000簽賬，本地簽賬賞額外分上限為每曆季首HK$15,000，指定商戶名單會不時更新；經第三方電子錢包付款一般不計（Apple Pay／Google Pay／Samsung Pay除外）。",
+   "terms": "須分別登記「指定商戶5X優惠」及「本地簽賬賞計劃」後以港幣直接向指定商戶簽賬（2026年第四季指定商戶：AEON、DON DON DONKI、豐澤、萬寧、百佳/FUSION/TASTE/INTERNATIONAL/FOOD PARC/GREAT/PNS eShop、屈臣氏、惠康/Market Place/3hreesixty/Oliver’s、一田），基本3分加額外5分合共高達8分，以Pay with Points計約2.7%回贈。5X額外分每曆季上限為首HK$45,000簽賬，本地簽賬賞額外分上限為每曆季首HK$15,000，指定商戶名單會不時更新；經第三方電子錢包付款一般不計（Apple Pay／Google Pay／Samsung Pay除外）。",
    "title": "美國運通Explorer信用卡指定商戶5X優惠，連同本地簽賬賞高達8分（低至HK$2.25=1里）",
    "valueScore": 2.7,
    "enTitle": "American Express Explorer Card: up to 8 points per HK$1 at designated merchants (as low as HK$2.25 = 1 mile)",
-   "enTerms": "Register separately for the \"Designated Merchants 5X Offer\" and the \"Local Spend Rewards Programme\", then spend in Hong Kong dollars directly with designated merchants (including Amazon.com) to earn 3 base points plus 5 extra points, up to 8 points in total — about 2.7% back with Pay with Points. The 5X extra points are capped at the first HK$45,000 per calendar quarter and local spend extra points at the first HK$15,000 per quarter; the merchant list changes from time to time, and third-party e-wallet payments generally do not count (except Apple Pay/Google Pay/Samsung Pay).",
+   "enTerms": "Register separately for the \"Designated Merchants 5X Offer\" and the \"Local Spend Rewards Programme\", then spend in Hong Kong dollars directly with designated merchants (Q4 2026 designated merchants: AEON, DON DON DONKI, Fortress, Mannings, PARKnSHOP/FUSION/TASTE/INTERNATIONAL/FOOD PARC/GREAT/PNS eShop, Watsons, Wellcome/Market Place/3hreesixty/Oliver’s, YATA) to earn 3 base points plus 5 extra points, up to 8 points in total — about 2.7% back with Pay with Points. The 5X extra points are capped at the first HK$45,000 per calendar quarter and local spend extra points at the first HK$15,000 per quarter; the merchant list changes from time to time, and third-party e-wallet payments generally do not count (except Apple Pay/Google Pay/Samsung Pay).",
    "locations": [
     {
      "name": "堅道",
@@ -22278,11 +22287,12 @@
    "distanceKm": 0,
    "district": "All districts",
    "eligibleCardIds": [
-    "amex-platinum"
+    "amex-platinum",
+    "amex-platinum-credit"
    ],
    "expiry": "2027-01-31",
    "id": "amex-platinum-citysuper-97-2027",
-   "lastVerified": "2026-12-10",
+   "lastVerified": "2026-12-20",
    "merchant": "city'super、city'super neighbourhood、LOG-ON、cafe ToGather by LOG-ON",
    "sourceUrl": "https://www.americanexpress.com/content/dam/amex/hk/pdf/2026_YRO_CitySuper_TnCs.pdf",
    "terms": "只適用於香港實體分店親身購物並以合資格卡全數簽賬，不適用於自助收銀、網店、禮品卡及指定貨品，消費亦不獲super e會員積分。不可與super e-gold全年折扣或其他優惠同時使用。",
@@ -22479,9 +22489,8 @@
    ],
    "expiry": "2027-12-31",
    "id": "citi-agoda-hotel-93-2027",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-20",
    "merchant": "Agoda",
-   "sourceUrl": "https://www.citiworldprivileges.com/hk-h/hotels/enjoy_7_off_selected_hotel_bookings-348693",
    "terms": "須選擇附有「推廣優惠適用」的指定酒店並以Citi信用卡付款，預訂及入住期均至2027年12月31日。折扣只適用於指定房型／房費，稅費及附加費以Agoda結帳頁面為準。",
    "title": "Citi信用卡於Agoda預訂指定酒店享93折",
    "valueScore": 7,
@@ -22561,11 +22570,13 @@
    "distanceKm": 0,
    "district": "All districts",
    "eligibleCardIds": [
-    "amex-platinum"
+    "amex-blue-cash",
+    "amex-platinum",
+    "amex-platinum-credit"
    ],
    "expiry": "2026-12-31",
    "id": "amex-platinum-broadway-bogo-2026",
-   "lastVerified": "2026-12-10",
+   "lastVerified": "2026-12-20",
    "merchant": "百老匯院線、Premiere Cinemas、PALACE、MOViE MOViE、B+ cinema、My Cinema",
    "sourceUrl": "https://www.americanexpress.com/content/dam/amex/hk/benefits/pdf/TnCs_Broadway2026.pdf",
    "terms": "星期五買一送一只適用於星期五上午8時至翌日凌晨4時同一場次之正價2D、3D及IMAX戲票，每日最多8張，須於售票處或院線網站以卡全數簽賬。2026年12月17至31日場次、星期二、早場／午場、4DX、VIP HOUSE及HK$35或以下戲票均不適用，網購手續費另付。",
@@ -22733,11 +22744,11 @@
    ],
    "expiry": "2026-12-31",
    "id": "mox-tripcom-hotels-flights-6pct-2026",
-   "lastVerified": "2026-12-10",
+   "lastVerified": "2026-12-20",
    "merchant": "Trip.com",
    "sourceUrl": "https://mox.com/promotions/Trip/",
    "terms": "經指定Trip.com頁面以Mox卡預訂，酒店享94折且無最低消費（Trip.com新客享92折），機票滿HK$4,000減HK$100、滿HK$8,000減HK$200；住宿及出發日期須於2027年1月15日或之前，CashBack模式另賺高達2%無上限回贈。",
-   "title": "Trip.com 酒店及機票專屬折扣高達8折",
+   "title": "Trip.com 酒店及機票專屬折扣高達92折",
    "valueScore": 6,
    "enTitle": "Trip.com hotel and flight discounts for Mox — up to 20% off",
    "enTerms": "Book via the designated Trip.com page with a Mox card: hotels are 6% off with no minimum spend (8% off for new Trip.com customers), flights are HK$100 off on HK$4,000 or more and HK$200 off on HK$8,000 or more, and stay and departure dates must be on or before 2027-01-15. CashBack mode also earns up to 2% uncapped cashback.",
@@ -24604,11 +24615,12 @@
    "distanceKm": 0,
    "district": "All districts",
    "eligibleCardIds": [
+    "sim-credit",
     "sim-world"
    ],
    "expiry": "2026-12-31",
    "id": "sim-world-lung-fung-6pct-2026",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-20",
    "merchant": "龍豐集團 Lung Fung",
    "sourceUrl": "https://cdn.thesim.com/LF_cashback_EN_Final_Aug_68d6987083.pdf?updated_at=2026-08-06T02",
    "terms": "於全港龍豐門市單一簽賬淨額滿HK$300享6%現金回贈，每月上限HK$200，整個推廣期上限HK$1,000；不包括購買禮券及經電子錢包付款之交易。",
@@ -27650,7 +27662,7 @@
    "id": "sc-smart-hktvmall-5pct",
    "lastVerified": "2026-12-19",
    "merchant": "HKTVmall",
-   "sourceUrl": "https://www.sc.com/hk/zh/credit-cards/smart/?intcid=nav_cc_t",
+   "sourceUrl": "https://www.sc.com/hk/zh/credit-cards/smart/",
    "terms": "毋須登記；每月結單週期合資格簽賬須滿HK$4,000，未滿則該月無回贈，特約商戶享5%回贈的簽賬每週期上限HK$5,000。",
    "title": "渣打Smart卡HKTVmall簽賬享5%現金回贈",
    "valueScore": 5,
@@ -27671,7 +27683,7 @@
    "id": "sc-smart-ok-convenience-5pct",
    "lastVerified": "2026-12-19",
    "merchant": "OK便利店",
-   "sourceUrl": "https://www.sc.com/hk/zh/credit-cards/smart/?intcid=nav_cc_t",
+   "sourceUrl": "https://www.sc.com/hk/zh/credit-cards/smart/",
    "terms": "毋須登記；每月結單週期合資格簽賬須滿HK$4,000，未滿則該月無回贈，特約商戶享5%回贈的簽賬每週期上限HK$5,000。",
    "title": "渣打Smart卡OK便利店簽賬享5%現金回贈",
    "valueScore": 5,
@@ -30055,9 +30067,8 @@
    ],
    "expiry": "2026-12-31",
    "id": "citi-hotels-com-8pct-off",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-20",
    "merchant": "Hotels.com",
-   "sourceUrl": "https://www.citiworldprivileges.com/hk-hong_kong_island-zh/hotels-199",
    "terms": "須經指定連結預訂並輸入優惠碼CITIHKYRO，以Citi信用卡付款；只適用於指定酒店及網上預先付款預訂，入住期至2027年6月30日。",
    "title": "Citi信用卡於Hotels.com預訂指定酒店享92折",
    "valueScore": 8,
@@ -30122,12 +30133,15 @@
    "distanceKm": 0,
    "district": "Online",
    "eligibleCardIds": [
+    "dbs-black",
+    "dbs-compass",
     "dbs-eminent",
-    "dbs-black"
+    "dbs-live-fresh",
+    "dbs-vantage"
    ],
    "expiry": "2026-12-31",
    "id": "dbs-subscription-club-instaredeem",
-   "lastVerified": "2026-12-10",
+   "lastVerified": "2026-12-20",
    "merchant": "指定訂閱服務平台",
    "sourceUrl": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/Shop_ServiceSubscription_2026Q2_TnC_CN.pdf",
    "terms": "只限主卡，須先於DBS Card+開啟一扣即享通知；每月於指定訂閱平台完成第3、4、5次單一滿HK$30簽賬，分別獲HK$10、HK$20及HK$30一扣即享，名額有限，須於2027年1月15日前按紅色按鈕使用。",
@@ -30168,9 +30182,9 @@
    "eligibleCardIds": [
     "amex-platinum"
    ],
-   "expiry": "2026-12-31",
+   "expiry": "2027-12-31",
    "id": "amex-platinum-diningcity-buy-one-get-one",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-20",
    "merchant": "DiningCity指定餐廳",
    "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/the-platinum-card/dining/two-for-one/",
    "terms": "只限Amex白金卡基本卡會員經指定渠道訂座，每次最多2位食客及1份免費指定晚膳菜單，每月最多享用2次，參與餐廳名單以DiningCity最新公布為準。",
@@ -32171,7 +32185,7 @@
    ],
    "expiry": "2027-01-07",
    "id": "welcome-hsbc-platinum",
-   "lastVerified": "2026-12-11",
+   "lastVerified": "2026-12-20",
    "merchant": "滙豐銀行",
    "sourceUrl": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/credit-cards/hsbceasy.pdf",
    "terms": "全新客戶經網上申請並輸入優惠碼「HSBCEASY」，發卡後首60日內簽賬滿HK$5,800及首30日內綁定「易賞錢」App，可獲$600「獎賞錢」或35,000「易賞錢」積分（相等於$700），另獲HK$1,000百佳電子禮券。額外禮品推廣至2027年1月7日，基本迎新至2027年2月28日。",
@@ -32182,7 +32196,7 @@
    "enTerms": "New customers who apply online with promo code \"HSBCEASY\", spend HK$5,800 within the first 60 days after issuance and link the MoneyBack App within the first 30 days get $600 RewardCash or 35,000 MoneyBack points (worth $700), plus a HK$1,000 PARKnSHOP e-voucher. The extra gift promotion runs to 7 January 2027; the basic welcome offer runs to 28 February 2027.",
    "welcomeCategory": "Shopping",
    "enDiscountLabel": "HK$1,700 reward",
-   "applyUrl": "https://www.hsbc.com.hk/zh-hk/credit-cards/apply/"
+   "applyUrl": "https://www.hsbc.com.hk/zh-hk/credit-cards/products/visa-platinum/"
   },
   {
    "category": "Welcome",
@@ -32227,7 +32241,7 @@
    "enTerms": "New Standard Chartered credit card customers must apply via the Standard Chartered website and be issued a Smart card by 31 December 2026, then accumulate HK$3,500 in eligible spending within the first 1 month after issuance to get HK$800 cashback, shown on the \"360° Rewards\" platform within 4 months of issuance and redeemable by the cardholder (minimum HK$50 per redemption). Octopus automatic add value, e-wallet person-to-person transfers, online bill payments and insurance premiums do not count toward the welcome spending. Customers who cancelled a Standard Chartered or MANHATTAN credit card principal card in the past 6 months are not eligible.",
    "welcomeCategory": "Groceries",
    "enDiscountLabel": "HK$800 cashback",
-   "applyUrl": "https://www.sc.com/hk/zh/credit-cards/smart/?intcid=nav_cc_t",
+   "applyUrl": "https://www.sc.com/hk/zh/credit-cards/smart/",
    "trapFlags": [
     "ewallet_excluded",
     "octopus_topup_excluded",
@@ -32312,9 +32326,9 @@
    ],
    "expiry": "2026-12-31",
    "id": "welcome-boc-chill-world",
-   "lastVerified": "2026-12-11",
+   "lastVerified": "2026-12-20",
    "merchant": "中銀香港",
-   "sourceUrl": "https://www.bochk.com/dam/deposits/payroll/T-C/Generic_TC.pdf",
+   "sourceUrl": "https://www.bochk.com/dam/boccreditcard/chillcard/chill_wg_tc.pdf",
    "terms": "全新客戶成功申請中銀Chill World Mastercard後，於發卡當月及其後首兩個曆月內啟動信用卡並累積簽賬滿HK$5,000，可享HK$500現金回贈。Chill Platinum版本為簽HK$3,000享HK$300，經指定連結或學生分行申請另有額外HK$300。",
    "title": "中銀Chill World迎新HK$500現金回贈",
    "valueScore": 500,
@@ -32441,7 +32455,7 @@
    "valueScore": 3.3,
    "expiry": "2027-01-10",
    "terms": "即日起至2027年1月10日，以香港或澳門發行之Mastercard於Trip.com預訂：機票淨額滿HK$3,000輸入MCFLIGHT減HK$100（中國內地國內航班不適用），預付酒店滿HK$3,000輸入MCHOTEL減HK$100，每項優惠於推廣期內最多可享4次。名額逢星期一00:00更新，先到先得；只限港幣簽賬，不適用於Apple Pay／Google Pay等流動支付工具及Trip Coins同用。",
-   "sourceUrl": "http://hk.trip.com/sale/w/qtb2r0nfiq4ao99a/hkmastercard26-27.html?fontFactor=100&from_native_page=1&locale=en-HK&transparentBar=1&wkp=1",
+   "sourceUrl": "https://hk.trip.com/sale/w/qtb2r0nfiq4ao99a/hkmastercard26-27.html?fontFactor=100&from_native_page=1&locale=en-HK&transparentBar=1&wkp=1",
    "lastVerified": "2026-12-12",
    "district": "Online",
    "distanceKm": 0,
@@ -32459,14 +32473,18 @@
    "merchant": "東亞銀行 BEA",
    "category": "Shopping",
    "eligibleCardIds": [
-    "bea-goal"
+    "bea-aia",
+    "bea-goal",
+    "bea-jcb",
+    "bea-unionpay-diamond",
+    "bea-world"
    ],
    "discountLabel": "高達5%回贈",
    "valueScore": 5,
    "expiry": "2027-02-14",
    "terms": "須先登入BEA Mall App以合資格主卡成功登記（優惠1名額10,000個，先到先得），推廣期2026年11月2日至2027年2月14日分3階段（12月、1月至2月14日為現階段），由登記階段起計。每階段累積合資格本地及海外零售簽賬（單一簽賬須滿HK$300）滿HK$8,000／HK$18,000／HK$40,000，指定類別（機票／酒店／旅行社／海外／家電或電子產品／網上購物／網上外賣平台）簽賬可享額外7.5X（3%）／10X（4%）／12.5X（5%）獎分，每階段上限36,000／110,000／300,000獎分，全期最高900,000獎分。BEA GOAL持卡人獎賞以現金回贈發放（每250獎分等於HK$1）。",
    "sourceUrl": "https://www.hkbea.com/pdf/Usage/Spending/2026NovDec/spend-tnc-en.pdf",
-   "lastVerified": "2026-12-13",
+   "lastVerified": "2026-12-20",
    "district": "All districts",
    "distanceKm": 0,
    "enTitle": "BEA Credit Card Winter Spending WOW Rewards: up to 12.5X Bonus Points (5% rebate) on designated categories",
@@ -32481,15 +32499,18 @@
    "merchant": "太古城中心 Cityplaza",
    "category": "Shopping",
    "eligibleCardIds": [
+    "dbs-black",
+    "dbs-compass",
     "dbs-eminent",
-    "dbs-black"
+    "dbs-live-fresh",
+    "dbs-vantage"
    ],
    "discountLabel": "高達HK$550電子禮券",
    "valueScore": 6.9,
    "expiry": "2026-12-26",
    "terms": "推廣期至2026年12月26日。LIVE+會員於太古城中心、太古城及太古坊指定商戶以DBS信用卡（不包括商務卡）同日累積消費滿HK$1,800（最多兩張HK$100或以上同日收據）可換HK$150太古城中心商場電子禮券（包括DBS額外HK$50）；滿HK$8,000可換HK$550電子禮券（包括DBS額外HK$250）及爆谷Baby Sheep毛絨袋及鎖匙扣套裝。每位會員每日每項獎賞最多換領一次，須於消費當日起計14日內（12月13日至26日收據須於12月26日晚上9時前）到太古城中心2樓LIVE+服務處登記換領，名額有限，先到先得。電子錢包付款只接受Apple Pay、Google Pay及Samsung Pay。",
    "sourceUrl": "https://www.cityplaza.com/zh-hk/whatshot/promotions/2026/christmas-shopping-rewards",
-   "lastVerified": "2026-12-18",
+   "lastVerified": "2026-12-20",
    "district": "Eastern",
    "distanceKm": 0,
    "enTitle": "DBS Credit Card Cityplaza Christmas Shopping Rewards: up to HK$550 e-vouchers",
@@ -32504,7 +32525,10 @@
    ],
    "enDiscountLabel": "Up to HK$550 e-voucher",
    "overseasUsable": false,
-   "registrationRequired": true
+   "registrationRequired": true,
+   "trapFlags": [
+    "ewallet_excluded"
+   ]
   },
   {
    "id": "sc-tax-payment-3400-2027",
@@ -32520,8 +32544,8 @@
    "valueScore": 1,
    "expiry": "2027-02-02",
    "terms": "推廣期2026年11月17日至2027年2月2日。須先於渣打網頁登記合資格信用卡（限首90,000名；卡須於2026年11月16日或之前獲批），以最後成功登記的信用卡累積合資格零售簽賬滿HK$5,000，再經網上理財或SC Mobile App交稅：累積稅款HK$20,000起按級享HK$50至HK$1,800現金回贈（分期客戶級別較高，渣打國泰Mastercard回贈為里數）；將稅款申請月結單分期（最少HK$20,000、12個月或以上）再享高達HK$1,600或16,000里，合共高達HK$3,400或34,000里。分期涉及利息及手續費，須另行計算。",
-   "sourceUrl": "https://www.sc.com/hk/campaign/taxpayment/apply/",
-   "lastVerified": "2026-12-14",
+   "sourceUrl": "https://www.sc.com/hk/credit-cards/taxpayment",
+   "lastVerified": "2026-12-20",
    "district": "Online",
    "distanceKm": 0,
    "overseasUsable": false,
@@ -32529,7 +32553,7 @@
    "enTerms": "Promotion period 17 November 2026 to 2 February 2027. Register an eligible card on the Standard Chartered website first (first 90,000 registrations; card must have been approved on or before 16 November 2026), accumulate HK$5,000 of eligible retail spending on the last successfully registered card, then pay tax via online banking or the SC Mobile App: cumulative tax of HK$20,000 or more earns HK$50 to HK$1,800 cashback by tier (higher tiers for instalment customers; the SC Cathay Mastercard earns miles instead); putting the tax on a statement instalment plan (minimum HK$20,000, 12 months or more) earns up to a further HK$1,600 or 16,000 miles, for up to HK$3,400 or 34,000 miles in total. Instalments involve interest and fees, counted separately.",
    "enDiscountLabel": "Up to HK$3,400 tax cashback",
    "registrationRequired": true,
-   "registrationUrl": "https://www.sc.com/hk/campaign/taxpayment/apply/"
+   "registrationUrl": "https://www.sc.com/hk/credit-cards/taxpayment"
   },
   {
    "id": "hsbc-tax-payment-700-2027",
@@ -32563,6 +32587,7 @@
    "merchant": "DBS星展銀行",
    "category": "Online",
    "eligibleCardIds": [
+    "dbs-compass",
     "dbs-eminent"
    ],
    "discountLabel": "首筆交稅高達HK$400",
@@ -32570,7 +32595,7 @@
    "expiry": "2027-01-31",
    "terms": "推廣期2026年11月16日至2027年1月31日。DBS Eminent Card主要持卡人須先登記DBS Card+並開啟「一扣即享」推送通知，經DBS Card+「繳款及轉賬」、星展iBanking或DBS digibank HK繳付稅款，首筆單一交稅滿HK$10,000／HK$50,000／HK$75,000／HK$100,000／HK$200,000，分別享HK$50／HK$150／HK$200／HK$250／HK$400「一扣即享」；毋須零售簽賬，每個DBS Card+賬戶全期只限一次，名額有限。交易誌賬後須於2027年2月15日23:59前於DBS Card+點按「一扣即享」按鈕兌換。",
    "sourceUrl": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/DBS-Visa-Taxpayment-TnC-202611-zh.pdf",
-   "lastVerified": "2026-12-14",
+   "lastVerified": "2026-12-20",
    "district": "Online",
    "distanceKm": 0,
    "overseasUsable": false,
@@ -32794,14 +32819,18 @@
    "merchant": "東亞網上交稅／繳費",
    "category": "Online",
    "eligibleCardIds": [
-    "bea-goal"
+    "bea-aia",
+    "bea-goal",
+    "bea-jcb",
+    "bea-unionpay-diamond",
+    "bea-world"
    ],
    "discountLabel": "網上繳費高達HK$1,600回贈",
    "valueScore": 1,
    "expiry": "2026-12-31",
    "terms": "2026年11月2日至12月31日，須於BEA Mall App登記（登記時國泰會員號碼欄位填寫「0000000000」）；累積指定零售簽賬達HK$20,000或以上，並經東亞網上銀行或手機銀行「繳款－賬單」繳付稅款、水電煤、學費、保費等，Visa信用卡專享里數獎賞：累積網上繳費HK$5,000至50,000以下800里、50,000至100,000以下4,000里、100,000至200,000以下8,000里、200,000至500,000以下16,000里、500,000或以上40,000里。只持有BEA GOAL等現金回贈信用卡者，里數自動按25里等於HK$1轉換成現金回贈（最高HK$1,600）。合資格零售簽賬不包括超級市場、電子錢包、八達通增值及網上繳費。名額有限，先到先得。",
    "sourceUrl": "https://www.hkbea.com/html/tc/bea-credit-card-rewards-and-spending-offer-onlinebillpayment.html",
-   "lastVerified": "2026-12-16",
+   "lastVerified": "2026-12-20",
    "district": "Online",
    "distanceKm": 0,
    "enTitle": "BEA GOAL online tax/bill payment: up to HK$1,600 cash rebate equivalent",
@@ -34866,7 +34895,7 @@
    "valueScore": 1200,
    "expiry": "2027-01-17",
    "terms": "全新渣打信用卡客戶（過去6個月內未曾取消渣打／MANHATTAN主卡）須持有Premium理財、優先理財或優先私人理財並維持總結存HK$100,000或以上至回贈存入，於2027年1月17日或之前經渣打官方渠道申請，發卡後首2個月內累積合資格簽賬滿HK$3,000，可享HK$1,200現金回贈（於「360°全面賞」平台換領，每次最低HK$50）。",
-   "sourceUrl": "https://www.sc.com/hk/credit-cards/simplycash/?intcid=at_ban-sc_com-campaignpg1-staticmedia_banner-mul-k11-cc-acquisition-na_mass-hk-en",
+   "sourceUrl": "https://www.sc.com/hk/credit-cards/simplycash/",
    "lastVerified": "2026-12-17",
    "district": "Online",
    "distanceKm": 0,
@@ -34875,7 +34904,7 @@
    "enTerms": "New SC credit card customers (no SC/MANHATTAN principal card cancelled in the past 6 months) must hold Premium/Priority/Priority Private Banking with total balance HK$100,000+ until the cashback is credited, apply via official SC channels by 17 Jan 2027, and spend HK$3,000 within the first 2 months to get HK$1,200 cashback (redeemed on the 360 Rewards platform, HK$50 minimum).",
    "welcomeCategory": "Shopping",
    "enDiscountLabel": "HK$1,200 cashback",
-   "applyUrl": "https://www.sc.com/hk/credit-cards/simplycash/?intcid=at_ban-sc_com-campaignpg1-staticmedia_banner-mul-k11-cc-acquisition-na_mass-hk-en"
+   "applyUrl": "https://www.sc.com/hk/credit-cards/simplycash/"
   },
   {
    "id": "welcome-sc-cathay-official",
@@ -35186,14 +35215,18 @@
    "merchant": "Trip.com",
    "category": "Travel",
    "eligibleCardIds": [
-    "bea-goal"
+    "bea-aia",
+    "bea-goal",
+    "bea-jcb",
+    "bea-unionpay-diamond",
+    "bea-world"
    ],
    "discountLabel": "酒店高達92折",
    "valueScore": 8,
    "expiry": "2026-12-31",
    "terms": "即日起至2026年12月31日，於Trip.com預訂並輸入推廣碼，以東亞信用卡付款：酒店高達92折（BEA26H）；機票減高達HK$200（BEA26F），新用戶機票97折（BEA26FN）；租車95折、新用戶92折（BEA26CR／BEA26CRN）。出行日期須於2027年1月15日或之前。",
    "sourceUrl": "https://hk.trip.com/guide/en/trip.com-credit-card-promotion.html",
-   "lastVerified": "2026-12-18",
+   "lastVerified": "2026-12-20",
    "district": "Online",
    "distanceKm": 0,
    "enTitle": "BEA Credit Cards: Up to 8% off Trip.com hotels / up to HK$200 off flights",
@@ -35697,20 +35730,28 @@
    "eligibleCardIds": [
     "boc-cheers",
     "boc-chill",
-    "boc-sogo"
+    "boc-sogo",
+    "boc-bliss",
+    "boc-go-diamond",
+    "boc-go-platinum",
+    "boc-taobao",
+    "boc-world"
    ],
    "discountLabel": "買一送一",
    "valueScore": 80,
    "expiry": "2026-12-31",
    "terms": "憑中銀信用卡於影藝戲院逢星期五至六購買正價2D／IMAX戲票享買一送一（每週名額400個，逢星期二凌晨推出，每人每週限享一次）；其他指定日子戲票／爆谷套餐85折。",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-20",
    "district": "All districts",
    "distanceKm": 0,
    "enTitle": "BOC cards: buy-one-get-one-free tickets at CineArt",
    "enTerms": "Pay with a BOC credit card at CineArt on Fridays and Saturdays for buy-one-get-one-free regular 2D/IMAX tickets (400 per week, released Tuesday 00:00, once per customer per week); 15% off tickets/selected popcorn sets on other specified days.",
    "enDiscountLabel": "Buy 1 get 1 free",
    "overseasUsable": false,
-   "sourceUrl": "https://www.bochk.com/dam/boccreditcard/merchant/cineart2025/tnc_tc.pdf"
+   "sourceUrl": "https://www.bochk.com/dam/boccreditcard/merchant/cineart2026/tnc_tc.pdf",
+   "trapFlags": [
+    "ewallet_excluded"
+   ]
   },
   {
    "id": "amex-platinum-regent-buffet-85-2026",
@@ -35765,7 +35806,7 @@
    "valueScore": 5,
    "expiry": "2027-01-03",
    "terms": "毋須登記；每月結單週期合資格簽賬須滿HK$4,000，未滿則該月無回贈，5%回贈已包括基本回贈，特約商戶享額外回贈的簽賬每週期上限HK$5,000。推廣期至2027年1月3日。",
-   "sourceUrl": "https://www.sc.com/hk/zh/credit-cards/smart/?intcid=nav_cc_t",
+   "sourceUrl": "https://www.sc.com/hk/zh/credit-cards/smart/",
    "lastVerified": "2026-12-19",
    "district": "All districts",
    "distanceKm": 0,
@@ -37396,7 +37437,7 @@
    "valueScore": 5,
    "expiry": "2027-01-03",
    "terms": "毋須登記；每月結單週期合資格簽賬須滿HK$4,000，未滿則該月無回贈，5%回贈已包括基本回贈，特約商戶享額外回贈的簽賬每週期上限HK$5,000。推廣期至2027年1月3日。",
-   "sourceUrl": "https://www.sc.com/hk/zh/credit-cards/smart/?intcid=nav_cc_t",
+   "sourceUrl": "https://www.sc.com/hk/zh/credit-cards/smart/",
    "lastVerified": "2026-12-19",
    "district": "Online",
    "distanceKm": 0,
@@ -37431,6 +37472,2035 @@
     "ewallet_excluded",
     "bill_payment_excluded",
     "instalment_excluded"
+   ]
+  },
+  {
+   "id": "dbs-mastercard-tripcom-2027",
+   "merchant": "Trip.com",
+   "title": "DBS Mastercard Trip.com機票減HK$180／酒店減HK$150",
+   "category": "Travel",
+   "discountLabel": "機票滿HK$1,800減HK$180",
+   "terms": "2026年12月14日至2027年2月14日，輸入DBSFLIGHT機票淨額滿HK$1,800減HK$180（香港/澳門出發或抵達，出發至2027年12月31日）；DBSHOTEL指定預付酒店滿HK$1,800減HK$150（入住至2027年12月31日）；名額逢星期一00:00更新，不可與Trip Coins同用。",
+   "expiry": "2027-02-14",
+   "eligibleCardIds": [
+    "dbs-black",
+    "dbs-live-fresh"
+   ],
+   "sourceUrl": "https://hk.trip.com/guide/en/trip.com-credit-card-promotion.html",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "DBS Mastercard Trip.com: HK$180 off flights / HK$150 off hotels",
+   "enTerms": "14 Dec 2026–14 Feb 2027: DBSFLIGHT HK$180 off flights HK$1,800+; DBSHOTEL HK$150 off selected prepaid hotels HK$1,800+; quotas refresh Mondays, cannot combine with Trip Coins.",
+   "enDiscountLabel": "HK$180 off flights HK$1,800+",
+   "overseasUsable": false
+  },
+  {
+   "id": "boc-mastercard-tripcom-coins-2027",
+   "merchant": "Trip.com",
+   "title": "中銀Mastercard Trip.com機票賺3,888 Trip Coins",
+   "category": "Travel",
+   "discountLabel": "滿HK$2,000賺3,888 Trip Coins",
+   "terms": "2026年12月1日至2027年2月28日分3階段，須先於Trip.com App活動頁參加任務，再以Apple Pay綁定香港發行中銀Mastercard預訂單筆淨額滿HK$2,000機票，賺3,888 Trip Coins（約HK$305），每階段名額2,550、參加一次。",
+   "expiry": "2027-02-28",
+   "eligibleCardIds": [
+    "boc-chill",
+    "boc-taobao",
+    "boc-world"
+   ],
+   "sourceUrl": "https://hk.trip.com/guide/en/trip.com-credit-card-promotion.html",
+   "valueScore": 15,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "BOC Mastercard Trip.com: earn 3,888 Trip Coins on flights",
+   "enTerms": "1 Dec 2026–28 Feb 2027 in 3 phases: join the mission in Trip.com app, book flight HK$2,000+ by Apple Pay with HK-issued BOC Mastercard to earn 3,888 Trip Coins (~HK$305).",
+   "enDiscountLabel": "3,888 Trip Coins on HK$2,000+ flights",
+   "overseasUsable": false,
+   "registrationRequired": true,
+   "trapFlags": [
+    "mobile_pay_only"
+   ]
+  },
+  {
+   "id": "ccb-tripcom-2026",
+   "merchant": "Trip.com",
+   "title": "建行（亞洲）信用卡Trip.com酒店高達92折／機票減高達HK$200",
+   "category": "Travel",
+   "discountLabel": "酒店高達92折",
+   "terms": "至2026年12月31日輸入推廣碼：酒店無最低消費94折、滿HK$2,500享93折、滿HK$3,500享92折（CCBA26H）；機票滿HK$4,000/6,000/8,000減HK$100/150/200（CCBA26F），新用戶機票97折（CCBA26FN）；租車95折、新用戶92折；出行至2027年1月15日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "ccb-eye",
+    "ccb-travo",
+    "ccb-unionpay-dual",
+    "ccb-visa-infinite",
+    "ccb-aia",
+    "ccb-platinum",
+    "ccb-octopus-unionpay"
+   ],
+   "sourceUrl": "https://hk.trip.com/guide/en/trip.com-credit-card-promotion.html",
+   "valueScore": 8,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "CCB (Asia) Trip.com: up to 8% off hotels / up to HK$200 off flights",
+   "enTerms": "Until 31 Dec 2026 with codes: hotels 6% off no minimum, 7% off HK$2,500+, 8% off HK$3,500+ (CCBA26H); flights HK$100/150/200 off (CCBA26F); travel by 15 Jan 2027.",
+   "enDiscountLabel": "Up to 8% off hotels",
+   "overseasUsable": false
+  },
+  {
+   "id": "welcome-ocbc-official-2026",
+   "merchant": "華僑銀行 OCBC",
+   "title": "華僑銀行信用卡迎新：HK$200申請獎賞＋HK$300迎新獎賞（推廣碼CARD26）",
+   "category": "Welcome",
+   "discountLabel": "高達HK$500回贈",
+   "terms": "2026年7月1日至12月31日經OCBC Hong Kong App申請World萬事達卡/Visa白金卡/銀聯白金卡並輸入推廣碼CARD26，批核後3個月內確認新卡享HK$200；新卡客戶首3個月累積合資格簽賬滿HK$4,800再享HK$300；分期/繳費/電子錢包增值不計；首年內取消卡扣HK$488行政費。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "ocbc-world",
+    "ocbc-visa-platinum",
+    "ocbc-unionpay-platinum"
+   ],
+   "sourceUrl": "https://www.ocbc.com.hk/personal-banking/zh/campaign/sem-promotion",
+   "valueScore": 500,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "OCBC welcome: HK$200 + HK$300 cashback (code CARD26)",
+   "enTerms": "Apply via OCBC Hong Kong app with code CARD26 by 31 Dec 2026 and confirm card within 3 months for HK$200; new cardholders spending HK$4,800 in first 3 months get HK$300 more; exclusions apply.",
+   "enDiscountLabel": "Up to HK$500 cashback",
+   "overseasUsable": false,
+   "trapFlags": [
+    "ewallet_excluded",
+    "bill_payment_excluded",
+    "instalment_excluded"
+   ],
+   "welcome": true,
+   "welcomeCategory": "Shopping"
+  },
+  {
+   "id": "sim-world-bill-2pct-2026",
+   "merchant": "sim繳費",
+   "title": "sim World Mastercard繳費2%現金回贈",
+   "category": "Online",
+   "discountLabel": "繳費2%回贈",
+   "terms": "2026年10月1日至12月31日，須同月累積非網上零售簽賬滿HK$1,000，經sim App繳費享2%回贈（含基本0.4%）；不包括稅務局、金融機構、保險公司、慈善機構繳費及分期；每月上限HK$200、全期上限HK$600。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "sim-world"
+   ],
+   "sourceUrl": "https://cdn.thesim.com/89_sim_World_Mastercard_Terms_and_Conditions_of_Cash_Back_TC_20260929_b984e85e01.pdf?updated_at=2026-09-30T07:20:47.355Z",
+   "valueScore": 2,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "sim World Mastercard: 2% cashback on bill payments",
+   "enTerms": "1 Oct–31 Dec 2026: accumulate HK$1,000 non-online retail spending in the month, eligible bill payments via sim app earn 2%; exclusions and caps apply.",
+   "enDiscountLabel": "2% bill-payment cashback",
+   "overseasUsable": false,
+   "trapFlags": [
+    "bill_payment_excluded"
+   ]
+  },
+  {
+   "id": "bea-apple-store-280-2027",
+   "merchant": "Apple Store",
+   "title": "東亞信用卡Apple Store滿HK$8,000享HK$280回贈／4,000里",
+   "category": "Shopping",
+   "discountLabel": "滿HK$8,000回贈HK$280",
+   "terms": "2026年11月2日至2027年2月14日，須於BEA Mall App登記（名額5,300）並預選獎賞，於香港Apple Store/App/Apple.com以Apple Pay單筆簽賬滿HK$8,000，享HK$280現金回贈或4,000里，整個推廣期一次；實體卡/非Apple Pay不合資格。",
+   "expiry": "2027-02-14",
+   "eligibleCardIds": [
+    "bea-goal",
+    "bea-world",
+    "bea-unionpay-diamond",
+    "bea-jcb",
+    "bea-aia"
+   ],
+   "sourceUrl": "https://www.hkbea.com",
+   "valueScore": 3.5,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "BEA Apple Store: HK$280 or 4,000 miles on HK$8,000+",
+   "enTerms": "Register in BEA Mall app; single HK$8,000+ Apple Pay transaction at Hong Kong Apple Store/app/Apple.com earns HK$280 or 4,000 miles, once.",
+   "enDiscountLabel": "HK$280 back on HK$8,000+",
+   "overseasUsable": false,
+   "registrationRequired": true,
+   "trapFlags": [
+    "mobile_pay_only"
+   ]
+  },
+  {
+   "id": "bea-world-125x-2026",
+   "merchant": "指定類別商戶",
+   "title": "東亞World Mastercard指定簽賬12.5X獎分（5%回贈）",
+   "category": "Shopping",
+   "discountLabel": "指定簽賬5%回贈等值",
+   "terms": "至2026年12月31日須於BEA Mall App登記，每月累積基本獎賞合資格交易滿HK$4,000，外幣、本地食肆、家電電子、運動健身醫療簽賬享共12.5X獎分（相等於5%回贈）；額外獎分每月上限115,000。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "bea-world"
+   ],
+   "sourceUrl": "https://www.hkbea.com",
+   "valueScore": 5,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "BEA World Mastercard: 12.5X points (5% rebate)",
+   "enTerms": "Register in BEA Mall app; HK$4,000+ monthly basic spending, designated categories earn 12.5X points (=5% rebate) until 31 Dec 2026.",
+   "enDiscountLabel": "5% rebate equivalent",
+   "overseasUsable": true,
+   "registrationRequired": true
+  },
+  {
+   "id": "bea-unionpay-diamond-48-2026",
+   "merchant": "本地及外幣簽賬",
+   "title": "東亞銀聯雙幣鑽石卡高達4.8%回贈等值獎分",
+   "category": "Shopping",
+   "discountLabel": "高達4.8%回贈等值",
+   "terms": "至2026年12月31日：本地食肆3X（1.2%）、其他本地零售2X（0.8%）、雲閃付App零售額外0.4%、港幣賬戶外幣簽賬10X（4%）、人民幣賬戶人民幣簽賬12X（4.8%）；額外獎分每月上限100,000。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "bea-unionpay-diamond"
+   ],
+   "sourceUrl": "https://www.hkbea.com",
+   "valueScore": 4.8,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "BEA UnionPay Diamond: up to 4.8% rebate equivalent",
+   "enTerms": "Until 31 Dec 2026: local dining 3X, other local retail 2X, foreign-currency 10X, RMB-account RMB spending 12X points.",
+   "enDiscountLabel": "Up to 4.8% rebate equivalent",
+   "overseasUsable": true
+  },
+  {
+   "id": "primecredit-unionpay-overseas-merchants-2026",
+   "merchant": "銀聯精選海外商戶",
+   "title": "安信銀聯卡海外精選商戶立減優惠",
+   "category": "Travel",
+   "discountLabel": "滿額立減",
+   "terms": "至2026年12月31日以安信銀聯信用卡消費：中國內地銀聯二維碼滿RMB1,500減RMB100、滿RMB300減RMB50、滿RMB200減RMB30、滿RMB30減RMB10；日本高島屋滿JPY50,000減JPY1,000、唐吉訶德滿JPY10,000減JPY500、機場及必酷電器滿JPY20,000減JPY400；澳門星期五至日滿MOP50隨機減最高MOP20（至12月27日）；台灣摩曼頓再95折；名額以銀聯條款為準。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "earnmore"
+   ],
+   "sourceUrl": "https://www.primecredit.com/credit-card/latest-offer/overseas-cash-rebate/",
+   "valueScore": 6.7,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "PrimeCredit UnionPay: instant discounts at selected overseas merchants",
+   "enTerms": "Until 31 Dec 2026: instant discounts at selected Mainland, Japan, Macau and Taiwan merchants with PrimeCredit UnionPay card; UnionPay terms/quotas apply.",
+   "enDiscountLabel": "Instant discounts overseas",
+   "overseasUsable": true
+  },
+  {
+   "id": "dahsing-kkday-2026",
+   "merchant": "KKday",
+   "title": "大新信用卡KKday旅遊產品95折",
+   "category": "Travel",
+   "discountLabel": "95折",
+   "terms": "2026年1月1日至12月31日經指定網頁以大新信用卡預訂並輸入優惠碼：本地吃喝玩樂滿HK$1,000享95折、最高減HK$100（26KKDDSB100）；中國/日本/韓國/泰國旅遊產品滿HK$800享95折、最高減HK$80（26KKDDSB80）；不適用於樂園門票等。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "dahsing-one",
+    "dahsing-vip-infinite",
+    "dahsing-myauto",
+    "dahsing-hello-kitty",
+    "dahsing-ba",
+    "dahsing-ana",
+    "dahsing-united",
+    "dahsing-distinction"
+   ],
+   "sourceUrl": "https://wap.dahsing.com/html/tc/credit_card/year_round_offer/year_round_offer_kkday.html",
+   "valueScore": 5,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Dah Sing KKday: 5% off travel products",
+   "enTerms": "Until 31 Dec 2026 with codes 26KKDDSB100 / 26KKDDSB80: 5% off local experiences HK$1,000+ and China/Japan/Korea/Thailand products HK$800+.",
+   "enDiscountLabel": "5% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "dahsing-grandview-macau-2026",
+   "merchant": "澳門君怡酒店",
+   "title": "大新信用卡澳門君怡酒店客房低至3折及餐飲9折",
+   "category": "Travel",
+   "discountLabel": "客房低至3折",
+   "terms": "星期日至五客房牌價3折；指定餐廳餐飲9折（公眾假期前夕及節日前夕不適用）。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "dahsing-one",
+    "dahsing-vip-infinite",
+    "dahsing-myauto",
+    "dahsing-hello-kitty",
+    "dahsing-ba",
+    "dahsing-ana",
+    "dahsing-united",
+    "dahsing-distinction"
+   ],
+   "sourceUrl": "https://www.dahsing.com/html/tc/credit_card/year_round_offer/year_round_offer_grandview_hotel_macau.html",
+   "valueScore": 70,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Dah Sing Grandview Hotel Macau: rooms up to 70% off",
+   "enTerms": "Sun–Fri rooms 70% off rack rate; 10% off designated restaurants excl. holiday eves, until 31 Dec 2026.",
+   "enDiscountLabel": "Up to 70% off rooms",
+   "overseasUsable": true
+  },
+  {
+   "id": "dahsing-tokyo-shokudo-2026",
+   "merchant": "東京食堂",
+   "title": "大新信用卡東京食堂平日晚市9折",
+   "category": "Dining",
+   "discountLabel": "9折",
+   "terms": "星期一至五下午6時後9折；不適用於公眾假期及2026年12月24、31日；另收原價加一。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "dahsing-one",
+    "dahsing-vip-infinite",
+    "dahsing-myauto",
+    "dahsing-hello-kitty",
+    "dahsing-ba",
+    "dahsing-ana",
+    "dahsing-united",
+    "dahsing-distinction"
+   ],
+   "sourceUrl": "https://www.dahsing.com/html/tc/credit_card/year_round_offer/year_round_offer_toyko_shokudo.html",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Dah Sing Tokyo Shokudo: 10% off weekday evenings",
+   "enTerms": "Mon–Fri after 6pm 10% off, excl. public holidays and 24/31 Dec 2026.",
+   "enDiscountLabel": "10% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "dahsing-medium-rare-2026",
+   "merchant": "岩盤牛扒 Medium Rare Steak",
+   "title": "大新信用卡岩盤牛扒主餐牌9折",
+   "category": "Dining",
+   "discountLabel": "主餐牌9折",
+   "terms": "星期一至四（公眾假期及其前夕除外）主餐牌9折；另收原價加一。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "dahsing-one",
+    "dahsing-vip-infinite",
+    "dahsing-myauto",
+    "dahsing-hello-kitty",
+    "dahsing-ba",
+    "dahsing-ana",
+    "dahsing-united",
+    "dahsing-distinction"
+   ],
+   "sourceUrl": "https://www.dahsing.com/html/tc/credit_card/year_round_offer/year_round_offer_medium_rare.html",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Dah Sing Medium Rare Steak: 10% off main menu",
+   "enTerms": "Mon–Thu excl. public holidays/eves, until 31 Dec 2026.",
+   "enDiscountLabel": "10% off main menu",
+   "overseasUsable": false
+  },
+  {
+   "id": "dahsing-das-bier-2026",
+   "merchant": "德國餐廳 Das Bier",
+   "title": "大新信用卡Das Bier主餐牌9折",
+   "category": "Dining",
+   "discountLabel": "主餐牌9折",
+   "terms": "星期一至四（公眾假期及其前夕除外）主餐牌9折；另收原價加一。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "dahsing-one",
+    "dahsing-vip-infinite",
+    "dahsing-myauto",
+    "dahsing-hello-kitty",
+    "dahsing-ba",
+    "dahsing-ana",
+    "dahsing-united",
+    "dahsing-distinction"
+   ],
+   "sourceUrl": "https://www.dahsing.com/html/tc/credit_card/year_round_offer/year_round_offer_das_bier.html",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Dah Sing Das Bier: 10% off main menu",
+   "enTerms": "Mon–Thu excl. public holidays/eves, until 31 Dec 2026.",
+   "enDiscountLabel": "10% off main menu",
+   "overseasUsable": false
+  },
+  {
+   "id": "shkp-unionpay-base-2027",
+   "merchant": "新地商場 SHKP Malls",
+   "title": "新地商場銀聯冬日賞：高達$1,395 Point Dollar",
+   "category": "Shopping",
+   "discountLabel": "高達$1,395 Point Dollar",
+   "terms": "2026年12月14日至2027年1月17日，The Point會員於28個參與新地商場以銀聯卡/手機閃付/二維碼同日累積簽賬（最多3張、每筆滿HK$100）：滿HK$1,800享$55、滿HK$3,500享$110、滿HK$10,000享$300 Point Dollar；每級最多換3次；須當日換領，名額有限。",
+   "expiry": "2027-01-17",
+   "eligibleCardIds": [
+    "hsbc-pulse",
+    "hsbc-unionpay-dual",
+    "hangseng-platinum",
+    "hangseng-rmb",
+    "boc-go-diamond",
+    "boc-go-platinum",
+    "bea-unionpay-diamond",
+    "citi-rewards-unionpay",
+    "icbc-virtual",
+    "ccb-unionpay-dual",
+    "ccb-octopus-unionpay",
+    "bocom-gba-diamond",
+    "bocom-fwd-unionpay",
+    "bocom-yan-chai",
+    "chonghing-unionpay-diamond",
+    "shacom-unionpay-diamond",
+    "cmbwl-unionpay-platinum",
+    "cncbi-gba",
+    "ocbc-unionpay-platinum"
+   ],
+   "sourceUrl": "https://www.newtownplaza.com.hk/happenings/shkp-malls-x-unionpay-spending-promotion/",
+   "valueScore": 4.3,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "SHKP Malls UnionPay: up to $1,395 Point Dollar",
+   "enTerms": "14 Dec 2026–17 Jan 2027: same-day UnionPay spending HK$1,800/$3,500/$10,000 earns $55/$110/$300 Point Dollar, each tier max 3 redemptions.",
+   "enDiscountLabel": "Up to $1,395 Point Dollar",
+   "overseasUsable": false,
+   "registrationRequired": true
+  },
+  {
+   "id": "welab-local-04-2027",
+   "merchant": "本地商戶",
+   "title": "WeLab扣賬卡全年本地消費0.4%回贈",
+   "category": "Shopping",
+   "discountLabel": "本地0.4%回贈",
+   "terms": "2026年12月1日至2027年11月30日於WeLab App登記一次「全年消費現金回贈」，本地合資格消費0.4%、中國內地及海外1%；每筆回贈上限HK$100。",
+   "expiry": "2027-11-30",
+   "eligibleCardIds": [
+    "welab"
+   ],
+   "sourceUrl": "https://www.welab.bank/zh/feature/fly-n-dine/",
+   "valueScore": 0.4,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "WeLab debit card: 0.4% year-round local cashback",
+   "enTerms": "Register once in WeLab app; 0.4% local, 1% Mainland/overseas, HK$100 cap per transaction, until 30 Nov 2027.",
+   "enDiscountLabel": "0.4% local cashback",
+   "overseasUsable": false,
+   "registrationRequired": true
+  },
+  {
+   "id": "welcome-mox-moxphonehkt-2026",
+   "merchant": "Mox",
+   "title": "Mox迎新MOXPHONEHKT：高達HK$3,500",
+   "category": "Welcome",
+   "discountLabel": "高達HK$3,500",
+   "terms": "至2026年12月31日以邀請碼MOXPHONEHKT開戶：連結The Club並申請Mox信用卡享HK$400；批卡後30日內於csl/1O1O/HKT簽賬滿HK$9,000享HK$1,800；存HK$50,000維持30日享HK$500；連手機優惠合共高達HK$3,500。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "mox-cashback",
+    "mox-asia-miles"
+   ],
+   "sourceUrl": "https://mox.com/promotions/2026-phone-promotion-hkt/",
+   "valueScore": 3500,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Mox welcome MOXPHONEHKT: up to HK$3,500",
+   "enTerms": "Open with code MOXPHONEHKT by 31 Dec 2026: HK$400 + HK$1,800 + HK$500 components, up to HK$3,500 with phone offer.",
+   "enDiscountLabel": "Up to HK$3,500",
+   "overseasUsable": false,
+   "trapFlags": [
+    "ewallet_excluded"
+   ],
+   "welcome": true,
+   "welcomeCategory": "Shopping"
+  },
+  {
+   "id": "welcome-mox-moxmi26-2026",
+   "merchant": "Mox",
+   "title": "Mox迎新MOXMI26：高達HK$3,400",
+   "category": "Welcome",
+   "discountLabel": "高達HK$3,400",
+   "terms": "至2026年12月31日以邀請碼MOXMI26開戶：小米累積簽賬額外回贈高達HK$2,250、首次分期HK$200、存HK$50,000維持30日HK$500；電子錢包增值不計。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "mox-cashback",
+    "mox-asia-miles"
+   ],
+   "sourceUrl": "https://mox.com/promotions/2026-xiaomi/",
+   "valueScore": 3400,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Mox welcome MOXMI26: up to HK$3,400",
+   "enTerms": "Open with code MOXMI26 by 31 Dec 2026: Xiaomi extra rebate up to HK$2,250, HK$200 instalment, HK$500 deposit reward.",
+   "enDiscountLabel": "Up to HK$3,400",
+   "overseasUsable": false,
+   "trapFlags": [
+    "ewallet_excluded"
+   ],
+   "welcome": true,
+   "welcomeCategory": "Shopping"
+  },
+  {
+   "id": "hsbc-red-hkexpress-drink-2026",
+   "merchant": "HK Express",
+   "title": "HSBC Red機上餐飲送飲品",
+   "category": "Travel",
+   "discountLabel": "買HK$30+食品送飲品",
+   "terms": "以實體HSBC Red信用卡購買機上食品HK$30或以上，送價值高達HK$25飲品，每程航班一次；落單前須通知機艙服務員。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hsbc-red"
+   ],
+   "sourceUrl": "https://www.hkexpress.com/zh-hk/offers/hsbc-redcard",
+   "valueScore": 25,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Free in-flight drink with HSBC Red",
+   "enTerms": "Buy in-flight food HK$30+ with physical HSBC Red card, free drink up to HK$25, once per flight, until 31 Dec 2026.",
+   "enDiscountLabel": "Free drink with HK$30+ food",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "hsbc-visa-signature-laisun-85-2026",
+   "merchant": "Lai Sun Dining指定餐廳",
+   "title": "HSBC Visa Signature指定餐廳85折",
+   "category": "Dining",
+   "discountLabel": "85折",
+   "terms": "指定餐廳堂食85折，每枱一次，不包括服務費及指定瓶裝酒。餐廳包括Kanesaka、Plaisance、Mosu、Yakitori YAMATO、CIAK、潮廳、南海小館、beefbar等。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hsbc-visa-signature"
+   ],
+   "sourceUrl": "https://www.redhotoffers.hsbc.com.hk/tc/offer/visa-signature",
+   "valueScore": 15,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "15% off at Lai Sun Dining restaurants",
+   "enTerms": "15% off dine-in at designated Lai Sun Dining restaurants, once per table, until 31 Dec 2026.",
+   "enDiscountLabel": "15% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "hsbc-winter-instalment-800-2027",
+   "merchant": "滙豐最紅冬日賞分期",
+   "title": "冬日賞簽賬分期高達$800獎賞錢",
+   "category": "Shopping",
+   "discountLabel": "高達$800獎賞錢",
+   "terms": "登記最紅冬日賞並成功申請12個月或以上簽賬分期，每HK$30,000分期金額額外$100獎賞錢，上限$400；首期分期另高達$400，合共高達$800。至2027年2月28日，分期費用/利息或適用。",
+   "expiry": "2027-02-28",
+   "eligibleCardIds": [
+    "hsbc-red",
+    "hsbc-everymile",
+    "hsbc-visa-signature",
+    "hsbc-pulse",
+    "hsbc-platinum",
+    "hsbc-premier",
+    "hsbc-visa-gold"
+   ],
+   "sourceUrl": "https://www.redhotoffers.hsbc.com.hk/tc/offer/winter-delight",
+   "valueScore": 2.7,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Winter Delight instalment up to $800 RewardCash",
+   "enTerms": "Register and take approved 12-month+ instalment plan for up to $800 RewardCash in total, until 28 Feb 2027.",
+   "enDiscountLabel": "Up to $800 RewardCash",
+   "overseasUsable": false,
+   "registrationRequired": true,
+   "trapFlags": [
+    "instalment_excluded"
+   ]
+  },
+  {
+   "id": "hsbc-everymile-overseas-2-1mile-2026",
+   "merchant": "HSBC EveryMile海外簽賬",
+   "title": "EveryMile海外簽賬HK$2=1里",
+   "category": "Travel",
+   "discountLabel": "HK$2=1里",
+   "terms": "須於海外簽賬前在Reward+登記，每階段累積合資格海外淨簽賬HK$12,000或以上，合共2.5%獎賞錢，以$1獎賞錢兌20里計相等於HK$2=1里；每階段額外上限$225。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hsbc-everymile"
+   ],
+   "sourceUrl": "https://www.hsbc.com.hk/zh-hk/credit-cards/products/everymile/",
+   "valueScore": 2.5,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "EveryMile overseas HK$2 = 1 mile",
+   "enTerms": "Register in Reward+ before overseas spending; HK$12,000+ per stage earns 2.5% RewardCash, equivalent to HK$2 = 1 mile, until 31 Dec 2026.",
+   "enDiscountLabel": "HK$2 = 1 mile overseas",
+   "overseasUsable": true,
+   "registrationRequired": true
+  },
+  {
+   "id": "hsbc-easy-moneyback-6x-2026",
+   "merchant": "百佳 / Watsons / 豐澤",
+   "title": "HSBC easy MoneyBack積分高達6倍",
+   "category": "Groceries",
+   "discountLabel": "高達6倍積分",
+   "terms": "HSBC easy須先連結MoneyBack App，於百佳、Watsons及豐澤簽賬一般會員4倍、VIP會員6倍MoneyBack積分，高達2.4%回贈等值。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hsbc-platinum"
+   ],
+   "sourceUrl": "https://www.hsbc.com.hk/zh-hk/credit-cards/products/visa-platinum/",
+   "valueScore": 2.4,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Up to 6x MoneyBack points with HSBC easy",
+   "enTerms": "Link to MoneyBack app; 4x/6x points at ParknShop, Watsons and Fortress, until 31 Dec 2026.",
+   "enDiscountLabel": "Up to 6x points",
+   "overseasUsable": false,
+   "registrationRequired": true
+  },
+  {
+   "id": "hangseng-mmpower-online-retail-5-2026",
+   "merchant": "MMPOWER其他網上零售",
+   "title": "MMPOWER其他網上零售5%回贈",
+   "category": "Online",
+   "discountLabel": "5% +FUN Dollars",
+   "terms": "須登記，每月合資格零售簽賬HK$3,000或以上，其他網上零售簽賬合共5% +FUN Dollars；額外獎賞每月上限$500。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-mmpower"
+   ],
+   "sourceUrl": "https://www.hangseng.com/zh-hk/personal/cards/products/mmpower-card/",
+   "valueScore": 5,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "MMPOWER 5% on other online retail",
+   "enTerms": "Register and meet HK$3,000 monthly spending for 5% +FUN Dollars on other online retail, until 31 Dec 2026.",
+   "enDiscountLabel": "5% +FUN Dollars",
+   "overseasUsable": false,
+   "registrationRequired": true
+  },
+  {
+   "id": "hangseng-mmpower-overseas-4-2026",
+   "merchant": "MMPOWER海外實體店",
+   "title": "MMPOWER海外外幣簽賬4%回贈",
+   "category": "Travel",
+   "discountLabel": "4% +FUN Dollars",
+   "terms": "須登記，每月合資格零售簽賬HK$3,000或以上，香港以外實體店外幣簽賬合共4% +FUN Dollars；港幣結算不合資格，額外上限每月$500。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-mmpower"
+   ],
+   "sourceUrl": "https://www.hangseng.com/zh-hk/personal/cards/products/mmpower-card/",
+   "valueScore": 4,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "MMPOWER 4% overseas in-store foreign currency",
+   "enTerms": "Register and meet HK$3,000 monthly spending for 4% +FUN Dollars overseas in-store, until 31 Dec 2026.",
+   "enDiscountLabel": "4% +FUN Dollars overseas",
+   "overseasUsable": true,
+   "registrationRequired": true
+  },
+  {
+   "id": "hangseng-travelplus-overseas-5-2026",
+   "merchant": "Travel+其他地區外幣簽賬",
+   "title": "Travel+其他地區外幣簽賬5%回贈",
+   "category": "Travel",
+   "discountLabel": "5% +FUN Dollars",
+   "terms": "須登記，每月合資格零售簽賬HK$6,000或以上，指定7%地區以外實體店外幣簽賬合共5% +FUN Dollars；額外上限每月$500。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-travel-plus"
+   ],
+   "sourceUrl": "https://www.hangseng.com/zh-hk/personal/cards/products/travel-plus-card/",
+   "valueScore": 5,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Travel+ 5% other-region foreign currency",
+   "enTerms": "Register and meet HK$6,000 monthly spending for 5% +FUN Dollars in other regions, until 31 Dec 2026.",
+   "enDiscountLabel": "5% +FUN Dollars overseas",
+   "overseasUsable": true,
+   "registrationRequired": true
+  },
+  {
+   "id": "hangseng-travelplus-hotelscom-2026",
+   "merchant": "Hotels.com",
+   "title": "恒生Travel+ Hotels.com高達92折",
+   "category": "Travel",
+   "discountLabel": "高達92折",
+   "terms": "以恒生Travel+ Visa Signature於Hotels.com預訂指定酒店，輸入優惠碼VISA8享高達8%折扣。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-travel-plus"
+   ],
+   "sourceUrl": "https://www.hangseng.com/zh-hk/personal/cards/products/travel-plus-card/",
+   "valueScore": 8,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Up to 8% off Hotels.com with Travel+",
+   "enTerms": "Use code VISA8 for up to 8% off designated Hotels.com hotels, until 31 Dec 2026.",
+   "enDiscountLabel": "Up to 8% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-travelplus-tripcom-2026",
+   "merchant": "Trip.com",
+   "title": "恒生Travel+ Trip.com酒店95折機票98.5折",
+   "category": "Travel",
+   "discountLabel": "酒店95折 / 機票1.5%折扣",
+   "terms": "經指定連結以Travel+預訂，酒店預付房間輸入TRIPHOTEL5OFF享5%折扣，機票輸入TRIPFLIGHTOFF享1.5%折扣；套票不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-travel-plus"
+   ],
+   "sourceUrl": "https://www.hangseng.com/zh-hk/personal/cards/products/travel-plus-card/",
+   "valueScore": 5,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Travel+ Trip.com 5% hotels / 1.5% flights",
+   "enTerms": "Codes TRIPHOTEL5OFF / TRIPFLIGHTOFF via designated link, until 31 Dec 2026.",
+   "enDiscountLabel": "5% hotels / 1.5% flights",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-tax-instalment-1600-2027",
+   "merchant": "恒生交稅分期",
+   "title": "恒生交稅分期獎賞高達$1,600",
+   "category": "Shopping",
+   "discountLabel": "高達$1,600 +FUN Dollars",
+   "terms": "登記交稅推廣，累積合資格零售簽賬HK$5,000或以上，經e-Banking/流動App交稅並申請分期，獎賞高達$1,500；2026年12月31日前申請合資格分期另享早鳥$100。至2027年3月31日。",
+   "expiry": "2027-03-31",
+   "eligibleCardIds": [
+    "hangseng-mmpower",
+    "hangseng-travel-plus",
+    "hangseng-enjoy",
+    "hangseng-prestige",
+    "hangseng-platinum",
+    "hangseng-rmb",
+    "hangseng-muji"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp05/p65/chi/index.html",
+   "valueScore": 3,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Hang Seng tax instalment up to $1,600",
+   "enTerms": "Register, spend HK$5,000 retail, pay tax and take instalment plan for up to $1,600 +FUN Dollars, until 31 Mar 2027.",
+   "enDiscountLabel": "Up to $1,600 +FUN Dollars",
+   "overseasUsable": false,
+   "registrationRequired": true
+  },
+  {
+   "id": "hangseng-enjoy-mannings-94-2026",
+   "merchant": "Mannings萬寧",
+   "title": "enJoy萬寧每月1及20號94折",
+   "category": "Shopping",
+   "discountLabel": "94折",
+   "terms": "每月1號及20號以enJoy卡簽賬享6%折扣；禮券、奶粉、處方藥物、特價品、八達通增值等不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 6,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy 6% off Mannings on 1st and 20th",
+   "enTerms": "enJoy 6% off Mannings on 1st and 20th. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "6% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-ikea-delivery-2026",
+   "merchant": "IKEA香港",
+   "title": "enJoy IKEA滿HK$3,500免費送貨",
+   "category": "Shopping",
+   "discountLabel": "免費送貨",
+   "terms": "每月第一及第三個星期三於IKEA門市購買家居傢俬/配件滿HK$3,500享免費送貨；指定地區不適用，網上訂購不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 5,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy free IKEA delivery on HK$3,500+",
+   "enTerms": "enJoy free IKEA delivery on HK$3,500+. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "Free delivery",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-pizzahut-2026",
+   "merchant": "Pizza Hut",
+   "title": "enJoy Pizza Hut 9折及星期二減HK$30",
+   "category": "Dining",
+   "discountLabel": "9折 / 減HK$30",
+   "terms": "堂食/外賣單點9折（2026年12月19至26及31日不適用）；逢星期二堂食滿HK$250減HK$30。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy Pizza Hut 10% off and Tuesday HK$30 off",
+   "enTerms": "enJoy Pizza Hut 10% off and Tuesday HK$30 off. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "10% off / HK$30 off",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-maxims-chinese-2026",
+   "merchant": "美心中菜",
+   "title": "enJoy美心中菜高達5折",
+   "category": "Dining",
+   "discountLabel": "高達5折",
+   "terms": "星期四單點高達5折價值（折扣加20倍yuu積分）；星期五至日指定晚市套餐5折。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 40,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy up to 50% off Maxim's Chinese Cuisine",
+   "enTerms": "enJoy up to 50% off Maxim's Chinese Cuisine. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "Up to 50% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-starbucks-2026",
+   "merchant": "Starbucks",
+   "title": "enJoy Starbucks星期日送Tall飲品",
+   "category": "Dining",
+   "discountLabel": "送Tall飲品",
+   "terms": "逢星期日購買手調飲品/食品滿HK$100送Tall飲品；增值已登記Starbucks Card HK$300或以上送升級一次。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 30,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy Starbucks free Tall drink on Sundays",
+   "enTerms": "enJoy Starbucks free Tall drink on Sundays. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "Free Tall drink",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-genki-2026",
+   "merchant": "Genki Sushi元氣壽司",
+   "title": "enJoy元氣壽司滿HK$130送HK$12券",
+   "category": "Dining",
+   "discountLabel": "送HK$12券",
+   "terms": "星期一至四堂食淨消費每滿HK$130送HK$12券下次使用；不可同時賺Genki Points。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 9.2,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy Genki Sushi HK$12 coupon per HK$130",
+   "enTerms": "enJoy Genki Sushi HK$12 coupon per HK$130. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "HK$12 coupon",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-senryo-2026",
+   "merchant": "sen-ryo千兩",
+   "title": "enJoy千兩滿HK$500減HK$40",
+   "category": "Dining",
+   "discountLabel": "減HK$40",
+   "terms": "堂食滿HK$500減HK$40，折扣於服務費前計算。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 8,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy sen-ryo HK$40 off HK$500+",
+   "enTerms": "enJoy sen-ryo HK$40 off HK$500+. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "HK$40 off",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-yakiniku-like-2026",
+   "merchant": "YAKINIKU LIKE",
+   "title": "enJoy YAKINIKU LIKE滿HK$300送HK$50券",
+   "category": "Dining",
+   "discountLabel": "送HK$50券",
+   "terms": "堂食淨消費每滿HK$300送HK$50券下次使用（滿HK$350可用，至2027年1月31日）。賺券至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 14.3,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy YAKINIKU LIKE HK$50 certificate per HK$300",
+   "enTerms": "enJoy YAKINIKU LIKE HK$50 certificate per HK$300. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "HK$50 certificate",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-letas-2026",
+   "merchant": "LE-TA-SU",
+   "title": "enJoy LE-TA-SU滿HK$380送HK$50券",
+   "category": "Dining",
+   "discountLabel": "送HK$50券",
+   "terms": "堂食淨消費每滿HK$380送HK$50券下次使用（滿HK$400可用，至2027年1月31日）。賺券至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 12.5,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy LE-TA-SU HK$50 certificate per HK$380",
+   "enTerms": "enJoy LE-TA-SU HK$50 certificate per HK$380. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "HK$50 certificate",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-cheesecake-2026",
+   "merchant": "The Cheesecake Factory",
+   "title": "enJoy Cheesecake Factory滿HK$500減HK$50",
+   "category": "Dining",
+   "discountLabel": "減HK$50",
+   "terms": "星期一至四堂食/自取每滿HK$500減HK$50。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy Cheesecake Factory HK$50 off per HK$500",
+   "enTerms": "enJoy Cheesecake Factory HK$50 off per HK$500. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "HK$50 off",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-maxims-mx-2026",
+   "merchant": "美心MX",
+   "title": "enJoy美心MX晚市滿HK$200享9折",
+   "category": "Dining",
+   "discountLabel": "9折",
+   "terms": "星期一至四非公眾假期晚市滿HK$200享9折。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy Maxim's MX 10% off dinner HK$200+",
+   "enTerms": "enJoy Maxim's MX 10% off dinner HK$200+. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "10% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-maxims-cakes-2026",
+   "merchant": "美心西餅",
+   "title": "enJoy美心西餅滿HK$128享92折",
+   "category": "Dining",
+   "discountLabel": "92折",
+   "terms": "購買/預訂蛋糕滿HK$128享8%折扣。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 8,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy 8% off Maxim's Cakes HK$128+",
+   "enTerms": "enJoy 8% off Maxim's Cakes HK$128+. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "8% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-paperstone-2026",
+   "merchant": "Paper Stone Bakery",
+   "title": "enJoy Paper Stone滿HK$200享9折",
+   "category": "Dining",
+   "discountLabel": "9折",
+   "terms": "購買/預訂蛋糕或甜品滿HK$200享10%折扣。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy 10% off Paper Stone Bakery HK$200+",
+   "enTerms": "enJoy 10% off Paper Stone Bakery HK$200+. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "10% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-arome-2026",
+   "merchant": "Arome Bakery東海堂",
+   "title": "enJoy東海堂原個蛋糕高達9折",
+   "category": "Dining",
+   "discountLabel": "高達9折",
+   "terms": "原個蛋糕HK$239或以上9折，HK$239以下95折。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy up to 10% off Arome whole cakes",
+   "enTerms": "enJoy up to 10% off Arome whole cakes. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "Up to 10% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-japanese-10-2026",
+   "merchant": "指定日式餐廳",
+   "title": "enJoy指定日式餐廳堂食9折",
+   "category": "Dining",
+   "discountLabel": "9折",
+   "terms": "於OBIHIRO HAGETEN、YAKINIKU KAGURA、UO-HARU、Nakame no Teppen及GOGYO堂食9折。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy 10% off designated Japanese restaurants",
+   "enTerms": "enJoy 10% off designated Japanese restaurants. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "10% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "hangseng-enjoy-ramen-2026",
+   "merchant": "指定拉麵餐廳",
+   "title": "enJoy指定拉麵餐廳滿HK$200享9折",
+   "category": "Dining",
+   "discountLabel": "9折",
+   "terms": "星期一至四於DONDONYA、IPPUDO、BUTAHAGE及Metro Tonkotsu Base堂食滿HK$200享9折。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "hangseng-enjoy"
+   ],
+   "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "enJoy 10% off designated ramen restaurants HK$200+",
+   "enTerms": "enJoy 10% off designated ramen restaurants HK$200+. Until 31 Dec 2026; terms apply.",
+   "enDiscountLabel": "10% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "sc-smart-watsons-5-2027",
+   "merchant": "Watsons屈臣氏",
+   "title": "渣打Smart屈臣氏高達5%現金回贈",
+   "category": "Shopping",
+   "discountLabel": "高達5%現金回贈",
+   "terms": "渣打Smart於屈臣氏零售店及網店簽賬合共高達5%現金回贈；每月合資格簽賬少於HK$4,000該月無回贈，額外回贈以每結單週期首HK$5,000指定商戶簽賬為上限。無須登記，至2027年1月3日。",
+   "expiry": "2027-01-03",
+   "eligibleCardIds": [
+    "sc-smart"
+   ],
+   "sourceUrl": "https://www.sc.com/hk/zh/credit-cards/smart/",
+   "valueScore": 5,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "SC Smart up to 5% CashBack at Watsons",
+   "enTerms": "Up to 5% total CashBack at Watsons until 3 Jan 2027, subject to monthly minimum and caps.",
+   "enDiscountLabel": "Up to 5% CashBack",
+   "overseasUsable": false
+  },
+  {
+   "id": "sc-smart-sasa-5-2027",
+   "merchant": "Sasa莎莎",
+   "title": "渣打Smart莎莎高達5%現金回贈",
+   "category": "Shopping",
+   "discountLabel": "高達5%現金回贈",
+   "terms": "渣打Smart於莎莎零售店簽賬合共高達5%現金回贈；每月合資格簽賬少於HK$4,000該月無回贈，額外回贈設上限。無須登記，至2027年1月3日。",
+   "expiry": "2027-01-03",
+   "eligibleCardIds": [
+    "sc-smart"
+   ],
+   "sourceUrl": "https://www.sc.com/hk/zh/credit-cards/smart/",
+   "valueScore": 5,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "SC Smart up to 5% CashBack at Sasa",
+   "enTerms": "Up to 5% total CashBack at Sasa retail stores until 3 Jan 2027.",
+   "enDiscountLabel": "Up to 5% CashBack",
+   "overseasUsable": false
+  },
+  {
+   "id": "sc-smart-cmhk-5-2027",
+   "merchant": "中國移動香港 / s/ash",
+   "title": "渣打Smart中國移動香港高達5%現金回贈",
+   "category": "Shopping",
+   "discountLabel": "高達5%現金回贈",
+   "terms": "渣打Smart於中國移動香港及s/ash簽賬合共高達5%現金回贈；每月合資格簽賬少於HK$4,000該月無回贈，額外回贈設上限。無須登記，至2027年1月3日。",
+   "expiry": "2027-01-03",
+   "eligibleCardIds": [
+    "sc-smart"
+   ],
+   "sourceUrl": "https://www.sc.com/hk/zh/credit-cards/smart/",
+   "valueScore": 5,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "SC Smart up to 5% CashBack at China Mobile HK",
+   "enTerms": "Up to 5% total CashBack at China Mobile HK and s/ash until 3 Jan 2027.",
+   "enDiscountLabel": "Up to 5% CashBack",
+   "overseasUsable": false
+  },
+  {
+   "id": "sc-keewah-wedding-80-2026",
+   "merchant": "奇華餅家",
+   "title": "渣打奇華嫁喜禮券8折",
+   "category": "Shopping",
+   "discountLabel": "8折",
+   "terms": "於奇華門市或網店購買嫁喜禮券滿HK$5,000享20%折扣；網店輸入優惠碼SCB2026及信用卡首6位數字。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "sc-simply-cash",
+    "sc-cathay-mastercard",
+    "sc-smart",
+    "sc-apoint",
+    "sc-visa-infinite",
+    "sc-priority"
+   ],
+   "sourceUrl": "https://www.sc.com/hk/zh/promotions/credit-cards/keewah/",
+   "valueScore": 20,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "20% off Kee Wah wedding gift vouchers",
+   "enTerms": "20% off wedding gift vouchers HK$5,000+, online code SCB2026, until 31 Dec 2026.",
+   "enDiscountLabel": "20% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "sc-cmhk-plan-points-2026",
+   "merchant": "中國移動香港",
+   "title": "渣打中國移動上台送10,000 MyLink積分",
+   "category": "Shopping",
+   "discountLabel": "送10,000 MyLink積分",
+   "terms": "簽訂指定5G服務計劃，以合資格渣打信用卡簽賬並自動轉賬繳付月費，送10,000 MyLink積分；網店優惠碼SCB2026。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "sc-simply-cash",
+    "sc-cathay-mastercard",
+    "sc-smart",
+    "sc-apoint",
+    "sc-visa-infinite",
+    "sc-priority"
+   ],
+   "sourceUrl": "https://www.sc.com/hk/zh/promotions/credit-cards/cmhk/",
+   "valueScore": 100,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "10,000 MyLink points for China Mobile HK plan",
+   "enTerms": "Designated 5G plan plus autopay earns 10,000 MyLink points, until 31 Dec 2026.",
+   "enDiscountLabel": "10,000 MyLink points",
+   "overseasUsable": false
+  },
+  {
+   "id": "sc-cathay-peninsula-85-2026",
+   "merchant": "香港半島酒店",
+   "title": "渣打國泰Mastercard半島酒店85折",
+   "category": "Dining",
+   "discountLabel": "85折",
+   "terms": "星期一至四於香港半島酒店指定餐廳晚市85折，水療療程85折（零售除外）；公眾假期除外。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "sc-cathay-mastercard"
+   ],
+   "sourceUrl": "https://www.sc.com/hk/zh/promotions/credit-cards/onedinesfree/",
+   "valueScore": 15,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "15% off The Peninsula Hong Kong",
+   "enTerms": "15% off Mon–Thu dinner and spa for SC Cathay Mastercard, until 31 Dec 2026.",
+   "enDiscountLabel": "15% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "boc-cheers-privateipets-80-2027",
+   "merchant": "PRIVATE i PETS",
+   "title": "中銀Cheers PRIVATE i PETS 8折",
+   "category": "Shopping",
+   "discountLabel": "8折",
+   "terms": "分店寵物單次服務/產品8折（預訂及公價產品除外），不適用2026年12月15至31日等指定日子。至2027年6月30日。",
+   "expiry": "2027-06-30",
+   "eligibleCardIds": [
+    "boc-cheers"
+   ],
+   "sourceUrl": "https://www.bochk.com/dam/boccreditcard/cheers_TnC_TC.pdf",
+   "valueScore": 20,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "20% off at PRIVATE i PETS",
+   "enTerms": "20% off pet services/products in store, blackout dates apply, until 30 Jun 2027.",
+   "enDiscountLabel": "20% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "in_store_only"
+   ]
+  },
+  {
+   "id": "boc-cheers-onedegree-75-2027",
+   "merchant": "OneDegree",
+   "title": "中銀Cheers OneDegree寵物保險75折",
+   "category": "Shopping",
+   "discountLabel": "首年保費75折",
+   "terms": "經OneDegree網站投保寵物CEO Plan輸入碼BOCCHEERS，首年保費75折，另送免費獸醫基本體檢券。至2027年6月30日。",
+   "expiry": "2027-06-30",
+   "eligibleCardIds": [
+    "boc-cheers"
+   ],
+   "sourceUrl": "https://www.bochk.com/dam/boccreditcard/cheers_TnC_TC.pdf",
+   "valueScore": 25,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "OneDegree pet insurance 25% off first year",
+   "enTerms": "Code BOCCHEERS for 25% off first-year pet insurance, until 30 Jun 2027.",
+   "enDiscountLabel": "25% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "boc-cheers-finedining-bogo-2026",
+   "merchant": "高級食府",
+   "title": "中銀Cheers Visa Infinite高級食府指定套餐買一送一",
+   "category": "Dining",
+   "discountLabel": "買一送一",
+   "terms": "只限Cheers Visa Infinite，於灘萬、香宮、Ami、Arbor、ÉPURE、Beefbar、潮廳、SOMM、Embla預先訂座，指定套餐買一送一，每檯一次，加一按原價，節日不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "boc-cheers"
+   ],
+   "sourceUrl": "https://www.bochk.com/dam/boccreditcard/cheers_TnC_TC.pdf",
+   "valueScore": 50,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "BOC Cheers Infinite fine-dining BOGO",
+   "enTerms": "Cheers Visa Infinite only: designated set-menu buy-one-get-one at fine-dining restaurants, until 31 Dec 2026.",
+   "enDiscountLabel": "Buy 1 get 1",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "boc-cheers-airside-cafe-90-2026",
+   "merchant": "AIRSIDE Cafe",
+   "title": "中銀Cheers Gourmet Pass AIRSIDE Cafe 9折",
+   "category": "Dining",
+   "discountLabel": "滿HK$500享9折",
+   "terms": "堂食單點滿HK$500享9折，至少1天前訂座，2026年12月24至26、31日不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "boc-cheers"
+   ],
+   "sourceUrl": "https://www.bochk.com/dam/boccreditcard/cheers_TnC_TC.pdf",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "AIRSIDE Cafe 10% off HK$500+",
+   "enTerms": "10% off à la carte HK$500+, book 1 day ahead, until 31 Dec 2026.",
+   "enDiscountLabel": "10% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "boc-cheers-watermark-wine-2026",
+   "merchant": "WATERMARK",
+   "title": "中銀Cheers Gourmet Pass WATERMARK送紅酒",
+   "category": "Dining",
+   "discountLabel": "滿HK$1,200送紅酒",
+   "terms": "惠顧滿HK$1,200送精選紅酒一瓶（值HK$390），至少1天前訂座，指定日子不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "boc-cheers"
+   ],
+   "sourceUrl": "https://www.bochk.com/dam/boccreditcard/cheers_TnC_TC.pdf",
+   "valueScore": 32.5,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Free wine on HK$1,200 spend at WATERMARK",
+   "enTerms": "Free bottle of wine on HK$1,200+ spend, until 31 Dec 2026.",
+   "enDiscountLabel": "Free bottle of wine",
+   "overseasUsable": false
+  },
+  {
+   "id": "boc-sogo-freshmart-mon-95-2026",
+   "merchant": "崇光超市Freshmart",
+   "title": "中銀SOGO卡Freshmart逢星期一95折",
+   "category": "Groceries",
+   "discountLabel": "星期一95折",
+   "terms": "逢星期一於崇光超市Freshmart以實體卡/手機支付全數付款享95折；感謝周年慶等不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "boc-sogo"
+   ],
+   "sourceUrl": "https://www.bochk.com/dam/boccreditcard/sogo_doc/sogocard_tnc_tc.pdf",
+   "valueScore": 5,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "SOGO Freshmart Monday 5% off",
+   "enTerms": "5% off on Mondays at SOGO Freshmart, until 31 Dec 2026.",
+   "enDiscountLabel": "5% off Mondays",
+   "overseasUsable": false
+  },
+  {
+   "id": "boc-sogo-japan-95-2026",
+   "merchant": "日本SOGO/西武",
+   "title": "中銀SOGO卡日本SOGO西武95折",
+   "category": "Shopping",
+   "discountLabel": "95折",
+   "terms": "單一發票滿¥1,000（未稅）購物前於退稅櫃檯領5%券；累積每滿¥100,000送HK$800香港崇光禮券；須出示卡及護照。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "boc-sogo"
+   ],
+   "sourceUrl": "https://www.bochk.com/dam/boccreditcard/sogo_doc/sogocard_tnc_tc.pdf",
+   "valueScore": 5,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Japan SOGO/Seibu 5% off",
+   "enTerms": "5% voucher on ¥1,000+ invoices in Japan SOGO/Seibu, until 31 Dec 2026.",
+   "enDiscountLabel": "5% off",
+   "overseasUsable": true
+  },
+  {
+   "id": "boc-sogo-wasanmai-90-2026",
+   "merchant": "和三昧日本料理",
+   "title": "中銀SOGO卡和三昧9折",
+   "category": "Dining",
+   "discountLabel": "9折",
+   "terms": "和三昧日本料理9折，不適用於加一及全年5%回贈。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "boc-sogo"
+   ],
+   "sourceUrl": "https://www.bochk.com/dam/boccreditcard/sogo_doc/sogocard_tnc_tc.pdf",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Wasanmai 10% off",
+   "enTerms": "10% off at Wasanmai, until 31 Dec 2026.",
+   "enDiscountLabel": "10% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "boc-chill-tuition-4-2026",
+   "merchant": "指定大專院校學費",
+   "title": "中銀Chill Platinum繳學費高達4%回贈",
+   "category": "Online",
+   "discountLabel": "高達4%回贈",
+   "terms": "只限Chill Platinum，經中銀手機/網上銀行繳付16間指定院校學費高達4%回贈，整個推廣期上限HK$200。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "boc-chill"
+   ],
+   "sourceUrl": "https://www.bochk.com",
+   "valueScore": 4,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Chill Platinum tuition up to 4%",
+   "enTerms": "Up to 4% back on designated tuition fees, cap HK$200, until 31 Dec 2026.",
+   "enDiscountLabel": "Up to 4%",
+   "overseasUsable": false
+  },
+  {
+   "id": "dbs-black-matsumoto-15-2026",
+   "merchant": "松本清 Matsumoto Kiyoshi（日本）",
+   "title": "DBS Black松本清滿JPY20,000回贈JPY3,000",
+   "category": "Shopping",
+   "discountLabel": "15%回贈",
+   "terms": "日本實體店單一簽賬滿JPY20,000回贈JPY3,000，每人1次，60日內入賬，名額有限。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "dbs-black"
+   ],
+   "sourceUrl": "https://www.dbs.com.hk/personal-zh/promotion/black-mc-overseas-rebate",
+   "valueScore": 15,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Matsumoto Kiyoshi JPY3,000 back on JPY20,000",
+   "enTerms": "JPY3,000 back on JPY20,000+ in Japan stores, once, until 31 Dec 2026.",
+   "enDiscountLabel": "15% back",
+   "overseasUsable": true,
+   "trapFlags": [
+    "ewallet_excluded"
+   ]
+  },
+  {
+   "id": "dbs-black-cosmed-poya-15-2026",
+   "merchant": "康是美/寶雅（台灣）",
+   "title": "DBS Black康是美、寶雅滿TWD2,000回贈TWD300",
+   "category": "Shopping",
+   "discountLabel": "15%回贈",
+   "terms": "台灣康是美/寶雅單一簽賬滿TWD2,000回贈TWD300，各商戶每人1次。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "dbs-black"
+   ],
+   "sourceUrl": "https://www.dbs.com.hk/personal-zh/promotion/black-mc-overseas-rebate",
+   "valueScore": 15,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Cosmed/POYA TWD300 back on TWD2,000",
+   "enTerms": "TWD300 back on TWD2,000+ in Taiwan, until 31 Dec 2026.",
+   "enDiscountLabel": "15% back",
+   "overseasUsable": true,
+   "trapFlags": [
+    "ewallet_excluded"
+   ]
+  },
+  {
+   "id": "dbs-black-tmoney-15-2026",
+   "merchant": "Mobile Tmoney（南韓）",
+   "title": "DBS Black Mobile Tmoney增值USD12回贈USD1.8",
+   "category": "Transport",
+   "discountLabel": "15%回贈",
+   "terms": "Apple Pay線上增值單一USD12或以上回贈USD1.8，每人1次。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "dbs-black"
+   ],
+   "sourceUrl": "https://www.dbs.com.hk/personal-zh/promotion/black-mc-overseas-rebate",
+   "valueScore": 15,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Mobile Tmoney USD1.8 back",
+   "enTerms": "USD1.8 back on USD12+ Apple Pay top-up, until 31 Dec 2026.",
+   "enDiscountLabel": "15% back",
+   "overseasUsable": true,
+   "trapFlags": [
+    "mobile_pay_only"
+   ]
+  },
+  {
+   "id": "dbs-black-overseas-tripcom-200-2027",
+   "merchant": "海外簽賬/Trip.com",
+   "title": "DBS Black冬日專賞海外簽賬滿HK$8,000送HK$200 Trip.com碼",
+   "category": "Travel",
+   "discountLabel": "HK$200優惠碼",
+   "terms": "Card+登記（首10,000名），累積海外簽賬HK$8,000送HK$200 Trip.com優惠碼，用於預付酒店。至2027年1月13日。",
+   "expiry": "2027-01-13",
+   "eligibleCardIds": [
+    "dbs-black"
+   ],
+   "sourceUrl": "https://www.dbs.com.hk/personal-zh/promotion/black-mc-overseas-spend",
+   "valueScore": 2.5,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "HK$200 Trip.com code on HK$8,000 overseas spend",
+   "enTerms": "Register in Card+; HK$8,000 overseas spending earns HK$200 Trip.com code, until 13 Jan 2027.",
+   "enDiscountLabel": "HK$200 code",
+   "overseasUsable": true,
+   "registrationRequired": true
+  },
+  {
+   "id": "dbs-visa-insurance-350-2026",
+   "merchant": "保險保費",
+   "title": "DBS Visa繳保費高達HK$350一扣即享",
+   "category": "Online",
+   "discountLabel": "高達HK$350",
+   "terms": "Eminent及COMPASS繳保費首項單一交易HK$15,000/30,000/100,000享HK$50/100/350一扣即享，每戶1次。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "dbs-eminent",
+    "dbs-compass"
+   ],
+   "sourceUrl": "https://www.dbs.com.hk/personal-zh/promotion/visa-insurance",
+   "valueScore": 350,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Up to HK$350 InstaRedeem on insurance premiums",
+   "enTerms": "HK$50/100/350 InstaRedeem on insurance premiums, until 31 Dec 2026.",
+   "enDiscountLabel": "Up to HK$350",
+   "overseasUsable": false
+  },
+  {
+   "id": "dbs-eminent-cuhkmc-2027",
+   "merchant": "香港中文大學醫院",
+   "title": "DBS Eminent中大醫院體檢高達48折",
+   "category": "Shopping",
+   "discountLabel": "高達48折",
+   "terms": "體檢計劃HK$2,680至8,600（原價HK$5,615至16,240），提前預約說明優惠。至2027年2月28日。",
+   "expiry": "2027-02-28",
+   "eligibleCardIds": [
+    "dbs-eminent"
+   ],
+   "sourceUrl": "https://www.dbs.com.hk/personal-zh/promotion/eminent-cuhkmc",
+   "valueScore": 52,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "CUHK Medical Centre health checks up to 52% off",
+   "enTerms": "Health-check plans from HK$2,680, until 28 Feb 2027.",
+   "enDiscountLabel": "Up to 52% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "dbs-eminent-rehealth-2026",
+   "merchant": "香港仁和體檢",
+   "title": "DBS Eminent仁和體檢低至HK$780",
+   "category": "Shopping",
+   "discountLabel": "低至HK$780",
+   "terms": "網店輸入碼DBSW30/40/50、DBSM30/40/50享體檢優惠價，須先登記會員及預約。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "dbs-eminent"
+   ],
+   "sourceUrl": "https://www.dbs.com.hk/personal-zh/promotion/eminent-rehealth",
+   "valueScore": 19,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "ReHealth checks from HK$780 with codes",
+   "enTerms": "Health checks from HK$780 with codes DBSW/DBSM series, until 31 Dec 2026.",
+   "enDiscountLabel": "From HK$780",
+   "overseasUsable": false,
+   "trapFlags": [
+    "ewallet_excluded"
+   ]
+  },
+  {
+   "id": "dbs-compass-ewallet-3-2026",
+   "merchant": "Alipay/AlipayHK/WeChat Pay",
+   "title": "DBS COMPASS流動支付3%回贈",
+   "category": "Online",
+   "discountLabel": "3%回贈",
+   "terms": "Card+登記COM-to-Spend 2026，以Alipay/AlipayHK/WeChat Pay簽賬享3%回贈，額外2.6%每月上限HK$200。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "dbs-compass"
+   ],
+   "sourceUrl": "https://www.dbs.com.hk/personal-zh/promotion/card-new-dbs-dollar-reward-scheme.html",
+   "valueScore": 3,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "COMPASS 3% on Alipay/WeChat Pay",
+   "enTerms": "Register in Card+ for 3% back on e-wallet spending, until 31 Dec 2026.",
+   "enDiscountLabel": "3%",
+   "overseasUsable": false,
+   "registrationRequired": true
+  },
+  {
+   "id": "dbs-black-instaredeem-upgrade-2026",
+   "merchant": "網上/旅遊商戶",
+   "title": "DBS Black一扣即享升級DBS$8當HK$10",
+   "category": "Travel",
+   "discountLabel": "DBS$1=HK$1.25",
+   "terms": "網上或旅遊商戶簽賬以DBS$一扣即享對銷，DBS$8當HK$10，須開Card+通知。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "dbs-black"
+   ],
+   "sourceUrl": "https://www.dbs.com.hk/personal-zh/promotion/super-insta",
+   "valueScore": 25,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "InstaRedeem upgrade DBS$8=HK$10",
+   "enTerms": "DBS$8 = HK$10 InstaRedeem online/travel, until 31 Dec 2026.",
+   "enDiscountLabel": "25% uplift",
+   "overseasUsable": false
+  },
+  {
+   "id": "amex-platinum-vacation-credit-2027",
+   "merchant": "半島/文華東方/Club Med",
+   "title": "Amex白金卡Vacation Credit高達HK$4,500",
+   "category": "Travel",
+   "discountLabel": "每集團HK$1,500",
+   "terms": "基本卡於Amex App逐項登記，每集團單一淨簽賬HK$5,000或以上回HK$1,500，每年上限HK$4,500；半島/文華須酒店前台親身付款，Club Med經香港網站。至2027年12月31日。",
+   "expiry": "2027-12-31",
+   "eligibleCardIds": [
+    "amex-platinum"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/the-platinum-card/",
+   "valueScore": 30,
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Platinum Vacation Credit up to HK$4,500",
+   "enTerms": "Register in Amex app; HK$1,500 back per hotel group on HK$5,000+, up to HK$4,500/year, until 31 Dec 2027.",
+   "enDiscountLabel": "HK$1,500 per hotel group",
+   "overseasUsable": true,
+   "registrationRequired": true,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "amex-platinum-global-dining-2026",
+   "merchant": "指定餐廳（本地+海外）",
+   "title": "Amex白金卡Global Dining Credit高達HK$2,000",
+   "category": "Dining",
+   "discountLabel": "本地HK$1,000+海外HK$1,000",
+   "terms": "基本卡App登記，每半年期本地首HK$500回HK$500、海外首HK$500回HK$500，只限親身堂食，禮券/外賣/網上付款不計。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "amex-platinum"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/the-platinum-card/",
+   "valueScore": 100,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Global Dining Credit up to HK$2,000",
+   "enTerms": "Register in app; HK$500 back per half-year locally and overseas on dine-in, until 31 Dec 2026.",
+   "enDiscountLabel": "Up to HK$2,000",
+   "overseasUsable": true,
+   "registrationRequired": true,
+   "trapFlags": [
+    "physical_card_only",
+    "online_excluded"
+   ]
+  },
+  {
+   "id": "amex-broadway-90-2026",
+   "merchant": "百老匯院線",
+   "title": "Amex卡百老匯戲票9折",
+   "category": "Entertainment",
+   "discountLabel": "9折",
+   "terms": "所有香港Amex卡（公司卡除外）正價戲票9折，每日上限8張，2026年12月17至31日及星期二/早午場不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "amex-platinum",
+    "amex-explorer",
+    "amex-platinum-credit",
+    "amex-essential",
+    "amex-blue-cash",
+    "amex-gold-credit",
+    "amex-credit",
+    "amex-gold-charge"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Broadway Circuit 10% off with any Amex",
+   "enTerms": "10% off regular tickets, blackout 17–31 Dec 2026, until 31 Dec 2026.",
+   "enDiscountLabel": "10% off",
+   "overseasUsable": false
+  },
+  {
+   "id": "amex-maxims-chinese-50-2028",
+   "merchant": "美心中菜",
+   "title": "Amex白金/白金信用卡美心中菜晚膳低至5折",
+   "category": "Dining",
+   "discountLabel": "2位5折/3位6折/4位起75折",
+   "terms": "晚6時後堂食自選餐牌，2位5折、3位6折（星期一至四）、4位起75折，實體卡及持卡人須在場，加一按原價，大量不適用日。至2028年3月31日。",
+   "expiry": "2028-03-31",
+   "eligibleCardIds": [
+    "amex-platinum",
+    "amex-platinum-credit"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 50,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Maxim's Chinese Cuisine up to 50% off dinner",
+   "enTerms": "Up to 50% off dinner by party size, until 31 Mar 2028.",
+   "enDiscountLabel": "Up to 50% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "amex-maxims-takeaway-80-2027",
+   "merchant": "美心中菜外賣",
+   "title": "Amex美心中菜外賣自取8折",
+   "category": "Dining",
+   "discountLabel": "8折",
+   "terms": "全日外賣自取自選食品8折，親身訂購，第三方速遞不計。至2027年3月31日。",
+   "expiry": "2027-03-31",
+   "eligibleCardIds": [
+    "amex-platinum",
+    "amex-platinum-credit"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 20,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Maxim's takeaway 20% off",
+   "enTerms": "20% off takeaway self-pickup, until 31 Mar 2027.",
+   "enDiscountLabel": "20% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "in_store_only"
+   ]
+  },
+  {
+   "id": "amex-cafe-landmark-60-2027",
+   "merchant": "CAFÉ LANDMARK",
+   "title": "Amex白金/白金信用卡CAFÉ LANDMARK晚膳低至6折",
+   "category": "Dining",
+   "discountLabel": "2–3位6折/75折",
+   "terms": "晚6時後堂食自選，星期一至四2至3位6折，其餘75折，實體卡，指定日子不適用。至2027年3月31日。",
+   "expiry": "2027-03-31",
+   "eligibleCardIds": [
+    "amex-platinum",
+    "amex-platinum-credit"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 40,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Café LANDMARK up to 40% off dinner",
+   "enTerms": "Up to 40% off dinner, until 31 Mar 2027.",
+   "enDiscountLabel": "Up to 40% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "amex-gourmet-1957-70-2026",
+   "merchant": "1957 & Co.",
+   "title": "Amex白金卡1957 & Co.晚膳7折",
+   "category": "Dining",
+   "discountLabel": "7折",
+   "terms": "於1957 & Co.指定餐廳堂食享7折，須出示實體卡及預先訂座，加一按原價，節日/套餐/特價除外，2026年12月24至26、31日不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "amex-platinum"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 30,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "30% off at 1957 & Co.",
+   "enTerms": "30% off dine-in at 1957 & Co., physical card and booking required, blackout dates apply, until 31 Dec 2026.",
+   "enDiscountLabel": "30% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "amex-gourmet-agnesb-70-2026",
+   "merchant": "agnès b. CAFÉ",
+   "title": "Amex白金信用卡agnès b. CAFÉ 7折",
+   "category": "Dining",
+   "discountLabel": "7折",
+   "terms": "於agnès b. CAFÉ指定餐廳堂食享7折，須出示實體卡及預先訂座，加一按原價，節日/套餐/特價除外，2026年12月24至26、31日不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "amex-platinum-credit"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 30,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "30% off at agnès b. CAFÉ",
+   "enTerms": "30% off dine-in at agnès b. CAFÉ, physical card and booking required, blackout dates apply, until 31 Dec 2026.",
+   "enDiscountLabel": "30% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "amex-gourmet-cafedeco-70-2026",
+   "merchant": "Cafe Deco Group",
+   "title": "Amex Cafe Deco Group晚膳7折",
+   "category": "Dining",
+   "discountLabel": "7折",
+   "terms": "於Cafe Deco Group指定餐廳堂食享7折，須出示實體卡及預先訂座，加一按原價，節日/套餐/特價除外，2026年12月24至26、31日不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "amex-platinum",
+    "amex-platinum-credit"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 30,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "30% off at Cafe Deco Group",
+   "enTerms": "30% off dine-in at Cafe Deco Group, physical card and booking required, blackout dates apply, until 31 Dec 2026.",
+   "enDiscountLabel": "30% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "amex-gourmet-chesshouse-70-2026",
+   "merchant": "Chess House",
+   "title": "Amex白金卡Chess House 7折",
+   "category": "Dining",
+   "discountLabel": "7折",
+   "terms": "於Chess House指定餐廳堂食享7折，須出示實體卡及預先訂座，加一按原價，節日/套餐/特價除外，2026年12月24至26、31日不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "amex-platinum"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 30,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "30% off at Chess House",
+   "enTerms": "30% off dine-in at Chess House, physical card and booking required, blackout dates apply, until 31 Dec 2026.",
+   "enDiscountLabel": "30% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "amex-gourmet-jia-70-2026",
+   "merchant": "JIA Group",
+   "title": "Amex白金卡JIA Group 7折",
+   "category": "Dining",
+   "discountLabel": "7折",
+   "terms": "於JIA Group指定餐廳堂食享7折，須出示實體卡及預先訂座，加一按原價，節日/套餐/特價除外，2026年12月24至26、31日不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "amex-platinum"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 30,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "30% off at JIA Group",
+   "enTerms": "30% off dine-in at JIA Group, physical card and booking required, blackout dates apply, until 31 Dec 2026.",
+   "enDiscountLabel": "30% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "amex-gourmet-heichinrou-70-2026",
+   "merchant": "聘珍樓",
+   "title": "Amex白金信用卡聘珍樓晚膳7折",
+   "category": "Dining",
+   "discountLabel": "7折",
+   "terms": "於聘珍樓指定餐廳堂食享7折，須出示實體卡及預先訂座，加一按原價，節日/套餐/特價除外，2026年12月24至26、31日不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "amex-platinum-credit"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 30,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "30% off at 聘珍樓",
+   "enTerms": "30% off dine-in at 聘珍樓, physical card and booking required, blackout dates apply, until 31 Dec 2026.",
+   "enDiscountLabel": "30% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "amex-gourmet-mira-70-2026",
+   "merchant": "Mira Dining",
+   "title": "Amex Mira Dining晚膳7折",
+   "category": "Dining",
+   "discountLabel": "7折",
+   "terms": "於Mira Dining指定餐廳堂食享7折，須出示實體卡及預先訂座，加一按原價，節日/套餐/特價除外，2026年12月24至26、31日不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "amex-platinum",
+    "amex-platinum-credit"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 30,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "30% off at Mira Dining",
+   "enTerms": "30% off dine-in at Mira Dining, physical card and booking required, blackout dates apply, until 31 Dec 2026.",
+   "enDiscountLabel": "30% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "amex-gourmet-sshospitality-70-2026",
+   "merchant": "S&S Hospitality",
+   "title": "Amex S&S Hospitality 7折",
+   "category": "Dining",
+   "discountLabel": "7折",
+   "terms": "於S&S Hospitality指定餐廳堂食享7折，須出示實體卡及預先訂座，加一按原價，節日/套餐/特價除外，2026年12月24至26、31日不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "amex-platinum",
+    "amex-platinum-credit"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 30,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "30% off at S&S Hospitality",
+   "enTerms": "30% off dine-in at S&S Hospitality, physical card and booking required, blackout dates apply, until 31 Dec 2026.",
+   "enDiscountLabel": "30% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "amex-gourmet-foodstory-70-2026",
+   "merchant": "The Food Story",
+   "title": "Amex白金卡The Food Story 7折",
+   "category": "Dining",
+   "discountLabel": "7折",
+   "terms": "於The Food Story指定餐廳堂食享7折，須出示實體卡及預先訂座，加一按原價，節日/套餐/特價除外，2026年12月24至26、31日不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "amex-platinum"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 30,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "30% off at The Food Story",
+   "enTerms": "30% off dine-in at The Food Story, physical card and booking required, blackout dates apply, until 31 Dec 2026.",
+   "enDiscountLabel": "30% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "amex-gourmet-elite-2026",
+   "merchant": "Elite Concepts",
+   "title": "Amex白金卡Elite Concepts指定菜單7折/下午茶5折",
+   "category": "Dining",
+   "discountLabel": "7折/5折",
+   "terms": "鄧記/南海二號/夜上海尖沙咀指定菜單7折、夜上海下午茶5折、Penthouse 8折；實體卡及預訂，加一按原價，指定日子不適用。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "amex-platinum"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 50,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Elite Concepts up to 50% off",
+   "enTerms": "Designated menus 30% off, afternoon tea 50% off, until 31 Dec 2026.",
+   "enDiscountLabel": "Up to 50% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
+   ]
+  },
+  {
+   "id": "amex-gourmet-botan-90-2026",
+   "merchant": "牡丹軒",
+   "title": "Amex牡丹軒午市/晚市9折",
+   "category": "Dining",
+   "discountLabel": "9折",
+   "terms": "星期一至五午市及晚市9折、外賣9折、套餐HK$468（原價HK$688）。至2026年12月31日。",
+   "expiry": "2026-12-31",
+   "eligibleCardIds": [
+    "amex-platinum",
+    "amex-platinum-credit",
+    "amex-explorer"
+   ],
+   "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/",
+   "valueScore": 10,
+   "lastVerified": "2026-12-20",
+   "district": "All districts",
+   "distanceKm": 0,
+   "enTitle": "Botan 10% off lunch/dinner",
+   "enTerms": "10% off lunch/dinner and takeaway, until 31 Dec 2026.",
+   "enDiscountLabel": "10% off",
+   "overseasUsable": false,
+   "trapFlags": [
+    "physical_card_only"
    ]
   }
  ]
