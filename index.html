@@ -69,10 +69,18 @@ h2.section{font-size:18px;margin:22px 0 4px}
 .bigBtn{padding:12px 20px;border:0;border-radius:10px;background:#2e9e5b;color:#fff;font-size:16px;font-weight:600;cursor:pointer}
 .note{color:#667085}
 footer{text-align:center;padding:24px;font-size:14px}
-.calcRow{display:flex;gap:10px;align-items:center}
+.calcRow{display:block}.calcTop{display:flex;align-items:center;gap:10px}.calcMain{margin-top:8px}
+.calcMini{width:68px;height:42px;border-radius:8px;color:#fff;position:relative;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.25);flex:none}
+.calcMini::before{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,.28),transparent 45%,rgba(0,0,0,.34))}
+.calcMini .b{position:absolute;left:6px;top:4px;right:16px;font-size:7px;font-weight:800;white-space:nowrap;overflow:hidden}
+.calcMini .chip2{position:absolute;left:6px;top:16px;width:15px;height:11px;border-radius:2px;background:#f2c94c}
+.calcMini .n{position:absolute;right:5px;bottom:3px;font-size:7px;font-weight:900;font-style:italic}
+.calcMain{min-width:0;overflow-wrap:break-word}
+.calcMain h3{margin:4px 0;line-height:1.35}
+.calcCap{color:#b45309;font-size:12px;font-weight:700;line-height:1.4}
 .calcRank{width:28px;height:28px;border-radius:50%;background:#fef3c7;color:#92400e;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}
 .calcBest{border:2px solid #d97706}
-.calcVal{margin-left:auto;text-align:right;flex:none}
+.calcVal{text-align:right;min-width:0;line-height:1.45;flex:1}.calcVal b{display:block;line-height:1.35}
 .calcVal b{color:#b45309;font-size:17px}
 .calcCaveat{color:#b45309;font-size:13px}
 input[type=number],input[type=text]{width:100%;padding:12px;border:1px solid #d5dbe3;border-radius:10px;font-size:16px;margin:6px 0}
@@ -336,17 +344,22 @@ function render(){
     const {amount,rows}=calcRanking();
     if(amount<=0)h+=`<p>${L('入消費金額就會出排名。','Enter an amount to see the ranking.')}</p>`;
     else if(!rows.length)h+=`<p>${heldNoRegularOffers()?calcHeldNoOffers():L('呢個類別/商戶暫時冇配對優惠，試下其他類別或清除商戶。','No matching offers for this category/merchant yet. Try another category or clear the merchant.')}</p>`;
-    else h+=rows.map((r,i)=>`<div class="card ${i===0?'calcBest':''}"><div class="calcRow">
-      <div class="calcRank">${i+1}</div>
-      <div><span class="badge" style="background:${r.card.color}">${esc(r.card.name)}</span>${i===0?' 🏆 '+L('最抵','BEST'):''}
-      <h3>${esc(label(r.o))} · ${esc(merchant(r.o))}</h3>
-      <div class="meta">${esc(title(r.o))} · ${L('至','Until')} ${esc(r.o.expiry)}</div>
-      ${r.est.caveats.length?`<div class="calcCaveat">⚠ ${esc([...new Set(r.est.caveats)].join(' · '))}</div>`:''}
-      ${r.o.sourceUrl?`<div><a href="${esc(r.o.sourceUrl)}" target="_blank" rel="noopener">${L('了解更多','Learn more')}</a></div>`:''}</div>
+    else h+=rows.map((r,i)=>{
+      const capM=(r.o.discountLabel+' '+r.o.title+' '+(r.o.terms||'')).match(/(?:最高減|最高回贈|回贈上限|上限|每月最多|每日最多|每週最高減|每月高達)[^。；，,]{0,24}?(?:HK\$|\$)([\d,]+)/);
+      const capText=capM?L('上限 HK$'+capM[1],'Cap HK$'+capM[1]):(/上限|最高|名額|先到先得|cap|quota/i.test(r.o.terms||'')?L('有上限／名額','Cap / quota'):null);
+      const otherCaveats=[...new Set(r.est.caveats)].filter(c=>c!=='cap'&&c!=='有上限／名額');
+      return `<div class="card ${i===0?'calcBest':''}"><div class="calcRow">
+      <div class="calcTop"><div class="calcRank">${i+1}</div><div class="calcMini" style="background:${esc(r.card.color||'#0e7c86')}"><span class="b">${esc(r.card.bank||'')}</span><span class="chip2"></span><span class="n">${esc(r.card.network||'')}</span></div>
       <div class="calcVal"><b>${calcMilesText(r)}${L('估計值','Est. value')} HK$${r.est.value.toFixed(r.est.value>=100?0:1)}</b>
       <div>${(r.est.value/amount*100).toFixed(1)}% ${L('實際回贈率','effective')}</div>
-      <div class="meta">${esc(r.est.how)}</div></div>
-      </div></div>`).join('');
+      ${capText?`<div class="calcCap">⚠ ${esc(capText)}</div>`:''}
+      <div class="meta">${esc(r.est.how)}</div></div></div>
+      <div class="calcMain"><span class="badge" style="background:${r.card.color}">${esc(r.card.name)}</span>${i===0?' 🏆 '+L('最抵','BEST'):''}
+      <h3>${esc(label(r.o))} · ${esc(merchant(r.o))}</h3>
+      <div class="meta">${esc(title(r.o))} · ${L('至','Until')} ${esc(r.o.expiry)}</div>
+      ${otherCaveats.length?`<div class="calcCaveat">⚠ ${esc(otherCaveats.join(' · '))}</div>`:''}
+      ${r.o.sourceUrl?`<div><a href="${esc(r.o.sourceUrl)}" target="_blank" rel="noopener">${L('了解更多','Learn more')}</a></div>`:''}</div>
+      </div></div>`;}).join('');
     if(isGuest())h+=`<p class="note">${L('例子','Example')}</p>`;
   }else if(tab==='welcome'){
     if(isGuest())h+=guestGate('welcome');
