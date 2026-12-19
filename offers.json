@@ -376,7 +376,7 @@
   {
    "id": "hsbc-red-online",
    "title": "滙豐 Red 信用卡網購回贈",
-   "merchant": "網上購物",
+   "merchant": "網上購物（包括Amazon）",
    "category": "Online",
    "eligibleCardIds": [
     "hsbc-red"
@@ -384,13 +384,13 @@
    "discountLabel": "網購4%獎賞錢回贈",
    "valueScore": 4,
    "expiry": "2027-02-28",
-   "terms": "2027年2月28日或之前經網上申請滙豐Red信用卡，網上購物享高達4%獎賞錢回贈，簽賬獎賞無需登記。",
+   "terms": "網上購物（包括Amazon等網上商戶）每月首HK$10,000簽賬享4%「獎賞錢」回贈，其後0.4%，每月回贈上限$400「獎賞錢」，簽賬獎賞無需登記；外幣簽賬另收外幣交易費。",
    "sourceUrl": "https://www.hsbc.com.hk/credit-cards/products/red/",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-20",
    "district": "Online",
    "distanceKm": 0,
    "enTitle": "HSBC Red Credit Card Online Shopping Rebate",
-   "enTerms": "Apply for the HSBC Red Credit Card online by 28 February 2027 and enjoy up to 4% RewardCash rebate on online shopping, with no registration required for the spending rewards.",
+   "enTerms": "Earn 4% RewardCash on the first HK$10,000 of online shopping each month (including online merchants such as Amazon), then 0.4%, capped at $400 RewardCash per month, with no registration required for spending rewards; foreign-currency transactions incur an FX fee.",
    "enDiscountLabel": "4% RewardCash on online shopping",
    "overseasUsable": false
   },
@@ -478,14 +478,14 @@
    ],
    "expiry": "2026-12-31",
    "id": "hangseng-mmpower-online-8",
-   "lastVerified": "2026-12-17",
-   "merchant": "指定網上商戶",
+   "lastVerified": "2026-12-20",
+   "merchant": "Amazon、淘寶、GU、lululemon、Uniqlo等指定商戶",
    "sourceUrl": "https://www.hangseng.com/zh-hk/personal/cards/products/mmpower-card/",
-   "terms": "須先登記恒生MMPOWER +FUN Dollars獎賞計劃，並每月累積合資格零售簽賬滿HK$3,000（全日制大學／大專學生豁免此門檻）。網上服飾、網上娛樂及指定商戶高達8%回贈，其他網購高達5%，每月額外回贈上限$500 +FUN Dollars。",
+   "terms": "須先登記恒生MMPOWER +FUN Dollars獎賞計劃，並每月累積合資格零售簽賬滿HK$3,000（全日制大學／大專學生豁免此門檻）。於Amazon、淘寶、GU、lululemon、Uniqlo等指定商戶及網上服飾、網上娛樂簽賬享高達8% +FUN Dollars回贈（已包括0.4%基本回贈），其他網購高達5%，外幣簽賬高達4%，每月額外回贈上限$500 +FUN Dollars。",
    "title": "網上服飾、網上娛樂及指定商戶簽賬享高達8% +FUN Dollars",
    "valueScore": 8,
    "enTitle": "Up to 8% +FUN Dollars on Online Fashion, Online Entertainment and Designated Merchants",
-   "enTerms": "You must first register for the Hang Seng MMPOWER +FUN Dollars rewards programme and accumulate HK$3,000 in eligible retail spending per month (full-time university/college students are exempt from this threshold). Online fashion, online entertainment and designated merchants earn up to 8% back, other online shopping up to 5%, with a monthly extra rebate cap of $500 +FUN Dollars.",
+   "enTerms": "You must first register for the Hang Seng MMPOWER +FUN Dollars rewards programme and accumulate HK$3,000 in eligible retail spending per month (full-time university/college students are exempt). Earn up to 8% +FUN Dollars (including 0.4% base) at designated merchants including Amazon, Taobao, GU, lululemon and Uniqlo, plus online fashion and entertainment; up to 5% on other online shopping and 4% on foreign-currency spending, with a monthly extra rebate cap of $500 +FUN Dollars.",
    "enDiscountLabel": "Up to 8% rebate",
    "overseasUsable": false,
    "registrationRequired": true
@@ -17664,14 +17664,14 @@
    ],
    "expiry": "2026-12-31",
    "id": "amex-explorer-designated-merchants-8x",
-   "lastVerified": "2026-12-10",
-   "merchant": "指定商戶（包括百佳、惠康、Market Place、一田、AEON、屈臣氏等）",
+   "lastVerified": "2026-12-20",
+   "merchant": "指定商戶（包括Amazon.com、百佳、惠康、Market Place、一田、AEON、屈臣氏等）",
    "sourceUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/shopping/5x-offer/",
-   "terms": "須分別登記「指定商戶5X優惠」及「本地簽賬賞計劃」後以港幣簽賬，基本3分加額外5分合共高達8分，以Pay with Points計約2.7%回贈。5X額外分每曆季上限為首HK$45,000簽賬，本地簽賬賞額外分上限為每曆季首HK$15,000，指定商戶名單會不時更新。",
+   "terms": "須分別登記「指定商戶5X優惠」及「本地簽賬賞計劃」後以港幣直接向指定商戶簽賬（指定商戶包括Amazon.com），基本3分加額外5分合共高達8分，以Pay with Points計約2.7%回贈。5X額外分每曆季上限為首HK$45,000簽賬，本地簽賬賞額外分上限為每曆季首HK$15,000，指定商戶名單會不時更新；經第三方電子錢包付款一般不計（Apple Pay／Google Pay／Samsung Pay除外）。",
    "title": "美國運通Explorer信用卡指定商戶5X優惠，連同本地簽賬賞高達8分（低至HK$2.25=1里）",
    "valueScore": 2.7,
    "enTitle": "American Express Explorer Card: up to 8 points per HK$1 at designated merchants (as low as HK$2.25 = 1 mile)",
-   "enTerms": "Register separately for the \"Designated Merchants 5X Offer\" and the \"Local Spend Rewards Programme\", then spend in Hong Kong dollars to earn 3 base points plus 5 extra points, up to 8 points in total — about 2.7% back when calculated with Pay with Points. The 5X extra points are capped at the first HK$45,000 of spending per calendar quarter and the local spend rewards extra points at the first HK$15,000 per quarter, and the designated merchant list is updated from time to time.",
+   "enTerms": "Register separately for the \"Designated Merchants 5X Offer\" and the \"Local Spend Rewards Programme\", then spend in Hong Kong dollars directly with designated merchants (including Amazon.com) to earn 3 base points plus 5 extra points, up to 8 points in total — about 2.7% back with Pay with Points. The 5X extra points are capped at the first HK$45,000 per calendar quarter and local spend extra points at the first HK$15,000 per quarter; the merchant list changes from time to time, and third-party e-wallet payments generally do not count (except Apple Pay/Google Pay/Samsung Pay).",
    "locations": [
     {
      "name": "堅道",
@@ -22267,7 +22267,10 @@
    "enDiscountLabel": "Up to 8 points/HK$1 (from HK$2.25 = 1 mile)",
    "overseasUsable": false,
    "registrationRequired": true,
-   "registrationUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/shopping/5x-offer/"
+   "registrationUrl": "https://www.americanexpress.com/zh-hk/benefits/offers/shopping/5x-offer/",
+   "trapFlags": [
+    "ewallet_excluded"
+   ]
   },
   {
    "category": "Groceries",
@@ -37401,6 +37404,34 @@
    "enTerms": "No registration required; monthly eligible spending per statement cycle must reach HK$4,000, otherwise no cashback is earned that month. The 5% rate includes base cashback, and spending eligible for extra cashback at designated merchants is capped at HK$5,000 per cycle. Promotion runs until 3 January 2027.",
    "enDiscountLabel": "Up to 5% cashback",
    "overseasUsable": false
+  },
+  {
+   "id": "ocbc-amazon-designated-platforms-6pct-2026",
+   "title": "華僑銀行信用卡指定網購平台（包括Amazon）高達6%額外現金回贈",
+   "merchant": "Amazon、淘寶、天貓、京東等指定網購平台",
+   "category": "Online",
+   "eligibleCardIds": [
+    "ocbc-world",
+    "ocbc-visa-platinum",
+    "ocbc-unionpay-platinum"
+   ],
+   "discountLabel": "高達6%額外現金回贈",
+   "valueScore": 6,
+   "expiry": "2026-12-31",
+   "terms": "即日起至2026年12月31日，憑華僑銀行World萬事達卡、Visa白金卡或銀聯白金卡每月累積合資格零售簽賬滿HK$5,000，當月於Amazon、Foodpanda、Keeta、Klook、KKday、淘寶、天貓、拼多多、京東、美團或大眾點評簽賬，新卡持卡人首3個月享6%額外現金回贈、其後5%，現有卡持卡人享5%，每月最高回贈HK$500。電子錢包增值、繳費、分期等不計入合資格簽賬。",
+   "sourceUrl": "https://www.ocbc.com.hk/personal-banking/zh/campaign/sem-promotion",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "OCBC Credit Cards: up to 6% extra cash rebate at designated online platforms including Amazon",
+   "enTerms": "Until 31 December 2026, with an OCBC World Mastercard, Visa Platinum or UnionPay Platinum card, accumulate HK$5,000 in eligible retail spending each month to earn extra cash rebate that month at Amazon, Foodpanda, Keeta, Klook, KKday, Taobao, Tmall, Pinduoduo, JD, Meituan or Dianping: 6% for new cardholders in their first 3 months, then 5%; existing cardholders earn 5%, capped at HK$500 per month. E-wallet top-ups, bill payments and instalments do not count as eligible spending.",
+   "enDiscountLabel": "Up to 6% extra cash rebate",
+   "overseasUsable": false,
+   "trapFlags": [
+    "ewallet_excluded",
+    "bill_payment_excluded",
+    "instalment_excluded"
+   ]
   }
  ]
 }
