@@ -82,7 +82,7 @@ footer{text-align:center;padding:24px;font-size:14px}
 .calcBest{border:2px solid #d97706}
 .calcVal{text-align:right;min-width:0;line-height:1.45;flex:1}.calcVal b{display:block;line-height:1.35}
 .calcVal b{color:#b45309;font-size:17px}
-.calcCaveat{color:#b45309;font-size:13px}
+.calcCaveat{color:#b45309;font-size:13px}.trapBadge{display:inline-block;border:1px solid #d97706;background:#fff4e5;color:#92400e;border-radius:999px;padding:3px 8px;font-size:11px;font-weight:800;margin:2px 4px 2px 0}.welcomeNoLink{color:#92400e;font-weight:700}.calcName{font-weight:800;line-height:1.35}
 input[type=number],input[type=text]{width:100%;padding:12px;border:1px solid #d5dbe3;border-radius:10px;font-size:16px;margin:6px 0}
 .guestGate{background:#fff;border:1px solid #d5dbe3;border-radius:14px;padding:20px;margin:16px 0;text-align:center}
 .guestGate h3{margin:4px 0}.guestGate ul{text-align:left;margin:10px auto 0;max-width:420px;padding-left:22px;color:#5d6d7e;line-height:1.55}.guestGate .gateIntro{margin:10px 0 0;color:#5d6d7e;font-weight:700}
@@ -109,7 +109,7 @@ const CARDS=[{"id": "hsbc-red", "bank": "滙豐 HSBC", "name": "滙豐 Red 信�
 const CARD_BY_ID={}; CARDS.forEach(c=>CARD_BY_ID[c.id]=c);
 const NETWORKS={'hsbc-red':'Mastercard','hsbc-everymile':'Visa','hsbc-visa-signature':'Visa','hsbc-pulse':'銀聯','hsbc-platinum':'Visa','citi-cash-back':'Mastercard','citi-premiermiles':'Mastercard','citi-prestige':'Mastercard','sc-simply-cash':'Visa','sc-cathay-mastercard':'Mastercard','sc-smart':'Mastercard','mox-cashback':'Mastercard','mox-asia-miles':'Mastercard','hangseng-mmpower':'Mastercard','hangseng-travel-plus':'Visa','hangseng-enjoy':'Visa','boc-cheers':'Visa','boc-chill':'Mastercard','boc-sogo':'Visa','dbs-eminent':'Visa','dbs-black':'Mastercard','earnmore':'銀聯','wewa':'銀聯','amex-platinum':'Amex','amex-explorer':'Amex','welab':'Mastercard','sim-world':'Mastercard','dahsing-one':'Mastercard','bea-goal':'Visa','hsbc-premier':'Mastercard','hsbc-unionpay-dual':'銀聯','hsbc-visa-gold':'Visa','hangseng-prestige':'Mastercard','hangseng-platinum':'銀聯','hangseng-rmb':'銀聯','hangseng-muji':'Visa','boc-bliss':'Visa','boc-go-diamond':'銀聯','boc-go-platinum':'銀聯','boc-taobao':'Mastercard','boc-world':'Mastercard','bea-world':'Mastercard','bea-unionpay-diamond':'銀聯','bea-jcb':'JCB','bea-aia':'Mastercard','dbs-vantage':'Visa','dbs-compass':'Visa','dbs-live-fresh':'Mastercard','sc-apoint':'Visa','sc-visa-infinite':'Visa','sc-priority':'Visa','citi-rewards-mc':'Mastercard','citi-rewards-unionpay':'銀聯','citi-octopus':'Mastercard','citi-hktvmall':'Mastercard','citi-the-club':'Mastercard','citi-plus':'Mastercard','amex-platinum-credit':'Amex','amex-essential':'Amex','amex-blue-cash':'Amex','amex-gold-credit':'Amex','amex-credit':'Amex','amex-gold-charge':'Amex','dahsing-vip-infinite':'Visa','dahsing-myauto':'Visa','dahsing-hello-kitty':'Visa','dahsing-ba':'Visa','dahsing-ana':'Mastercard','dahsing-united':'Mastercard','dahsing-distinction':'Visa','icbc-horoscope':'Visa','icbc-visa-signature':'Visa','icbc-sup':'Visa','icbc-gba':'Mastercard','icbc-virtual':'銀聯','icbc-chimelong':'Visa','ccb-eye':'Visa','ccb-travo':'Mastercard','ccb-unionpay-dual':'銀聯','ccb-visa-infinite':'Visa','ccb-aia':'Mastercard','ccb-platinum':'Visa','ccb-octopus-unionpay':'銀聯','bocom-gba-diamond':'銀聯','bocom-go-goal':'Visa','bocom-fwd-unionpay':'銀聯','bocom-yan-chai':'銀聯','fubon-in-shopback':'Visa','fubon-visa-platinum':'Visa','fubon-yata':'Visa','chonghing-unionpay-diamond':'銀聯','chonghing-visa-platinum':'Visa','chonghing-mc-platinum':'Mastercard','chonghing-titanium':'Mastercard','shacom-world':'Mastercard','shacom-mc-platinum':'Mastercard','shacom-visa-platinum':'Visa','shacom-unionpay-diamond':'銀聯','cmbwl-world':'Mastercard','cmbwl-unionpay-platinum':'銀聯','cmbwl-xcite':'Visa','cmbwl-platinum':'Visa','cncbi-jewel-elite':'Mastercard','cncbi-jewel':'Mastercard','cncbi-gba':'銀聯','cncbi-jd':'Mastercard','cncbi-hka':'Mastercard','cncbi-motion':'Mastercard','cncbi-dch':'Mastercard','ocbc-world':'Mastercard','ocbc-visa-platinum':'Visa','ocbc-unionpay-platinum':'銀聯','ocbc-premier-voyage':'Mastercard','sim-credit':'Mastercard'};
 function cardFg(hex){const n=parseInt((hex||'#3b6fd4').slice(1),16);return ((n>>16)*0.299+((n>>8)&255)*0.587+(n&255)*0.114)>150?'#1c2430':'#fff';}
-function cardFace(c,tick,counts){const typeLabel=CARD_TYPES[c.type]?L(CARD_TYPES[c.type][0],CARD_TYPES[c.type][1]):L('自訂卡','Custom card');const n=counts?(counts[c.id]||0):0;const countLabel=counts?'<div><span class="offerCount">'+(n>0?L('有 '+n+' 個優惠',n===1?'1 offer':n+' offers'):L('暫未有優惠','No offers yet'))+'</span></div>':'';return '<span class="shine"></span>'+(tick?'<span class="tick">✓</span>':'')+'<span class="wave">)))</span><div class="bank">'+esc(c.bank)+'</div><div class="name">'+esc(c.name)+'</div><span class="chip"></span><div class="cardfoot"><span class="dots">•••• 8888</span><span class="bank">'+typeLabel+'</span><span class="network">'+esc(NETWORKS[c.id]||c.network||'')+'</span></div>'+countLabel;}
+function cardFace(c,tick,counts){const typeLabel=CARD_TYPES[c.type]?L(CARD_TYPES[c.type][0],CARD_TYPES[c.type][1]):L('自訂卡','Custom card');const n=counts?(counts[c.id]||0):0;const countLabel=counts?'<div><span class="offerCount">'+(n>0?L('有 '+n+' 個優惠',n===1?'1 offer':n+' offers'):L('暫未有優惠','No offers yet'))+'</span></div>':'';return '<span class="shine"></span>'+(tick?'<span class="tick">✓</span>':'')+'<span class="wave">)))</span><div class="bank">'+esc(c.bank)+'</div><div class="name">'+esc(c.name)+'</div><span class="chip"></span><div class="cardfoot"><span class="bank">'+typeLabel+'</span><span class="network">'+esc(NETWORKS[c.id]||c.network||'')+'</span></div>'+countLabel;}
 const TABS=[
  {id:'offers',zh:'優惠',en:'Offers',color:'#0e7c86'},
  {id:'calc',zh:'優惠計算',en:'Calculator',color:'#d97706'},
@@ -157,6 +157,10 @@ function nearest(o){
   pts.forEach(p=>{const d=distKm(pos.lat,pos.lng,p.lat,p.lng);if(!best||d<best.d)best={name:p.name,d};});
   return best;
 }
+const TRAP_LABELS={ewallet_excluded:['電子錢包唔計','E-wallets excluded'],ewallet_capped:['電子錢包有上限','E-wallet cap'],mobile_pay_excluded:['流動支付唔計','Mobile pay excluded'],physical_card_only:['要用實體卡','Physical card only'],mobile_pay_only:['要用流動支付','Mobile pay only'],in_store_only:['只限門市','In-store only'],online_excluded:['網上交易唔計','Online excluded'],octopus_topup_excluded:['八達通增值唔計','Octopus top-up excluded'],instalment_excluded:['分期唔計','Instalments excluded'],autopay_excluded:['自動轉賬唔計','Autopay excluded'],balance_transfer_excluded:['結餘轉戶唔計','Balance transfer excluded'],cash_advance_excluded:['現金透支唔計','Cash advance excluded'],bill_payment_excluded:['繳費唔計','Bill payment excluded'],topup_excluded:['增值唔計','Top-ups excluded']};
+const TRAP_RULES=[['ewallet_capped',/電子錢包[^。；]{0,20}只計首|e-?wallet[^.]{0,30}only the first/i],['ewallet_excluded',/(電子錢包|支付寶|微信支付|AlipayHK?|WeChat Pay HK|BoC Pay\+?)[^。；]{0,35}(不計|不適用|不合資格|除外|唔計)|不包括[^。；]{0,25}(電子錢包|Alipay|WeChat)|不計\s*Alipay|e-?wallets?[^.]{0,50}exclud|exclud[^.]{0,50}e-?wallets?/i],['mobile_pay_excluded',/(流動支付|Apple Pay|Google Pay|Samsung Pay)[^。；]{0,30}(不適用|不計|唔計)|不適用於[^。；]{0,30}(流動支付|Apple Pay|Google Pay)|mobile payment[^.]{0,40}exclud/i],['physical_card_only',/以實體卡|出示[^。；]{0,25}卡並以該卡|physical card only/i],['mobile_pay_only',/(只限|須經|須以)[^。；]{0,35}(Apple Pay|Google Pay|Samsung Pay|流動支付)(?![^。；]{0,15}(不適用|不計))/i],['in_store_only',/只適用於[^。；]{0,25}實體分店|只限[^。；]{0,20}門市|以實體卡於[^。；]{0,20}門市|in-store only/i],['online_excluded',/(網店|網上交易|網上購物)[^。；]{0,25}(不適用|不計|唔計)|不適用於[^。；]{0,25}網店|online transactions?[^.]{0,40}exclud/i],['octopus_topup_excluded',/八達通(自動)?增值[^。；]{0,25}(不計|除外|唔計)|八達通增值、[^。；]{0,20}除外|Octopus[^.]{0,40}exclud/i],['instalment_excluded',/分期[^。；]{0,25}(不計|不適用|唔計)|instalments?[^.]{0,40}exclud/i],['autopay_excluded',/(自動轉賬|自動繳費|autopay)[^。；.]{0,35}(不計|不適用|除外|exclud)|exclud[^.]{0,40}autopay/i],['balance_transfer_excluded',/(結餘轉戶|balance transfer)[^。；.]{0,35}(不計|不適用|除外|exclud)|exclud[^.]{0,40}balance transfer/i],['cash_advance_excluded',/(現金透支|提取現金|cash advance|Cash Before)[^。；.]{0,35}(不計|不適用|除外|exclud)|exclud[^.]{0,40}cash advance/i],['bill_payment_excluded',/(網上繳費|繳費及保費)[^。；]{0,25}(不計|唔計)|不包括[^。；]{0,30}網上繳費/i],['topup_excluded',/(轉賬及增值|增值交易)[^。；]{0,20}(不計|唔計)/i]];
+function trapFlags(o){const text=(o.terms||'')+' '+(o.enTerms||'');const f=new Set(o.trapFlags||[]);TRAP_RULES.forEach(([k,re])=>{if(re.test(text))f.add(k)});if(f.has('mobile_pay_excluded'))f.delete('mobile_pay_only');return [...f].filter(k=>TRAP_LABELS[k]);}
+function trapBadges(o){return trapFlags(o).map(k=>'<span class="trapBadge">⚠ '+esc(L(TRAP_LABELS[k][0],TRAP_LABELS[k][1]))+'</span>').join('');}
 function needsReg(o){if(typeof o.registrationRequired==='boolean')return o.registrationRequired;if(/無需登記|毋須登記|毋須預先登記|no registration/i.test(o.terms||''))return false;return /登記|register/i.test(o.terms||'');}
 function offerCard(o,extra,ownership){
   const elig=(o.eligibleCardIds||[]).slice(0,4).map(id=>CARD_BY_ID[id]).filter(Boolean)
@@ -168,13 +172,13 @@ function offerCard(o,extra,ownership){
   const own=ownership==='held'?`<span class="badge heldBadge">${L('✓我有呢張卡','✓ I have this card')}</span>`:ownership==='notHeld'?`<span class="badge notHeldBadge">${L('未持有','Card not held')}</span>`:'';
   return `<div class="card${ownership==='held'?' heldOffer':ownership==='notHeld'?' notHeldOffer':''}">
     <button class="saveBtn ${saved.has(o.id)?'on':''}" data-save="${esc(o.id)}" title="${L('儲存','Save')}">${saved.has(o.id)?'★':'☆'}</button>
-    <span class="badge">${esc(label(o))}</span>${own}${cw}${reg}
+    <span class="badge">${esc(label(o))}</span>${own}${cw}${reg}${trapBadges(o)}
     <h3>${esc(title(o))}</h3>
     <div class="meta">${esc(merchant(o))} · ${L('至','Until')} ${esc(o.expiry)}${extra||''}</div>
     <p>${esc(terms(o))}</p>
     <div class="elig">${elig}${more}</div>
     ${regBtn}
-    ${o.welcome&&o.applyUrl?`<p><a class="regBtn" style="background:#e4572e" href="${esc(o.applyUrl)}" target="_blank" rel="noopener">${L('去發卡機構官網申請','Apply on issuer official site')}</a></p><p class="note">${L('所有連結只去發卡機構官網。申請前請先查閱銀行條款。','All links go to the issuer official site only. Always check the bank terms before applying.')}</p>`:''}
+    ${o.welcome&&o.applyUrl?`<p><a class="regBtn" style="background:#e4572e" href="${esc(o.applyUrl)}" target="_blank" rel="noopener">${L('去發卡機構官網申請','Apply on issuer official site')}</a></p><p class="note">${L('所有連結只去發卡機構官網。申請前請先查閱銀行條款。','All links go to the issuer official site only. Always check the bank terms before applying.')}</p>`:(o.welcome?`<p class="welcomeNoLink">⚠ ${L('指定渠道申請（冇官方申請連結）','Apply via designated channel (no official apply link)')}</p>`:'')}
     ${o.sourceUrl?`<p><a href="${esc(o.sourceUrl)}" target="_blank" rel="noopener">${L('了解更多','Learn more')}</a></p>`:''}
   </div>`;
 }
@@ -350,13 +354,15 @@ function render(){
       const otherCaveats=[...new Set(r.est.caveats)].filter(c=>c!=='cap'&&c!=='有上限／名額');
       return `<div class="card ${i===0?'calcBest':''}"><div class="calcRow">
       <div class="calcTop"><div class="calcRank">${i+1}</div><div class="calcMini" style="background:${esc(r.card.color||'#0e7c86')}"><span class="b">${esc(r.card.bank||'')}</span><span class="chip2"></span><span class="n">${esc(r.card.network||'')}</span></div>
-      <div class="calcVal"><b>${calcMilesText(r)}${L('估計值','Est. value')} HK$${r.est.value.toFixed(r.est.value>=100?0:1)}</b>
+      <div class="calcVal"><div class="calcName">${esc(r.card.name)}${i===0?' 🏆 '+L('最抵','BEST'):''}</div><b>${calcMilesText(r)}${L('估計值','Est. value')} HK$${r.est.value.toFixed(r.est.value>=100?0:1)}</b>
       <div>${(r.est.value/amount*100).toFixed(1)}% ${L('實際回贈率','effective')}</div>
-      ${capText?`<div class="calcCap">⚠ ${esc(capText)}</div>`:''}
-      <div class="meta">${esc(r.est.how)}</div></div></div>
-      <div class="calcMain"><span class="badge" style="background:${r.card.color}">${esc(r.card.name)}</span>${i===0?' 🏆 '+L('最抵','BEST'):''}
+      </div></div>
+      <div class="calcMain">
       <h3>${esc(label(r.o))} · ${esc(merchant(r.o))}</h3>
       <div class="meta">${esc(title(r.o))} · ${L('至','Until')} ${esc(r.o.expiry)}</div>
+      <div class="meta">${esc(r.est.how)}</div>
+      ${capText?`<div class="calcCap">⚠ ${esc(capText)}</div>`:''}
+      <div>${trapBadges(r.o)}</div>
       ${otherCaveats.length?`<div class="calcCaveat">⚠ ${esc(otherCaveats.join(' · '))}</div>`:''}
       ${r.o.sourceUrl?`<div><a href="${esc(r.o.sourceUrl)}" target="_blank" rel="noopener">${L('了解更多','Learn more')}</a></div>`:''}</div>
       </div></div>`;}).join('');
