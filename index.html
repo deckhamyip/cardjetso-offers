@@ -79,6 +79,35 @@ footer{text-align:center;padding:24px;font-size:14px}
 .calcMini .b{position:absolute;left:6px;top:4px;right:16px;font-size:7px;font-weight:800;white-space:nowrap;overflow:hidden}
 .calcMini .chip2{position:absolute;left:6px;top:16px;width:15px;height:11px;border-radius:2px;background:#f2c94c}
 .calcMini .n{position:absolute;right:5px;bottom:3px;font-size:7px;font-weight:900;font-style:italic}
+/* approved card layout: bank+name top-left, centre motif, network symbol bottom-right */
+.creditcard .motif{position:absolute;right:18px;top:44px;width:64px;height:50px;pointer-events:none}
+.creditcard .name{padding-right:76px}
+.creditcard .bank{padding-right:40px}
+.netMark{display:inline-flex;align-items:center;gap:3px;font-weight:900}
+.netMark .mc{position:relative;width:34px;height:20px;display:inline-block}
+.netMark .mc i{position:absolute;top:0;width:20px;height:20px;border-radius:50%}
+.netMark .mc i:first-child{left:0;background:rgba(235,0,27,.92)}
+.netMark .mc i:last-child{right:0;background:rgba(247,158,27,.88)}
+.netMark .visa{font-style:italic;font-size:17px;letter-spacing:.04em}
+.netMark .up{display:inline-flex;gap:2px}
+.netMark .up i{width:6px;height:15px;transform:skewX(-18deg);border-radius:1px;display:block}
+.netMark .amex{background:#2e77bc;color:#fff;border-radius:3px;padding:2px 5px;font-size:11px;letter-spacing:.05em}
+.netMark .jcb{display:inline-flex;border-radius:3px;overflow:hidden}
+.netMark .jcb i{color:#fff;font-style:normal;font-size:11px;padding:2px 3px}
+.calcMini .s{position:absolute;left:5px;top:11px;width:46px;font-size:6px;font-weight:700;white-space:nowrap;overflow:hidden;opacity:.88}
+.calcMini .b{left:5px;top:3px;right:auto;width:46px;font-size:6.5px}
+.calcMini .chip2{left:5px;top:21px;width:14px;height:10px}
+.calcMini .motif{position:absolute;right:24px;top:18px;width:26px;height:20px;transform:scale(.82)}
+.calcMini .wave2{position:absolute;right:5px;top:2px;font-size:7.5px;font-weight:900;opacity:.88}
+.calcMini .netMark{position:absolute;right:5px;bottom:3px}
+.calcMini .netMark .mc{width:19px;height:11px}
+.calcMini .netMark .mc i{width:11px;height:11px}
+.calcMini .netMark .visa{font-size:8.5px}
+.calcMini .netMark .up i{width:3.4px;height:8px}
+.calcMini .netMark .upl{font-size:6.5px}
+.calcMini .netMark .amex{font-size:5.5px;padding:1px 2.5px}
+.calcMini .netMark .jcb i{font-size:5.5px;padding:1px 1.6px}
+
 .calcMain{min-width:0;overflow-wrap:break-word}
 .calcMain h3{margin:4px 0;line-height:1.35}
 .calcCap{color:#b45309;font-size:12px;font-weight:700;line-height:1.4}
@@ -113,7 +142,63 @@ const CARDS=[{"id": "hsbc-red", "bank": "滙豐 HSBC", "name": "滙豐 Red 信�
 const CARD_BY_ID={}; CARDS.forEach(c=>CARD_BY_ID[c.id]=c);
 const NETWORKS={'hsbc-red':'Mastercard','hsbc-everymile':'Visa','hsbc-visa-signature':'Visa','hsbc-pulse':'銀聯','hsbc-platinum':'Visa','citi-cash-back':'Mastercard','citi-premiermiles':'Mastercard','citi-prestige':'Mastercard','sc-simply-cash':'Visa','sc-cathay-mastercard':'Mastercard','sc-smart':'Mastercard','mox-cashback':'Mastercard','mox-asia-miles':'Mastercard','hangseng-mmpower':'Mastercard','hangseng-travel-plus':'Visa','hangseng-enjoy':'Visa','boc-cheers':'Visa','boc-chill':'Mastercard','boc-sogo':'Visa','dbs-eminent':'Visa','dbs-black':'Mastercard','earnmore':'銀聯','wewa':'銀聯','amex-platinum':'Amex','amex-explorer':'Amex','welab':'Mastercard','sim-world':'Mastercard','dahsing-one':'Mastercard','bea-goal':'Visa','hsbc-premier':'Mastercard','hsbc-unionpay-dual':'銀聯','hsbc-visa-gold':'Visa','hangseng-prestige':'Mastercard','hangseng-platinum':'銀聯','hangseng-rmb':'銀聯','hangseng-muji':'Visa','boc-bliss':'Visa','boc-go-diamond':'銀聯','boc-go-platinum':'銀聯','boc-taobao':'Mastercard','boc-world':'Mastercard','bea-world':'Mastercard','bea-unionpay-diamond':'銀聯','bea-jcb':'JCB','bea-aia':'Mastercard','dbs-vantage':'Visa','dbs-compass':'Visa','dbs-live-fresh':'Mastercard','sc-apoint':'Visa','sc-visa-infinite':'Visa','sc-priority':'Visa','citi-rewards-mc':'Mastercard','citi-rewards-unionpay':'銀聯','citi-octopus':'Mastercard','citi-hktvmall':'Mastercard','citi-the-club':'Mastercard','citi-plus':'Mastercard','amex-platinum-credit':'Amex','amex-essential':'Amex','amex-blue-cash':'Amex','amex-gold-credit':'Amex','amex-credit':'Amex','amex-gold-charge':'Amex','dahsing-vip-infinite':'Visa','dahsing-myauto':'Visa','dahsing-hello-kitty':'Visa','dahsing-ba':'Visa','dahsing-ana':'Mastercard','dahsing-united':'Mastercard','dahsing-distinction':'Visa','icbc-horoscope':'Visa','icbc-visa-signature':'Visa','icbc-sup':'Visa','icbc-gba':'Mastercard','icbc-virtual':'銀聯','icbc-chimelong':'Visa','ccb-eye':'Visa','ccb-travo':'Mastercard','ccb-unionpay-dual':'銀聯','ccb-visa-infinite':'Visa','ccb-aia':'Mastercard','ccb-platinum':'Visa','ccb-octopus-unionpay':'銀聯','bocom-gba-diamond':'銀聯','bocom-go-goal':'Visa','bocom-fwd-unionpay':'銀聯','bocom-yan-chai':'銀聯','fubon-in-shopback':'Visa','fubon-visa-platinum':'Visa','fubon-yata':'Visa','chonghing-unionpay-diamond':'銀聯','chonghing-visa-platinum':'Visa','chonghing-mc-platinum':'Mastercard','chonghing-titanium':'Mastercard','shacom-world':'Mastercard','shacom-mc-platinum':'Mastercard','shacom-visa-platinum':'Visa','shacom-unionpay-diamond':'銀聯','cmbwl-world':'Mastercard','cmbwl-unionpay-platinum':'銀聯','cmbwl-xcite':'Visa','cmbwl-platinum':'Visa','cncbi-jewel-elite':'Mastercard','cncbi-jewel':'Mastercard','cncbi-gba':'銀聯','cncbi-jd':'Mastercard','cncbi-hka':'Mastercard','cncbi-motion':'Mastercard','cncbi-dch':'Mastercard','ocbc-world':'Mastercard','ocbc-visa-platinum':'Visa','ocbc-unionpay-platinum':'銀聯','ocbc-premier-voyage':'Mastercard','sim-credit':'Mastercard'};
 function cardFg(hex){const n=parseInt((hex||'#3b6fd4').slice(1),16);return ((n>>16)*0.299+((n>>8)&255)*0.587+(n&255)*0.114)>150?'#1c2430':'#fff';}
-function cardFace(c,tick,counts){const typeLabel=CARD_TYPES[c.type]?L(CARD_TYPES[c.type][0],CARD_TYPES[c.type][1]):L('自訂卡','Custom card');const n=counts?(counts[c.id]||0):0;const countLabel=counts?'<div><span class="offerCount">'+(n>0?L('有 '+n+' 個優惠',n===1?'1 offer':n+' offers'):L('暫未有優惠','No offers yet'))+'</span></div>':'';return '<span class="shine"></span>'+(tick?'<span class="tick">✓</span>':'')+'<span class="wave">)))</span><div class="bank">'+esc(c.bank)+'</div><div class="name">'+esc(c.name)+'</div><span class="chip"></span><div class="cardfoot"><span class="bank">'+typeLabel+'</span><span class="network">'+esc(NETWORKS[c.id]||c.network||'')+'</span></div>'+countLabel;}
+
+const CARD_BANK_PREFIXES=['滙豐','恒生','中銀香港','中銀','渣打','花旗','星展','大新','東亞銀行','東亞','工銀亞洲','工銀','建行（亞洲）','建行','交通銀行','交銀','富邦','創興','上海商業銀行','上海商業','招商永隆','信銀國際','華僑銀行','美國運通','安信','Citi','DBS','OCBC','BEA','Mox','WeLab','sim'];
+function shortCardName(name){if(!name)return'';let n=name.trim();const paren=n.match(/（([^）]+)）|「([^」]+)」/);
+for(const p of CARD_BANK_PREFIXES){if(n.startsWith(p)){n=n.slice(p.length).trim();break;}}
+n=n.replace(/\s*(World\s*)?(Mastercard|萬事達卡|萬事達)\s*/g,' ');
+n=n.replace(/\s*(銀聯雙幣鑽石|銀聯雙幣白金|銀聯雙幣|銀聯鑽石|銀聯白金|銀聯)\s*/g,' ');
+if(/\S+\s+Visa (Signature|Infinite)/.test(n))n=n.replace(/\s+Visa (Signature|Infinite)\s*(卡)?$/,'');
+else n=n.replace(/\s*Visa\s*(白金)?\s*(卡)?\s*$/,'');
+n=n.replace(/\s*(信用卡|信用金卡|白金信用卡|白金卡|金卡|卡|Card)\s*$/,'');
+n=n.replace(/\s+/g,' ').trim().replace(/^[·\-「]+|[·\-」]+$/g,'');
+if(!n||n==='信用卡'||n==='信用'){if(name.includes('Visa Signature'))return'Visa Signature';if(name.includes('Visa Infinite'))return'Visa Infinite';if(name.includes('白金'))return'白金';if(name.includes('金卡'))return'金卡';if(name.includes('銀聯'))return name.includes('雙幣')?'銀聯雙幣':'銀聯';if(name.includes('World'))return'World';if(name.startsWith('sim'))return'Credit';if(name.includes('美國運通'))return'經典';return name;}
+if(paren&&n.length>12&&(n.includes('（')||n.includes('「')))return paren[1]||paren[2]||n;
+if(n.startsWith('信用卡'))return paren?(paren[1]||paren[2]||n):n;
+if(n.startsWith('Debit'))return'Debit';
+if(n==='COMPASS VISA')return'COMPASS';
+if(n==='Visa')return'白金';if(n.includes('MileagePlus'))return'MileagePlus';
+return n;}
+
+function shortBankName(bank){const b=bank||'CardJetso';const map=[['HSBC','HSBC 滙豐'],['Citi','Citi 花旗'],['渣打','渣打 SC'],['Hang Seng','恒生'],['BOCOM','交銀 BOCOM'],['BOC','中銀 BOC'],['DBS','DBS 星展'],['EarnMORE','EarnMORE'],['WeWa','WeWa'],['Amex','Amex'],['WeLab','WeLab'],['Dah Sing','大新'],['BEA','東亞 BEA'],['ICBC','工銀 ICBC'],['CCB','建行 CCB'],['Fubon','富邦 Fubon'],['Chong Hing','創興'],['Shacom','上海商業'],['CMB','招商永隆'],['CNCBI','信銀 CNCBI'],['OCBC','OCBC']];
+for(const [k,label] of map)if(b.includes(k))return label;return b;}
+function motifKind(bank){const b=bank||'';
+if(b.includes('HSBC'))return'lion';if(b.includes('渣打'))return'leaf';if(b.includes('恒生'))return'hex';
+if(b.includes('Citi'))return'arc';if(b.includes('BOC')&&!b.includes('BOCOM'))return'coin';
+if(b.includes('DBS'))return'flower';if(b.includes('BEA'))return'peak';if(b.includes('大新'))return'sun';
+if(b.includes('ICBC')||b.includes('CCB'))return'nest';if(b.includes('BOCOM'))return'rings';
+if(b.includes('富邦'))return'leaf';if(b.includes('創興'))return'arch';if(b.includes('Shacom'))return'wave';
+if(b.includes('CMB'))return'flower';if(b.includes('CNCBI'))return'gem';if(b.includes('OCBC'))return'segment';
+if(b.includes('Mox'))return'spark';if(b==='sim')return'smile';if(b.includes('WeLab'))return'zigzag';
+if(b.includes('安信'))return'bolt';if(b.includes('Amex'))return'diamond';return'percent';}
+function motifSvg(bank,fg){const soft=fg==='#fff'||fg==='#ffffff'?'rgba(255,255,255,.55)':'rgba(28,36,48,.45)';const k=motifKind(bank);let inner='';
+if(k==='lion')inner='<rect x="5" y="2" width="16" height="16" rx="3" fill="none" stroke="'+fg+'" stroke-width="2" transform="rotate(45 13 10)"/><circle cx="13" cy="10" r="5" fill="'+fg+'"/><circle cx="11.2" cy="9" r=".9" fill="rgba(0,0,0,.55)"/><circle cx="14.8" cy="9" r=".9" fill="rgba(0,0,0,.55)"/><rect x="11.7" y="11.2" width="2.6" height="2.6" fill="rgba(0,0,0,.55)" transform="rotate(45 13 12.5)"/>';
+else if(k==='leaf')inner='<path d="M6 17C6 8 12 3 21 3c0 9-5 14-15 14z" fill="'+fg+'"/><path d="M9 15c0-6 4-9 9-9 0 6-3 9-9 9z" fill="'+soft+'"/>';
+else if(k==='hex')inner='<rect x="5" y="2" width="16" height="16" rx="2" fill="none" stroke="'+fg+'" stroke-width="2.4" transform="rotate(45 13 10)"/><rect x="10" y="7" width="6" height="6" fill="'+fg+'" transform="rotate(45 13 10)"/>';
+else if(k==='arc')inner='<path d="M4 15a10 10 0 0 1 18-6" fill="none" stroke="'+fg+'" stroke-width="3" stroke-linecap="round"/><circle cx="13" cy="13" r="3" fill="'+fg+'"/>';
+else if(k==='coin')inner='<circle cx="13" cy="10" r="8.5" fill="none" stroke="'+fg+'" stroke-width="2.6"/><rect x="10" y="7" width="6" height="6" fill="none" stroke="'+fg+'" stroke-width="2"/>';
+else if(k==='flower')inner='<circle cx="9" cy="6" r="4.5" fill="'+fg+'"/><circle cx="17" cy="6" r="4.5" fill="'+soft+'"/><circle cx="9" cy="14" r="4.5" fill="'+soft+'"/><circle cx="17" cy="14" r="4.5" fill="'+fg+'"/>';
+else if(k==='peak')inner='<path d="M2 18L10 5l6 9 3-4 5 8z" fill="'+fg+'"/><path d="M14 18l5-8 5 8z" fill="'+soft+'"/>';
+else if(k==='sun')inner='<circle cx="13" cy="10" r="5.5" fill="'+fg+'"/><g stroke="'+fg+'" stroke-width="1.8" stroke-linecap="round"><path d="M13 1v3M13 16v3M4 10h3M19 10h3M6.5 3.5l2 2M17.5 14.5l2 2M19.5 3.5l-2 2M8.5 14.5l-2 2"/></g>';
+else if(k==='nest')inner='<rect x="4" y="1.5" width="18" height="17" rx="2" fill="none" stroke="'+fg+'" stroke-width="2.2"/><rect x="8" y="5.5" width="10" height="9" fill="none" stroke="'+soft+'" stroke-width="2"/><rect x="11.5" y="8.5" width="3" height="3" fill="'+fg+'"/>';
+else if(k==='gem'||k==='diamond')inner='<path d="M13 1l8 9-8 9-8-9z" fill="none" stroke="'+fg+'" stroke-width="2.4"/><path d="M5 10h16" stroke="'+soft+'" stroke-width="1.8"/>';
+else if(k==='rings')inner='<circle cx="9" cy="10" r="6.5" fill="none" stroke="'+fg+'" stroke-width="2.6"/><circle cx="17" cy="10" r="6.5" fill="none" stroke="'+soft+'" stroke-width="2.6"/>';
+else if(k==='arch')inner='<path d="M5 19V10a8 8 0 0 1 16 0v9" fill="none" stroke="'+fg+'" stroke-width="2.6"/><rect x="11" y="10" width="4" height="9" fill="'+soft+'"/>';
+else if(k==='wave')inner='<g fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M2 5q5-4 11 0t11 0" stroke="'+fg+'"/><path d="M2 11q5-4 11 0t11 0" stroke="'+soft+'"/><path d="M2 17q5-4 11 0t11 0" stroke="'+fg+'"/></g>';
+else if(k==='segment')inner='<circle cx="13" cy="10" r="8" fill="none" stroke="'+fg+'" stroke-width="3" stroke-dasharray="38 13" transform="rotate(40 13 10)"/><circle cx="13" cy="10" r="3" fill="'+fg+'"/>';
+else if(k==='spark')inner='<path d="M13 0l2.5 7.5L23 10l-7.5 2.5L13 20l-2.5-7.5L3 10l7.5-2.5z" fill="'+fg+'"/>';
+else if(k==='smile')inner='<path d="M4 9a10 10 0 0 0 18 0" fill="none" stroke="'+fg+'" stroke-width="2.6" stroke-linecap="round"/><circle cx="9" cy="6" r="1.4" fill="'+fg+'"/><circle cx="17" cy="6" r="1.4" fill="'+fg+'"/>';
+else if(k==='zigzag')inner='<path d="M3 4l5 12 5-12 5 12 5-12" fill="none" stroke="'+fg+'" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>';
+else if(k==='bolt')inner='<path d="M15 0L7 12h5l-2 8 9-13h-5z" fill="'+fg+'"/>';
+else inner='<text x="13" y="16" text-anchor="middle" font-size="16" font-weight="900" fill="'+fg+'">%</text>';
+return '<svg class="motif" viewBox="0 0 26 20" aria-hidden="true">'+inner+'</svg>';}
+function networkMark(network){if(!network)return'';
+if(network==='Mastercard')return '<span class="netMark"><span class="mc"><i></i><i></i></span></span>';
+if(network==='銀聯')return '<span class="netMark"><span class="up"><i style="background:#e21836"></i><i style="background:#00447c"></i><i style="background:#007b84"></i></span><span class="upl">銀聯</span></span>';
+if(network==='Amex')return '<span class="netMark"><span class="amex">AMEX</span></span>';
+if(network==='JCB')return '<span class="netMark"><span class="jcb"><i style="background:#0b4ea2">J</i><i style="background:#d31145">C</i><i style="background:#009a44">B</i></span></span>';
+return '<span class="netMark"><span class="visa">VISA</span></span>';}
+function cardFace(c,tick,counts){const typeLabel=CARD_TYPES[c.type]?L(CARD_TYPES[c.type][0],CARD_TYPES[c.type][1]):L('自訂卡','Custom card');const n=counts?(counts[c.id]||0):0;const countLabel=counts?'<div><span class="offerCount">'+(n>0?L('有 '+n+' 個優惠',n===1?'1 offer':n+' offers'):L('暫未有優惠','No offers yet'))+'</span></div>':'';return '<span class="shine"></span>'+motifSvg(c.bank,cardFg(c.color))+(tick?'<span class="tick">✓</span>':'<span class="wave">)))</span>')+'<div class="bank">'+esc(c.bank)+'</div><div class="name">'+esc(c.name)+'</div><span class="chip"></span><div class="cardfoot"><span class="bank">'+typeLabel+'</span>'+networkMark(NETWORKS[c.id]||c.network||'')+'</div>'+countLabel;}
 const TABS=[
  {id:'offers',zh:'優惠',en:'Offers',color:'#0e7c86'},
  {id:'calc',zh:'優惠計算',en:'Calculator',color:'#d97706'},
@@ -358,7 +443,7 @@ function render(){
       const capText=capM?L('上限 HK$'+capM[1],'Cap HK$'+capM[1]):(/上限|最高|名額|先到先得|cap|quota/i.test(r.o.terms||'')?L('有上限／名額','Cap / quota'):null);
       const otherCaveats=[...new Set(r.est.caveats)].filter(c=>c!=='cap'&&c!=='有上限／名額');
       return `<div class="card ${i===0?'calcBest':''}"><div class="calcRow">
-      <div class="calcTop"><div class="calcRank">${i+1}</div><div class="calcMini" style="background:${esc(r.card.color||'#0e7c86')}"><span class="b">${esc(r.card.bank||'')}</span><span class="chip2"></span><span class="n">${esc(r.card.network||'')}</span></div>
+      <div class="calcTop"><div class="calcRank">${i+1}</div><div class="calcMini" style="background:${esc(r.card.color||'#0e7c86')};color:${cardFg(r.card.color)}"><span class="b">${esc(shortBankName(r.card.bank))}</span><span class="s" style="font-size:${shortCardName(r.card.name).length>11?'5.2px':'6px'}">${esc(shortCardName(r.card.name))}</span><span class="wave2">)))</span>${motifSvg(r.card.bank,cardFg(r.card.color))}<span class="chip2"></span>${networkMark(r.card.network||NETWORKS[r.card.id]||'')}</div>
       <div class="calcVal"><div class="calcName">${esc(r.card.name)}${i===0?' 🏆 '+L('最抵','BEST'):''}</div><b>${calcMilesText(r)}${L('估計值','Est. value')} HK$${r.est.value.toFixed(r.est.value>=100?0:1)}</b>
       <div>${(r.est.value/amount*100).toFixed(1)}% ${L('實際回贈率','effective')}</div>
       </div></div>
