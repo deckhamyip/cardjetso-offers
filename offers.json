@@ -8546,9 +8546,9 @@
      "name": "新達廣場"
     },
     {
-     "district": "Sha Tin",
-     "lat": 22.382,
-     "lng": 114.188,
+     "district": "Yau Tsim Mong",
+     "lat": 22.29956,
+     "lng": 114.17715,
      "name": "希爾頓中心"
     },
     {
@@ -22533,7 +22533,10 @@
    "sourceUrl": "https://av.sc.com/hk/content/docs/hk-cc-klook-tnc.pdf",
    "terms": "渣打國泰Mastercard單一淨額滿HK$900輸入SCBCX26HT100、其他渣打信用卡滿HK$1,000輸入SCB26HT100，訂購指定環球酒店可享HK$100即時折扣。兩組優惠碼各設每月500個名額，先到先得，須以合資格卡全數付款且不適用於電子錢包付款。",
    "title": "渣打信用卡於Klook訂購指定環球酒店即減HK$100",
-   "valueScore": 10
+   "valueScore": 10,
+   "trapFlags": [
+    "ewallet_excluded"
+   ]
   },
   {
    "category": "Dining",
@@ -25961,9 +25964,9 @@
      "name": "新軒尼詩道"
     },
     {
-     "district": "Eastern",
-     "lat": 22.263999,
-     "lng": 114.237235,
+     "district": "Sha Tin",
+     "lat": 22.374,
+     "lng": 114.182,
      "name": "新翠商場"
     },
     {
@@ -35126,7 +35129,7 @@
    "enTitle": "Amex Platinum welcome offer: up to 1,320,000 points (about HK$4,400 statement credit)",
    "expiry": "2026-12-22",
    "id": "welcome-amex-platinum-official",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-20",
    "merchant": "美國運通",
    "sourceUrl": "https://www.americanexpress.com/en-hk/campaigns/platinum-card/",
    "terms": "全新美國運通卡會員（過去12個月內未曾持有／取消任何美國運通香港基本卡）於2026年12月22日或之前經美國運通官網申請：批卡後首6個月簽賬滿HK$60,000享660,000積分，第15至17個月作任何合資格簽賬再享660,000積分，合共1,320,000積分（相等於73,333里或HK$4,400簽賬回贈）；首3個月單一八達通增值滿HK$600另享HK$50回贈。年費HK$9,500。",
@@ -35312,7 +35315,7 @@
    "enTitle": "Mox welcome: up to HK$3,000 cash rewards",
    "expiry": "2026-12-21",
    "id": "welcome-mox-cashback-channel",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-20",
    "merchant": "Mox",
    "terms": "全新Mox客戶以指定邀請碼（MOXFLASHMS3／MOXPHONEMS／MOXTAXMS）開戶並獲批Mox信用卡：批卡即享HK$500現金或Apple Store禮品卡（毋須簽賬）；批卡後30日內簽賬滿HK$2,000可享HK$1,200現金，或簽滿HK$9,000可享HK$2,000現金；開戶後7日內存入HK$50,000並維持30日另享HK$500。須經指定渠道申請並於指定期限內填妥換領表格，直接經發卡機構申請未必符合資格；只適用全新客戶（定義以條款為準）。",
    "title": "Mox迎新：高達HK$3,000現金獎賞",
@@ -35333,7 +35336,7 @@
    "enTitle": "Mox welcome: up to HK$3,000 cash rewards",
    "expiry": "2026-12-21",
    "id": "welcome-mox-asia-miles-channel",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-20",
    "merchant": "Mox",
    "terms": "全新Mox客戶以指定邀請碼（MOXFLASHMS3／MOXPHONEMS／MOXTAXMS）開戶並獲批Mox信用卡（亞洲萬里通里數）：批卡即享HK$500現金或Apple Store禮品卡（毋須簽賬）；批卡後30日內簽賬滿HK$2,000可享HK$1,200現金，或簽滿HK$9,000可享HK$2,000現金；開戶後7日內存入HK$50,000並維持30日另享HK$500。須經指定渠道申請並於指定期限內填妥換領表格，直接經發卡機構申請未必符合資格；只適用全新客戶（定義以條款為準）。",
    "title": "Mox迎新：高達HK$3,000現金獎賞",
@@ -35397,7 +35400,7 @@
    "enTitle": "Citi Rewards welcome: HK$2,000 gift card",
    "expiry": "2026-12-24",
    "id": "welcome-citi-rewards-channel",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-20",
    "merchant": "Citi",
    "terms": "經指定渠道申請Citi Rewards信用卡（萬事達／銀聯），可獲HK$2,000 Apple Store禮品卡或其他禮品，須符合指定簽賬及換領要求。須經指定渠道申請並於指定期限內填妥換領表格，直接經發卡機構申請未必符合資格；只適用全新客戶（定義以條款為準）。",
    "title": "Citi Rewards迎新：HK$2,000禮品卡",
@@ -35416,9 +35419,9 @@
    "enDiscountLabel": "HK$2,000 vouchers",
    "enTerms": "Apply through the designated channel for DBS Black World Mastercard to get HK$2,000 Wellcome supermarket vouchers or other gifts with no spending required (redemption requirements apply). Apply through the designated channel and submit the redemption form within the stated period; applying directly with the issuer may not qualify. New customers only (as defined in the terms). Issuer welcome of up to 32,000 miles or HK$600 also applies, up to HK$890 including subscription and app rewards.",
    "enTitle": "DBS Black welcome: HK$2,000 Wellcome vouchers, no spend",
-   "expiry": "2026-12-21",
+   "expiry": "2026-12-31",
    "id": "welcome-dbs-black-channel",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-20",
    "merchant": "DBS星展銀行",
    "terms": "經指定渠道申請DBS Black World Mastercard，可獲HK$2,000惠康購物現金券或其他禮品，毋須簽賬（須符合換領要求）。須經指定渠道申請並於指定期限內填妥換領表格，直接經發卡機構申請未必符合資格；只適用全新客戶（定義以條款為準）。另可享發卡機構迎新高達32,000里或HK$600，連同訂閱及App獎賞合共高達HK$890。",
    "title": "DBS Black迎新：HK$2,000惠康現金券（免簽賬）",
@@ -36010,7 +36013,7 @@
    "enTitle": "Amex Blue Cash welcome: up to HK$872 cashback",
    "expiry": "2026-12-20",
    "id": "welcome-amex-blue-cash-channel",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-20",
    "merchant": "美國運通",
    "terms": "經指定渠道申請美國運通Blue Cash信用卡：首2個月首次合資格簽賬享HK$200、首2個月累積簽賬滿HK$6,000享HK$500、首3個月八達通增值滿HK$300享HK$100，連同基本1.2%回贈合共高達HK$872。須經指定渠道申請並於指定期限內填妥換領表格，直接經發卡機構申請未必符合資格；只適用全新客戶（定義以條款為準）。",
    "title": "Amex Blue Cash迎新：高達HK$872回贈",
@@ -37342,9 +37345,9 @@
      "name": "新達廣場"
     },
     {
-     "district": "Sha Tin",
-     "lat": 22.382,
-     "lng": 114.188,
+     "district": "Yau Tsim Mong",
+     "lat": 22.29956,
+     "lng": 114.17715,
      "name": "希爾頓中心"
     },
     {
@@ -42335,9 +42338,9 @@
      "name": "新軒尼詩道"
     },
     {
-     "district": "Eastern",
-     "lat": 22.263999,
-     "lng": 114.237235,
+     "district": "Sha Tin",
+     "lat": 22.374,
+     "lng": 114.182,
      "name": "新翠商場"
     },
     {
@@ -43330,7 +43333,10 @@
    "sourceUrl": "https://www.hangseng.com/cms/emkt/pmo/grp06/p13/eng/index.html",
    "terms": "每月1號及20號以enJoy卡簽賬享6%折扣；禮券、奶粉、處方藥物、特價品、八達通增值等不適用。至2026年12月31日。",
    "title": "enJoy萬寧每月1及20號94折",
-   "valueScore": 6
+   "valueScore": 6,
+   "trapFlags": [
+    "octopus_topup_excluded"
+   ]
   },
   {
    "category": "Shopping",
@@ -51313,6 +51319,508 @@
    "lastVerified": "2026-12-20",
    "welcome": true,
    "welcomeCategory": "Shopping"
+  },
+  {
+   "id": "earnmore-local-mobile-pay-extra-2pct-2026",
+   "title": "EarnMORE本地手機支付額外高達2%回贈（最高HK$1,000）",
+   "merchant": "安信信貸 EarnMORE",
+   "category": "Shopping",
+   "eligibleCardIds": [
+    "earnmore"
+   ],
+   "discountLabel": "額外2%回贈",
+   "valueScore": 2,
+   "expiry": "2026-12-31",
+   "terms": "須先經OmyCard App登記（登記一次兩階段通用）。第二階段2026年12月1日至31日，每階段累積合資格零售簽賬滿HK$1,000，以指定手機支付（Apple Pay／Google Pay／OmyCard銀聯手機閃付或二維碼／雲閃付二維碼）於香港本地商戶簽賬，額外2%現金回贈，每階段上限HK$500，兩階段合共最高HK$1,000。只限本地商戶。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "EarnMORE local mobile payment: extra up to 2% rebate (max HK$1,000)",
+   "enTerms": "Register first in the OmyCard App (one registration covers both phases). Phase 2 runs 1–31 December 2026: accumulate HK$1,000 eligible retail spending per phase and pay local Hong Kong merchants with designated mobile payment (Apple Pay / Google Pay / OmyCard UnionPay mobile QuickPass or QR / UnionPay QR) for an extra 2% cash rebate, capped at HK$500 per phase, HK$1,000 across both phases. Local merchants only.",
+   "enDiscountLabel": "Extra 2% rebate",
+   "sourceUrl": "https://www.primecredit.com/credit-card/latest-offer/mobile-extra-rebate/",
+   "overseasUsable": false,
+   "registrationRequired": true,
+   "trapFlags": [
+    "mobile_pay_only",
+    "in_store_only"
+   ]
+  },
+  {
+   "id": "dbs-vantage-overseas-dining-3pct-2027",
+   "title": "DBS Vantage海外及餐飲簽賬3%回贈（無上限）",
+   "merchant": "DBS星展銀行",
+   "category": "Dining",
+   "eligibleCardIds": [
+    "dbs-vantage"
+   ],
+   "discountLabel": "3%回贈",
+   "valueScore": 3,
+   "expiry": "2027-12-31",
+   "terms": "主卡持卡人海外簽賬及餐飲簽賬享3%回贈（基本0.4%＋額外2.6%，每HK$250得DBS$7.5，可換里約HK$2.4=1里），無上限、毋須登記，推廣期至2027年12月31日。同一筆簽賬只計海外或餐飲其一。海外簽賬須以外幣結算（港幣／澳門幣不計，另收外幣手續費）；酒店／百貨／會所內食肆不計餐飲。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "DBS Vantage: 3% rebate on overseas and dining spending (uncapped)",
+   "enTerms": "Principal cardholders earn 3% on overseas and dining spending (0.4% base + 2.6% bonus; DBS$7.5 per HK$250, about HK$2.4 = 1 mile), uncapped with no registration, until 31 December 2027. Each transaction counts as overseas or dining, not both. Overseas spending must settle in foreign currency (HKD/MOP excluded, FX fee applies); restaurants in hotels, department stores and clubs do not count as dining.",
+   "enDiscountLabel": "3% rebate",
+   "sourceUrl": "https://www.dbs.com.hk/personal-zh/credit-cards/tnc/TnC_Supp_CreditCards_Applications_interim.html",
+   "overseasUsable": true
+  },
+  {
+   "id": "ccb-wechatpayhk-gba-150-2027",
+   "title": "建行（亞洲）綁WeChat Pay HK：高達HK$150獎賞",
+   "merchant": "建行（亞洲）",
+   "category": "Travel",
+   "eligibleCardIds": [
+    "ccb-eye",
+    "ccb-travo",
+    "ccb-unionpay-dual",
+    "ccb-visa-infinite",
+    "ccb-aia",
+    "ccb-platinum",
+    "ccb-octopus-unionpay"
+   ],
+   "discountLabel": "高達HK$150",
+   "valueScore": 150,
+   "expiry": "2027-04-20",
+   "terms": "2026年12月4日至2027年4月20日，首次綁定建行（亞洲）信用卡（商務卡除外）至WeChat Pay HK，經WeChat活動頁領HK$10電子現金券兩張；經WeChat Pay HK於內地商戶單筆滿HK$30立減HK$5（全期最多6次）、滿HK$250立減HK$20（全期最多5次），合共高達HK$150。名額有限，先到先得。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "CCB (Asia) x WeChat Pay HK: up to HK$150 in rewards",
+   "enTerms": "From 4 December 2026 to 20 April 2027, bind a CCB (Asia) credit card (except Business Card) to WeChat Pay HK for the first time and redeem two HK$10 e-cash vouchers on the WeChat campaign page; spend via WeChat Pay HK at mainland merchants for HK$5 instant discount on HK$30+ (max 6 times) and HK$20 off HK$250+ (max 5 times), up to HK$150 in total. Limited quota, first come first served.",
+   "enDiscountLabel": "Up to HK$150",
+   "sourceUrl": "https://mo.ccb.com/hongkong/personal/credit_cards/promotions/wechatpayhk-to/index.html",
+   "overseasUsable": true,
+   "registrationRequired": true
+  },
+  {
+   "id": "welcome-hsbc-premier",
+   "title": "滙豐卓越理財Mastercard迎新：高達$800「獎賞錢」",
+   "merchant": "滙豐銀行",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "hsbc-premier"
+   ],
+   "discountLabel": "$800「獎賞錢」",
+   "valueScore": 800,
+   "expiry": "2027-02-28",
+   "terms": "只適用滙豐卓越理財客戶（全面理財總值HK$1,000,000或以上）。全新信用卡客戶經網上／流動理財申請，發卡後首60日內累積合資格簽賬滿HK$8,000，可獲$800「獎賞錢」（其他渠道$600；現有信用卡客戶$200）。過去12個月內曾取消滙豐個人信用卡基本卡者不合資格。推廣至2027年2月28日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "HSBC Premier Mastercard welcome: up to $800 RewardCash",
+   "enTerms": "HSBC Premier customers only (Total Relationship Balance HK$1,000,000+). New credit card customers applying online / via mobile banking who spend HK$8,000 within the first 60 days after card issuance receive $800 RewardCash ($600 via other channels; $200 for existing card customers). Customers who cancelled an HSBC personal primary card in the past 12 months are not eligible. Until 28 February 2027.",
+   "enDiscountLabel": "$800 RewardCash",
+   "welcome": true,
+   "welcomeCategory": "Shopping",
+   "applyUrl": "https://www.hsbc.com.hk/credit-cards/products/premier-mastercard/",
+   "sourceUrl": "https://www.hsbc.com.hk/credit-cards/products/premier-mastercard/"
+  },
+  {
+   "id": "welcome-hsbc-unionpay-dual",
+   "title": "滙豐銀聯雙幣信用卡迎新：高達$600「獎賞錢」",
+   "merchant": "滙豐銀行",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "hsbc-unionpay-dual"
+   ],
+   "discountLabel": "$600「獎賞錢」",
+   "valueScore": 600,
+   "expiry": "2027-02-28",
+   "terms": "全新信用卡客戶發卡後首60日內累積合資格簽賬滿HK$/RMB 5,800，可獲$600「獎賞錢」（現有客戶$200）。過去12個月內曾取消滙豐個人信用卡基本卡者不合資格。推廣至2027年2月28日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "HSBC UnionPay Dual Currency welcome: up to $600 RewardCash",
+   "enTerms": "New credit card customers who spend HK$/RMB 5,800 within the first 60 days after card issuance receive $600 RewardCash ($200 for existing customers). Customers who cancelled an HSBC personal primary card in the past 12 months are not eligible. Until 28 February 2027.",
+   "enDiscountLabel": "$600 RewardCash",
+   "welcome": true,
+   "welcomeCategory": "Travel",
+   "applyUrl": "https://www.hsbc.com.hk/credit-cards/products/unionpay-dual-currency-classic/",
+   "sourceUrl": "https://www.hsbc.com.hk/credit-cards/products/unionpay-dual-currency-classic/"
+  },
+  {
+   "id": "welcome-hangseng-prestige",
+   "title": "恒生優越理財World Mastercard迎新：$700 +FUN Dollars",
+   "merchant": "恒生銀行",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "hangseng-prestige"
+   ],
+   "discountLabel": "$700 +FUN Dollars",
+   "valueScore": 700,
+   "expiry": "2026-12-31",
+   "terms": "全新信用卡客戶成功申請並於2027年1月31日或之前發卡，發卡後60日內累積合資格簽賬滿HK$5,000，可享$700 +FUN Dollars（現有客戶$300）。過去12個月內曾持有恒生信用卡主卡者不合資格。申請期至2026年12月31日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Hang Seng Prestige World Mastercard welcome: $700 +FUN Dollars",
+   "enTerms": "New credit card customers whose card is issued by 31 January 2027 and who spend HK$5,000 within 60 days after issuance receive $700 +FUN Dollars ($300 for existing customers). Customers who held a Hang Seng principal card in the past 12 months are not eligible. Apply by 31 December 2026.",
+   "enDiscountLabel": "$700 +FUN Dollars",
+   "welcome": true,
+   "welcomeCategory": "Shopping",
+   "applyUrl": "https://www.hangseng.com/personal/cards/products/world-mastercard/",
+   "sourceUrl": "https://www.hangseng.com/personal/cards/products/world-mastercard/"
+  },
+  {
+   "id": "welcome-bea-unionpay-diamond",
+   "title": "東亞銀聯雙幣鑽石卡迎新：HK$400＋CNY400現金回贈",
+   "merchant": "東亞銀行",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "bea-unionpay-diamond"
+   ],
+   "discountLabel": "HK$400＋CNY400回贈",
+   "valueScore": 800,
+   "expiry": "2027-01-13",
+   "terms": "全新客戶（申請及批核前6個月內未持有東亞信用卡主卡）成功申請，發卡後首3個月內確認新卡並累積合資格本地及海外零售簽賬滿HK$4,000可享HK$400現金回贈，及／或人民幣零售簽賬滿CNY4,000可享CNY400現金回贈。申請期至2027年1月13日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "BEA UnionPay Dual Currency Diamond welcome: HK$400 + CNY400 cash rebate",
+   "enTerms": "New customers (no BEA principal card in the 6 months before application and approval) who confirm the new card and spend HK$4,000 on eligible local and overseas retail within the first 3 months receive HK$400 cash rebate, and/or CNY400 for CNY4,000 eligible RMB retail spending. Apply by 13 January 2027.",
+   "enDiscountLabel": "HK$400 + CNY400 rebate",
+   "welcome": true,
+   "welcomeCategory": "Travel",
+   "applyUrl": "https://www.hkbea.com/html/en/bea-unionpay-dual-currency-diamond-card.html",
+   "sourceUrl": "https://www.hkbea.com/html/en/bea-unionpay-dual-currency-diamond-card.html"
+  },
+  {
+   "id": "welcome-bea-jcb",
+   "title": "東亞JCB白金卡迎新：HK$200現金回贈",
+   "merchant": "東亞銀行",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "bea-jcb"
+   ],
+   "discountLabel": "HK$200現金回贈",
+   "valueScore": 200,
+   "expiry": "2027-01-13",
+   "terms": "全新客戶（申請及批核前6個月內未持有東亞信用卡主卡）成功申請，發卡後首2個月內確認新卡並累積合資格簽賬滿HK$2,000，可享HK$200現金回贈。申請期至2027年1月13日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "BEA JCB Platinum welcome: HK$200 cash rebate",
+   "enTerms": "New customers (no BEA principal card in the 6 months before application and approval) who confirm the new card and spend HK$2,000 within the first 2 months receive HK$200 cash rebate. Apply by 13 January 2027.",
+   "enDiscountLabel": "HK$200 cash rebate",
+   "welcome": true,
+   "welcomeCategory": "Travel",
+   "applyUrl": "https://www.hkbea.com/html/en/bea-jcb-platinum-card.html",
+   "sourceUrl": "https://www.hkbea.com/html/en/bea-jcb-platinum-card.html"
+  },
+  {
+   "id": "welcome-bea-aia",
+   "title": "東亞AIA信用卡迎新：HK$300現金回贈",
+   "merchant": "東亞銀行",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "bea-aia"
+   ],
+   "discountLabel": "HK$300現金回贈",
+   "valueScore": 300,
+   "expiry": "2027-01-13",
+   "terms": "全新客戶（過去6個月內未持有東亞AIA信用卡）成功申請，發卡後首2個月內確認新卡並累積合資格簽賬滿HK$3,000，可享HK$300現金回贈。申請期至2027年1月13日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "BEA AIA Credit Card welcome: HK$300 cash rebate",
+   "enTerms": "New customers (not held the BEA AIA card in the past 6 months) who confirm the new card and spend HK$3,000 within the first 2 months receive HK$300 cash rebate. Apply by 13 January 2027.",
+   "enDiscountLabel": "HK$300 cash rebate",
+   "welcome": true,
+   "welcomeCategory": "Shopping",
+   "sourceUrl": "https://www.hkbea.com/pdf/en/credit-card/aia_tnc_en.pdf"
+  },
+  {
+   "id": "welcome-sc-apoint",
+   "title": "渣打A. Point Card迎新：HK$200 AlipayHK儲值優惠券",
+   "merchant": "渣打銀行",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "sc-apoint"
+   ],
+   "discountLabel": "HK$200優惠券",
+   "valueScore": 200,
+   "expiry": "2026-12-31",
+   "terms": "全新渣打／MANHATTAN信用卡客戶（過去6個月內未曾取消主卡）經AlipayHK App申請並於2026年12月31日或之前獲批，可獲HK$200 AlipayHK儲值優惠券，毋須迎新簽賬門檻（使用優惠券時須以卡付款最少HK$1）。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "SC A. Point Card welcome: HK$200 AlipayHK stored-value coupon",
+   "enTerms": "New SC / MANHATTAN credit card customers (no principal card cancelled in the past 6 months) who apply via the AlipayHK app and are approved by 31 December 2026 receive a HK$200 AlipayHK stored-value coupon with no welcome spending threshold (min. HK$1 card payment to use).",
+   "enDiscountLabel": "HK$200 coupon",
+   "welcome": true,
+   "welcomeCategory": "Online",
+   "sourceUrl": "https://www.sc.com/hk/credit-cards/apointcard/"
+  },
+  {
+   "id": "welcome-dahsing-vip-infinite",
+   "title": "大新VIP銀行Visa Infinite迎新：HK$500現金回贈",
+   "merchant": "大新銀行",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "dahsing-vip-infinite"
+   ],
+   "discountLabel": "HK$500現金回贈",
+   "valueScore": 500,
+   "expiry": "2026-12-31",
+   "terms": "只適用大新VIP銀行客戶（全面理財總值HK$1,000,000或以上，須維持至回贈存入）。全新大新信用卡客戶（過去12個月內未持有大新信用卡）成功申請，發卡後首2個月內累積合資格簽賬滿HK$10,000，可享HK$500現金回贈。申請期至2026年12月31日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Dah Sing VIP Banking Visa Infinite welcome: HK$500 cash rebate",
+   "enTerms": "Dah Sing VIP Banking customers only (Total Relationship Value HK$1,000,000+, maintained until the rebate is credited). New Dah Sing credit card customers (no Dah Sing card in the past 12 months) who spend HK$10,000 within the first 2 months receive HK$500 cash rebate. Apply by 31 December 2026.",
+   "enDiscountLabel": "HK$500 cash rebate",
+   "welcome": true,
+   "welcomeCategory": "Shopping",
+   "sourceUrl": "https://dahsing.com/pdf/credit_card/cc_vip_tnc_tc.pdf"
+  },
+  {
+   "id": "welcome-dahsing-myauto",
+   "title": "大新MyAuto迎新：HK$500現金回贈或洗車計劃",
+   "merchant": "大新銀行",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "dahsing-myauto"
+   ],
+   "discountLabel": "HK$500現金回贈",
+   "valueScore": 500,
+   "expiry": "2026-12-31",
+   "terms": "全新大新信用卡客戶（過去12個月內未持有大新信用卡）成功申請，發卡後首2個月內累積合資格簽賬滿HK$4,000及作最少1次易通行（HKeToll）交易，可選HK$500現金回贈或365 Car Wash 3個月洗車計劃（6次服務）。申請期至2026年12月31日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Dah Sing MyAuto welcome: HK$500 cash rebate or car wash plan",
+   "enTerms": "New Dah Sing credit card customers (no Dah Sing card in the past 12 months) who spend HK$4,000 within the first 2 months and make at least 1 HKeToll transaction can choose HK$500 cash rebate or a 365 Car Wash 3-month plan (6 services). Apply by 31 December 2026.",
+   "enDiscountLabel": "HK$500 cash rebate",
+   "welcome": true,
+   "welcomeCategory": "Transport",
+   "sourceUrl": "https://www.dahsing.com/card/myauto"
+  },
+  {
+   "id": "welcome-dahsing-ana",
+   "title": "大新ANA World萬事達卡迎新：高達37,000 ANA里數",
+   "merchant": "大新銀行",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "dahsing-ana"
+   ],
+   "discountLabel": "高達37,000里",
+   "valueScore": 3700,
+   "expiry": "2027-06-30",
+   "terms": "全新大新信用卡客戶（過去12個月內未持有大新信用卡，須為ANA Mileage Club香港會員）成功申請：發卡後首2個月本地簽賬滿HK$8,000享合共8,000里，滿HK$20,000享17,000里；海外簽賬HK$2=1里（每月上限2,500里、共6個月）；網上開立i-Account另享5,000里，合共高達37,000 ANA里數。申請期至2027年6月30日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Dah Sing ANA World Mastercard welcome: up to 37,000 ANA miles",
+   "enTerms": "New Dah Sing credit card customers (no Dah Sing card in the past 12 months; ANA Mileage Club Hong Kong membership required): local spending of HK$8,000 in the first 2 months earns 8,000 miles in total, HK$20,000 earns 17,000 miles; overseas spending earns HK$2 = 1 mile (cap 2,500 miles/month for 6 months); opening an i-Account online adds 5,000 miles — up to 37,000 ANA miles in total. Apply by 30 June 2027.",
+   "enDiscountLabel": "Up to 37,000 miles",
+   "welcome": true,
+   "welcomeCategory": "Travel",
+   "sourceUrl": "https://www.dahsing.com/card/ana"
+  },
+  {
+   "id": "welcome-ccb-unionpay-dual",
+   "title": "建行（亞洲）銀聯雙幣卡迎新：高達HK$800回贈",
+   "merchant": "建行（亞洲）",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "ccb-unionpay-dual"
+   ],
+   "discountLabel": "高達HK$800回贈",
+   "valueScore": 800,
+   "expiry": "2026-12-31",
+   "terms": "全新客戶（過去12個月內未持有建行（亞洲）信用卡主卡）成功申請，迎新二選一：發卡後首3個月內成功申請6個月或以上「Chill分期」且總分期金額達HK$15,000或以上，享HK$800現金回贈；或發卡後首2個月內總簽賬達HK$6,000或以上，享HK$300現金回贈。申請期至2026年12月31日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "CCB (Asia) UnionPay Dual Currency welcome: up to HK$800 rebate",
+   "enTerms": "New customers (no CCB (Asia) principal card in the past 12 months) choose one: HK$800 cash rebate for a Chill instalment plan of 6 months or more totalling HK$15,000+ within the first 3 months, or HK$300 cash rebate for HK$6,000+ total spending within the first 2 months. Apply by 31 December 2026.",
+   "enDiscountLabel": "Up to HK$800 rebate",
+   "welcome": true,
+   "welcomeCategory": "Travel",
+   "applyUrl": "https://www.asia.ccb.com/hongkong/personal/credit_cards/cup_dual_currency.html",
+   "sourceUrl": "https://www.asia.ccb.com/hongkong/personal/credit_cards/cup_dual_currency.html"
+  },
+  {
+   "id": "welcome-ccb-aia",
+   "title": "建行（亞洲）AIA信用卡迎新：高達HK$800回贈",
+   "merchant": "建行（亞洲）",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "ccb-aia"
+   ],
+   "discountLabel": "高達HK$800回贈",
+   "valueScore": 800,
+   "expiry": "2026-12-31",
+   "terms": "全新客戶（過去12個月內未持有建行（亞洲）信用卡主卡）成功申請，迎新三選一：發卡後首3個月內以AIA保費或「Chill分期」申請6個月或以上分期且總額達HK$15,000或以上，享HK$800現金回贈；或發卡後首2個月內總簽賬達HK$6,000或以上，享AIA Vitality會籍回贈（價值HK$430）或HK$300現金回贈。申請期至2026年12月31日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "CCB (Asia) AIA Credit Card welcome: up to HK$800 rebate",
+   "enTerms": "New customers (no CCB (Asia) principal card in the past 12 months) choose one: HK$800 cash rebate for AIA premium or Chill instalment of 6 months or more totalling HK$15,000+ within the first 3 months, or AIA Vitality membership rebate (worth HK$430) / HK$300 cash rebate for HK$6,000+ total spending within the first 2 months. Apply by 31 December 2026.",
+   "enDiscountLabel": "Up to HK$800 rebate",
+   "welcome": true,
+   "welcomeCategory": "Shopping",
+   "applyUrl": "https://mo.ccb.com/hongkong/personal/credit_cards/asia_aia_credit_card.html",
+   "sourceUrl": "https://mo.ccb.com/hongkong/personal/credit_cards/asia_aia_credit_card.html"
+  },
+  {
+   "id": "welcome-bocom-gba-diamond",
+   "title": "交銀大灣區銀聯雙幣鑽石卡迎新：HK$500簽賬回贈",
+   "merchant": "交通銀行（香港）",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "bocom-gba-diamond"
+   ],
+   "discountLabel": "HK$500簽賬回贈",
+   "valueScore": 500,
+   "expiry": "2026-12-31",
+   "terms": "全新客戶（過去12個月內未持有交銀（香港）信用卡主卡）成功申請，發卡後首3個月內累積合資格簽賬滿HK$/RMB 5,000，可享HK$500簽賬回贈（電子錢包／八達通自動增值簽賬亦計算）。申請期至2026年12月31日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "BOCOM GBA UnionPay Dual Currency Diamond welcome: HK$500 spending rebate",
+   "enTerms": "New customers (no BOCOM (HK) principal card in the past 12 months) who spend HK$/RMB 5,000 within the first 3 months receive HK$500 spending rebate (e-wallet / Octopus AAVS spending counts). Apply by 31 December 2026.",
+   "enDiscountLabel": "HK$500 spending rebate",
+   "welcome": true,
+   "welcomeCategory": "Travel",
+   "sourceUrl": "https://www.hk.bankcomm.com/hk/shtml/hk/en/2005575/2005601/2602299/5005217/7056441.shtml?channelId=2005575"
+  },
+  {
+   "id": "welcome-bocom-go-goal",
+   "title": "交銀Go-Goal白金卡迎新：HK$500回贈或禮品",
+   "merchant": "交通銀行（香港）",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "bocom-go-goal"
+   ],
+   "discountLabel": "HK$500回贈",
+   "valueScore": 500,
+   "expiry": "2026-12-31",
+   "terms": "全新客戶（過去12個月內未持有交銀（香港）信用卡主卡）成功申請，發卡後首3個月內累積合資格簽賬滿HK$3,000，可選HK$500簽賬回贈、行李箱或Hedgren背囊。申請期至2026年12月31日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "BOCOM Go-Goal Platinum welcome: HK$500 rebate or gift",
+   "enTerms": "New customers (no BOCOM (HK) principal card in the past 12 months) who spend HK$3,000 within the first 3 months can choose HK$500 spending rebate, a suitcase or a Hedgren backpack. Apply by 31 December 2026.",
+   "enDiscountLabel": "HK$500 rebate",
+   "welcome": true,
+   "welcomeCategory": "Shopping",
+   "sourceUrl": "https://www.hk.bankcomm.com/hk/shtml/hk/en/2005575/2005601/2005615/2500605/2008156/list.shtml?channelId=2005575"
+  },
+  {
+   "id": "welcome-shacom-world",
+   "title": "上海商業銀行World信用卡迎新：高達HK$500免找數簽賬額",
+   "merchant": "上海商業銀行",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "shacom-world"
+   ],
+   "discountLabel": "高達HK$500簽賬額",
+   "valueScore": 500,
+   "expiry": "2026-12-31",
+   "terms": "全新客戶（過去12個月內未持有上商信用卡主卡）成功申請，發卡後首2個月內累積合資格簽賬滿HK$7,000及登記電子結單，可享HK$500免找數簽賬額；滿HK$3,000可享HK$200。申請期至2026年12月31日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Shacom World Credit Card welcome: up to HK$500 free spending credit",
+   "enTerms": "New customers (no Shacom principal card in the past 12 months) who spend HK$7,000 within the first 2 months and enrol in e-statements receive HK$500 free spending credit; HK$3,000 earns HK$200. Apply by 31 December 2026.",
+   "enDiscountLabel": "Up to HK$500 credit",
+   "welcome": true,
+   "welcomeCategory": "Shopping",
+   "sourceUrl": "https://www.shacombank.com.hk/tch/personal/cards/online/pdf/scb_word_tnc.pdf"
+  },
+  {
+   "id": "welcome-cncbi-jd",
+   "title": "信銀國際京東Mastercard迎新：HK$900現金回贈",
+   "merchant": "信銀國際",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "cncbi-jd"
+   ],
+   "discountLabel": "HK$900現金回贈",
+   "valueScore": 900,
+   "expiry": "2026-12-31",
+   "terms": "全新客戶（過去12個月內未持有信銀國際信用卡主卡）成功申請並於2027年1月31日或之前發卡，批核後3個月內於指定京東集團商戶（京東App／JD Mall HK／佳宝）累積簽賬滿HK$10,000，可享HK$900現金回贈。申請期至2026年12月31日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "CNCBI JD Mastercard welcome: HK$900 cash rebate",
+   "enTerms": "New customers (no CNCBI principal card in the past 12 months) whose card is issued by 31 January 2027 and who spend HK$10,000 at designated JD Group merchants (JD app / JD Mall HK / Kai Bo) within 3 months after approval receive HK$900 cash rebate. Apply by 31 December 2026.",
+   "enDiscountLabel": "HK$900 cash rebate",
+   "welcome": true,
+   "welcomeCategory": "Online",
+   "applyUrl": "https://www.cncbinternational.com/personal/promotions/jd_mastercard/en/index.html",
+   "sourceUrl": "https://www.cncbinternational.com/personal/promotions/jd_mastercard/en/index.html"
+  },
+  {
+   "id": "welcome-ocbc-premier-voyage",
+   "title": "OCBC Premier VOYAGE迎新：HK$600現金回贈",
+   "merchant": "華僑銀行（香港）",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "ocbc-premier-voyage"
+   ],
+   "discountLabel": "HK$600現金回贈",
+   "valueScore": 600,
+   "expiry": "2026-12-31",
+   "terms": "只適用OCBC Premier Banking客戶。全新客戶（過去13個月內未持有OCBC信用卡）成功申請，發卡後3個月內累積合資格簽賬滿HK$8,000，可享HK$600現金回贈。申請期至2026年12月31日（以官方條款為準）。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "OCBC Premier VOYAGE welcome: HK$600 cash rebate",
+   "enTerms": "OCBC Premier Banking customers only. New customers (no OCBC card in the past 13 months) who spend HK$8,000 within 3 months receive HK$600 cash rebate. Apply by 31 December 2026 per official terms.",
+   "enDiscountLabel": "HK$600 cash rebate",
+   "welcome": true,
+   "welcomeCategory": "Travel",
+   "applyUrl": "https://www.ocbc.com.hk/premier-banking/our-solutions/cards/premier-voyage-card",
+   "sourceUrl": "https://www.ocbc.com.hk/premier-banking/our-solutions/cards/premier-voyage-card"
+  },
+  {
+   "id": "welcome-fubon-visa-platinum",
+   "title": "富邦Visa白金卡迎新：HK$300現金回贈",
+   "merchant": "富邦銀行",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "fubon-visa-platinum"
+   ],
+   "discountLabel": "HK$300現金回贈",
+   "valueScore": 300,
+   "expiry": "2026-12-31",
+   "terms": "全新客戶（申請時未持有富邦信用卡，過去6個月內未曾取消）成功申請，發卡後首3個月內累積合資格簽賬滿HK$5,800，可享HK$300現金回贈。申請期至2026年12月31日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Fubon Visa Platinum welcome: HK$300 cash rebate",
+   "enTerms": "New customers (no Fubon card at application, none cancelled in the past 6 months) who spend HK$5,800 within the first 3 months receive HK$300 cash rebate. Apply by 31 December 2026.",
+   "enDiscountLabel": "HK$300 cash rebate",
+   "welcome": true,
+   "welcomeCategory": "Shopping",
+   "sourceUrl": "https://www.fubonbank.com.hk/resources/common/pdf/cc_tnc_welcomegift_c.pdf"
+  },
+  {
+   "id": "welcome-chonghing-titanium",
+   "title": "創興鈦金萬事達卡迎新：40,000積分（HK$200）",
+   "merchant": "創興銀行",
+   "category": "Welcome",
+   "eligibleCardIds": [
+    "chonghing-titanium"
+   ],
+   "discountLabel": "40,000積分",
+   "valueScore": 200,
+   "expiry": "2026-12-31",
+   "terms": "全新客戶（過去12個月內未持有創興個人信用卡主卡）成功申請，發卡月起計首3個月內累積已誌賬零售簽賬滿HK$/RMB 4,000，可享40,000積分迎新獎賞（相等於HK$200現金回贈）。申請期至2026年12月31日。",
+   "lastVerified": "2026-12-20",
+   "district": "Online",
+   "distanceKm": 0,
+   "enTitle": "Chong Hing Titanium Mastercard welcome: 40,000 points (HK$200)",
+   "enTerms": "New customers (no Chong Hing personal principal card in the past 12 months) who spend HK$/RMB 4,000 on posted retail transactions within the first 3 months from card issuance receive 40,000 bonus points (equal to HK$200 cash rebate). Apply by 31 December 2026.",
+   "enDiscountLabel": "40,000 points",
+   "welcome": true,
+   "welcomeCategory": "Shopping",
+   "sourceUrl": "https://www.chbank.com/en/personal/banking-services/card/credit-cards/personal-credit-cards/chong-hing-credit-card/welcome-gift-tc.shtml"
   }
  ],
  "source": "CardJetso curated feed, approved by Kenneth 2026-12-08. Always re-verify an offer at its source before relying on it.",
