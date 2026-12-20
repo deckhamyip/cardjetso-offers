@@ -84,6 +84,11 @@ footer{text-align:center;padding:24px;font-size:14px}
 .creditcard .cardart{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .creditcard .name{padding-right:76px}
 .creditcard .bank{padding-right:40px}
+.cardCheck{position:absolute;top:10px;right:10px;z-index:3;display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.94);color:#17202a;border-radius:999px;padding:6px 10px 6px 7px;font-size:13px;font-weight:800;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.cardCheck input{width:22px;height:22px;margin:0;accent-color:#0f766e;cursor:pointer}
+.creditcard.selected{outline:3px solid #3b6fd4;outline-offset:2px}
+.cardOffersPanel{margin:14px 0}
+.cardTapHint{display:inline-block;margin-top:8px;margin-left:6px;background:rgba(0,0,0,.38);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700}
 .netMark{display:inline-flex;align-items:center;gap:3px;font-weight:900}
 .netMark .mc{position:relative;width:34px;height:20px;display:inline-block}
 .netMark .mc i{position:absolute;top:0;width:20px;height:20px;border-radius:50%}
@@ -196,6 +201,7 @@ let offers=[],lang='zh',tab='offers',cat='All',type='all',query='',pos=null,posM
 let calcCat='Dining',calcAmt='100',calcMerchant='';
 let welcomeQuery='',cardQuery='',nearbyArea='current';
 let cardType='all';
+let expandedCardId=null;
 const CARD_TYPES={miles:['里數卡','Miles'],cashback:['現金回贈','Cashback'],online:['網上購物','Online'],dining:['餐飲','Dining'],travel:['旅遊','Travel'],everyday:['日常消費','Everyday']};
 let held=new Set(JSON.parse(localStorage.getItem('cj-held')||'[]'));
 let customCards=[];
@@ -482,16 +488,25 @@ function render(){
   }else if(tab==='cards'&&isGuest()){
     h+=guestGate('cards');
     const c=CARDS[0];
-    h+=`<p class="note">${L('例子','Example')} · ${L('撳你持有嘅卡，優惠頁會將你持有卡嘅優惠排先，未持有卡嘅優惠喺下面。登入後會同步到你帳戶。','Tap the cards you hold; the Offers tab puts offers for your cards first, with other offers below. Sign in to sync with your account.')}</p>`;
-    h+=`<div class="grid"><div class="creditcard held" data-guest-signin="1" style="background:${c.color}">${cardFace(c,false,offerCountByCardId())}</div></div>`;
+    h+=`<p class="note">${L('例子','Example')} · ${L('撳一張卡睇佢所有優惠；勾選右上角個格加入你嘅卡。','Tap a card to see all its offers; tick the box at top-right to add it to your cards.')}</p>`;
+    h+=`<div class="grid"><div class="creditcard held" data-guest-signin="1" style="background:${c.color}"><label class="cardCheck"><input type="checkbox" disabled> ${L('加入','Add')}</label>${cardFace(c,false,offerCountByCardId())}<span class="cardTapHint">▸ ${L('撳入睇優惠','Tap to see offers')}</span></div></div>`;
   }else if(tab==='cards'){
-    h+=`<p class="note">${L('撳你持有嘅卡，優惠頁會將你持有卡嘅優惠排先，未持有卡嘅優惠喺下面。登入後會同步到你帳戶。','Tap the cards you hold; the Offers tab puts offers for your cards first, with other offers below. Sign in to sync with your account.')} (${held.size}/${allCards().length})</p>`;
+    h+=`<p class="note">${L('撳一張卡睇佢所有優惠；勾選右上角個格加入／移除你嘅卡。登入後會同步到你帳戶。','Tap a card to see all its offers; tick the box at top-right to add/remove it from your cards. Sign in to sync with your account.')} (${held.size}/${allCards().length})</p>`;
     h+=`<input id="cardQ" type="search" placeholder="${L('搜尋卡名或銀行','Search card name or bank')}" value="${esc(cardQuery)}">`;
     h+=`<div class="chips"><button data-cardtype="all" class="${cardType==='all'?'active':''}" style="${cardType==='all'?'background:#3b6fd4;border-color:#3b6fd4':''}">${L('全部','All')}</button>${Object.entries(CARD_TYPES).map(([k,v])=>`<button data-cardtype="${k}" class="${cardType===k?'active':''}" style="${cardType===k?'background:#3b6fd4;border-color:#3b6fd4':''}">${L(v[0],v[1])}</button>`).join('')}</div>`;
     const counts=offerCountByCardId();
     const cardGroup=c=>held.has(c.id)?0:(counts[c.id]||0)>0?1:2;
-    h+=`<div class="grid">${allCards().filter(c=>(cardType==='all'||c.type===cardType)&&(!cardQuery.trim()||(c.bank+' '+c.name).toLowerCase().includes(cardQuery.trim().toLowerCase()))).sort((a,b)=>cardGroup(a)-cardGroup(b)).map(c=>`<div class="creditcard ${held.has(c.id)?'held':''}" data-card="${esc(c.id)}" style="background:${esc(c.color||'#3b6fd4')};color:${cardFg(c.color)}">
-      ${cardFace(c,held.has(c.id),counts)}</div>`).join('')}</div>`;
+    const visibleCards=allCards().filter(c=>(cardType==='all'||c.type===cardType)&&(!cardQuery.trim()||(c.bank+' '+c.name).toLowerCase().includes(cardQuery.trim().toLowerCase()))).sort((a,b)=>cardGroup(a)-cardGroup(b));
+    h+=`<div class="grid">${visibleCards.map(c=>`<div class="creditcard ${held.has(c.id)?'held':''} ${expandedCardId===c.id?'selected':''}" data-card="${esc(c.id)}" style="background:${esc(c.color||'#3b6fd4')};color:${cardFg(c.color)}">
+      <label class="cardCheck" data-card-toggle="${esc(c.id)}"><input type="checkbox" data-card-toggle="${esc(c.id)}" ${held.has(c.id)?'checked':''} aria-label="${esc(c.name)} ${held.has(c.id)?L('已持有','Held'):L('加入','Add')}"> ${held.has(c.id)?L('已持有','Held'):L('加入','Add')}</label>
+      ${cardFace(c,false,counts)}<span class="cardTapHint">${expandedCardId===c.id?'▾':'▸'} ${L('撳入睇優惠','Tap to see offers')}</span></div>`).join('')}</div>`;
+    const expandedCard=expandedCardId?allCards().find(c=>c.id===expandedCardId):null;
+    if(expandedCard){
+      const cardOffers=offers.filter(o=>live(o)&&(o.eligibleCardIds||[]).includes(expandedCard.id)).sort((a,b)=>b.valueScore-a.valueScore);
+      h+=`<div class="cardOffersPanel" id="cardOffersPanel"><h2 class="section">${esc(expandedCard.name)} ${L('所有優惠','— all offers')}<span class="count">${cardOffers.length}</span></h2>`;
+      h+=cardOffers.map(o=>offerCard(o,'',held.has(expandedCard.id)?'held':'notHeld')).join('')||`<p>${L('呢張卡暫時未有優惠。有新優惠會自動顯示喺度。','No offers for this card yet. New offers will show here automatically.')}</p>`;
+      h+='</div>';
+    }
     h+=`<div class="customCardForm"><h2>${L('加入自訂卡','Add a custom card')}</h2><input id="customBank" type="text" placeholder="${L('銀行名稱','Bank name')}"><input id="customName" type="text" placeholder="${L('卡名','Card name')}"><button data-addcustom="1">${L('加入自訂卡','Add a custom card')}</button></div>`;
   }else if(tab==='saved'){
     if(isGuest())h+=guestGate('saved');
@@ -526,8 +541,9 @@ function render(){
   const cm=$('calcMerchant'); if(cm)cm.addEventListener('input',()=>{calcMerchant=cm.value;const p=cm.selectionStart;render();const n=$('calcMerchant');n.focus();n.setSelectionRange(p,p);});
 }
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-tab],[data-cat],[data-type],[data-save],[data-card],[data-calccat],[data-calcpreset],[data-cardtype],[data-guest-signin],[data-nearbyall],[data-addcustom],[data-setlang],[data-refresh-offers],[data-settings-signout],[data-delete-local]');
+  const t=e.target.closest('[data-card-toggle],[data-tab],[data-cat],[data-type],[data-save],[data-card],[data-calccat],[data-calcpreset],[data-cardtype],[data-guest-signin],[data-nearbyall],[data-addcustom],[data-setlang],[data-refresh-offers],[data-settings-signout],[data-delete-local]');
   if(!t)return;
+  if(t.dataset.cardToggle){const id=t.dataset.cardToggle;held.has(id)?held.delete(id):held.add(id);localStorage.setItem('cj-held',JSON.stringify([...held]));queueSync();render();return;}
   if(t.dataset.guestSignin){openAuthPanel();return;}
   if(t.dataset.setlang){lang=t.dataset.setlang;render();queueSync();return;}
   if(t.dataset.refreshOffers){loadOffers();return;}
@@ -542,8 +558,9 @@ document.addEventListener('click',e=>{
   else if(t.dataset.calcpreset)calcAmt=t.dataset.calcpreset;
   else if(t.dataset.cardtype)cardType=t.dataset.cardtype;
   else if(t.dataset.nearbyall){nearbyArea='all';pos=null;posMsg='';}
-  else if(t.dataset.card){const id=t.dataset.card;held.has(id)?held.delete(id):held.add(id);localStorage.setItem('cj-held',JSON.stringify([...held]));queueSync();}
+  else if(t.dataset.card){const id=t.dataset.card;expandedCardId=expandedCardId===id?null:id;}
   render();
+  if(t.dataset.card&&expandedCardId){const panel=document.getElementById('cardOffersPanel');if(panel)panel.scrollIntoView({behavior:'smooth',block:'start'});}
 });
 $('langBtn').addEventListener('click',()=>{lang=lang==='zh'?'en':'zh';render();queueSync();});
 $('settingsBtn').addEventListener('click',()=>{tab='settings';render();window.scrollTo({top:0,behavior:'smooth'});});
